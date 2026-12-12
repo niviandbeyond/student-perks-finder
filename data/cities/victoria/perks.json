@@ -2200,6 +2200,38 @@
       "status": "needs-review",
       "contentHash": null,
       "reviewReason": "source-unreadable"
+    },
+    {
+      "id": "unidays-student-discounts",
+      "title": "UNiDAYS: free student discounts on 200+ brands",
+      "category": "money",
+      "universities": "all",
+      "audience": "everyone",
+      "description": "UNiDAYS is a free app and website that gives verified students discounts on 200+ brands in tech, fashion, food and travel, online and in-store. Examples include Apple education pricing, Samsung and Cotton On.",
+      "howToGet": [
+        "Download the free UNiDAYS app from the iOS App Store or Google Play Store, or sign up on the UNiDAYS website.",
+        "Register with your personal email address.",
+        "Verify your student status. Many institutions verify near-instantly; if yours doesn't, upload your physical student ID card.",
+        "Online: grab the discount code for the brand you want. In-store: show your UNiDAYS iD in the app at checkout, and check the app in case there's a code for staff to scan."
+      ],
+      "whatToPrepare": [
+        "Your personal email address",
+        "Your physical student ID card, in case automatic verification isn't available for your uni"
+      ],
+      "watchOuts": [
+        "Verifying with your student ID card can take up to 7 days in busy periods.",
+        "You need to re-verify your student status every 12 months to keep access.",
+        "Once you leave your institution, you can't re-verify your account.",
+        "Your UNiDAYS iD isn't an official student ID. It won't get you into buildings or libraries and isn't accepted everywhere.",
+        "Some offers are marked with an asterisk, so check each brand's terms before you buy."
+      ],
+      "sourceUrl": "https://www.myunidays.com/AU/en-AU",
+      "sourceName": "UNiDAYS",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": "sha256:da3e803cb99b7716dfcf090336a31b8bfc4b8748530c1701565cf3985466406a",
+      "reviewReason": null
     }
   ]
 }
