@@ -10,6 +10,7 @@ const perk = (over: Record<string, unknown> = {}) => ({
   title: "Free thing",
   category: "food",
   universities: "all",
+  audience: "everyone",
   description: "A free thing.",
   howToGet: ["Ask for it."],
   whatToPrepare: [],

@@ -55,6 +55,8 @@ export const perkSchema = z
     title: text(80),
     category: z.enum(CATEGORY_IDS),
     universities: z.union([z.literal("all"), z.array(slug).min(1)]),
+    // Who can get it by residency status.
+    audience: z.enum(["everyone", "domestic", "international"]),
     description: text(240),
     howToGet: steps.min(1),
     whatToPrepare: steps,

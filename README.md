@@ -1,36 +1,27 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Student Perks Finder
 
-## Getting Started
+Free and discounted perks for uni students in Melbourne, with the steps to get each one and the catch. Every perk links to its official source.
 
-First, run the development server:
+## Run locally
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+Needs Node 22 (`.nvmrc`).
+
+```sh
+npm install        # also turns on the pre-commit hook
+npm run dev        # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Checks
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Command                 | What it does                                              |
+| ----------------------- | --------------------------------------------------------- |
+| `npm run lint`          | ESLint incl. security rules; warnings fail                |
+| `npm run typecheck`     | Generates route types, then `tsc`                         |
+| `npm test`              | Vitest                                                    |
+| `npm run validate:data` | Validates `data/` against the schema and source allowlist |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The pre-commit hook ([.githooks/pre-commit](.githooks/pre-commit)) runs all of these plus gitleaks and `npm audit`. Install gitleaks with `winget install Gitleaks.Gitleaks` (or `brew install gitleaks`).
 
-## Learn More
+## Data
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Perks live in `data/cities/<city>/perks.json`. Sources must be https and on a domain in `data/allowed-source-domains.json`. See [PLAN.md](PLAN.md) for the design.

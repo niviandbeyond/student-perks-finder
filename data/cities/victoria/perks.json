@@ -1,0 +1,1960 @@
+{
+  "schemaVersion": 1,
+  "perks": [
+    {
+      "id": "international-student-travel-pass",
+      "title": "International Student Travel Pass: 50% off myki passes",
+      "category": "transport",
+      "universities": [
+        "unimelb",
+        "monash",
+        "deakin",
+        "latrobe",
+        "swinburne",
+        "vu",
+        "acu"
+      ],
+      "audience": "international",
+      "description": "International undergraduate students at participating education providers get 50% off a 90-, 180- or 365-day myki pass, usable for all travel including the Night Network.",
+      "howToGet": [
+        "Check with your uni that it participates and that you are eligible, then get your registration code from them.",
+        "Register for a Student account on the International Student Travel Pass website.",
+        "Choose a 90-, 180- or 365-day pass and the zones you need (state-wide, or Zone 2 only if your campus is in Zone 2), then order it online."
+      ],
+      "whatToPrepare": [
+        "Your uni-issued registration code",
+        "Email address for your Student account",
+        "Payment method"
+      ],
+      "watchOuts": [
+        "Only for international undergraduates at participating providers; RMIT says the pass is no longer available to its students (from January 2025).",
+        "Only 90-, 180- and 365-day passes are covered."
+      ],
+      "sourceUrl": "https://internationalstudent.ptv.vic.gov.au/",
+      "sourceName": "PTV: International Student Travel Pass",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "unimelb-ptv-tertiary-concession",
+      "title": "UniMelb: concession myki fares for full-time undergrads",
+      "category": "transport",
+      "universities": ["unimelb"],
+      "audience": "domestic",
+      "description": "Full-time UniMelb undergrads who are Australian citizens, PRs, humanitarian visa holders, Australia Awards or approved exchange students can apply for a PTV Tertiary ID to pay concession fares.",
+      "howToGet": [
+        "Get your UniMelb student card first if you are a new student.",
+        "Go to the PTV Tertiary ID page in my.unimelb; the prefilled form is emailed to your student email.",
+        "Print the form and take it to a premium station listed on the Transport Victoria website.",
+        "If you can't access the form, contact Stop 1."
+      ],
+      "whatToPrepare": [
+        "Current UniMelb student card",
+        "Printed PTV Tertiary ID form from your student email",
+        "Full-time enrolment (at least 37.5 credit points in the semester/half year)"
+      ],
+      "watchOuts": [
+        "2026 applications closed 4 December 2026; the 2027 program opens 5 January 2027.",
+        "Graduate and part-time students aren't eligible; international undergrads use the International Student Travel Pass instead.",
+        "Full-time for only one half-year gets you a half-year card, not a full-year one.",
+        "Carry proof of your concession; PTV inspectors can fine you."
+      ],
+      "sourceUrl": "https://students.unimelb.edu.au/student-life/campuses-and-facilities/transport-and-parking/public-transport",
+      "sourceName": "UniMelb: Public transport",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "rmit-ptv-concession-myki",
+      "title": "RMIT: PTV concession myki for eligible domestic students",
+      "category": "transport",
+      "universities": ["rmit"],
+      "audience": "domestic",
+      "description": "RMIT students who are Australian citizens or PRs (or refugee, approved exchange or Australia Awards students) with at least a 75% load each half year can get a PTV concession form.",
+      "howToGet": [
+        "Enrol in a full-time load (at least 75% each half year).",
+        "Order your student card so your photo is approved.",
+        "Get your prefilled PTV Concession form from your RMIT email ('Transport Concession form is attached') or myRMIT > myServices > Print your PTV Concession Form.",
+        "Submit the form in person at a Melbourne Premium Station (e.g. Flinders Street, Southern Cross, Melbourne Central), a staffed V/Line station or a PTV Hub."
+      ],
+      "whatToPrepare": [
+        "Approved student card photo",
+        "Printed PTV Concession form with the university representative's signature visible"
+      ],
+      "watchOuts": [
+        "Forms for Semester 1 2027 are available from 6 January 2027.",
+        "Not for postgraduate, PhD, international (ISTP no longer available to RMIT students since January 2025), NZ citizen, OUA, online-program, apprentice/trainee or RMIT English Worldwide students.",
+        "Forms issued after 1 July expire at the end of February the following year.",
+        "Your RMIT student card alone does not get you concession fares."
+      ],
+      "sourceUrl": "https://www.rmit.edu.au/students/support-services/my-details-id-card/public-transport-concession-card",
+      "sourceName": "RMIT: Public transport concession card",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "monash-tertiary-student-id",
+      "title": "Monash: Transport Victoria Tertiary Student ID for concession fares",
+      "category": "transport",
+      "universities": ["monash"],
+      "audience": "domestic",
+      "description": "Full-time Monash undergrads (min 0.375 EFTSL per semester) who are citizens, PRs, refugees, Australia Awards, Study Abroad or EXCHANGE students can pay concession fares; you get a free concession myki.",
+      "howToGet": [
+        "Make sure you're enrolled in units and have finished all enrolment steps.",
+        "Make sure your M-Pass photo is approved.",
+        "Apply using the transport concession form in WES.",
+        "Take your completed form and photo to a Transport Victoria Hub, premium station, V/Line ticket agent or staffed V/Line station (call 1800 800 007 for locations)."
+      ],
+      "whatToPrepare": [
+        "Approved M-Pass photo",
+        "Completed transport concession form from WES",
+        "A photo to take with the form"
+      ],
+      "watchOuts": [
+        "Applications have closed for 2026 and reopen in mid-January 2027.",
+        "Not for postgraduate/PhD, part-time, off-campus/distance, NZ Special Category Visa, or international students without EXCHANGE in the course title.",
+        "International students should look at the International Student Travel Pass instead."
+      ],
+      "sourceUrl": "https://www.monash.edu/students/support/connect/concessions",
+      "sourceName": "Monash: Public transport concessions",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "youth-allowance-for-students",
+      "title": "Youth Allowance: fortnightly Centrelink payment for students 24 or under",
+      "category": "money",
+      "universities": "all",
+      "audience": "domestic",
+      "description": "Financial help if you're 18–24 and studying full time (or 16–17 in some situations) in an approved course. Amount depends on income and assets tests, including your parents' if you're dependent.",
+      "howToGet": [
+        "Check you meet the residence rules, full-time study load and approved-course rules.",
+        "Use the Payment Finder to estimate how much you could get.",
+        "Create a myGov account, link it to Centrelink and prove your identity online.",
+        "Claim online and then report and keep your payment up to date."
+      ],
+      "whatToPrepare": [
+        "Tax file number",
+        "Identification documents",
+        "Parents'/guardians' or partner's income and assets details",
+        "Study transcripts",
+        "Evidence of independence (if under 22) or of needing to live away from home, if relevant"
+      ],
+      "watchOuts": [
+        "If you, your partner or your parents earn too much, you won't get it.",
+        "Missing documents can delay your claim.",
+        "You must meet Australian residence rules and study an approved course with an approved provider."
+      ],
+      "sourceUrl": "https://www.servicesaustralia.gov.au/youth-allowance-for-students-and-australian-apprentices",
+      "sourceName": "Services Australia: Youth Allowance for students",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "student-start-up-loan",
+      "title": "Student Start-up Loan: $1,349 loan if you get a student payment",
+      "category": "money",
+      "universities": "all",
+      "audience": "domestic",
+      "description": "A voluntary $1,349 loan, available up to twice a year, for eligible higher education students getting Youth Allowance, Austudy or ABSTUDY Living Allowance.",
+      "howToGet": [
+        "If you're claiming Youth Allowance, Austudy or ABSTUDY Living Allowance, apply for it during your claim.",
+        "If you already get a student payment for a loan-approved course: sign in to myGov, go to Payments and claims > Update Circumstances.",
+        "Select Apply for/Manage Student Start-up Loan and follow the prompts."
+      ],
+      "whatToPrepare": [
+        "myGov account linked to Centrelink",
+        "A current student payment claim or grant"
+      ],
+      "watchOuts": [
+        "It's a loan, not a grant: you repay it through the ATO once your income is above the minimum repayment threshold.",
+        "If you're not eligible, the option won't appear in your online account.",
+        "Tell Centrelink if your circumstances change."
+      ],
+      "sourceUrl": "https://www.servicesaustralia.gov.au/student-start-up-loan",
+      "sourceName": "Services Australia: Student Start-up Loan",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "ato-tax-help",
+      "title": "ATO Tax Help: free help lodging your tax return",
+      "category": "money",
+      "universities": "all",
+      "audience": "everyone",
+      "description": "Free help from accredited ATO volunteers (July to October) to lodge your tax return online if you earn around $70,000 or less and have simple tax affairs.",
+      "howToGet": [
+        "Create a myGov account and link it to the ATO (volunteers can help if you can't).",
+        "Phone 13 28 61 (option 2, then option 3) to book an appointment near you.",
+        "Attend online, by phone or in person at a Tax Help centre."
+      ],
+      "whatToPrepare": [
+        "myGov sign-in details and your mobile for the SMS code",
+        "Bank BSB and account number",
+        "Tax file number",
+        "A notice of assessment from any of the last 5 years",
+        "Income statements/payment summaries from all sources",
+        "Receipts for donations and work-related expenses"
+      ],
+      "watchOuts": [
+        "Only runs July to October each year.",
+        "Not for you if you worked as a contractor (e.g. Uber driver), ran a business, had foreign income (other than a foreign pension/annuity), capital gains, rental property or trust/partnership matters.",
+        "Appointment required."
+      ],
+      "sourceUrl": "https://www.ato.gov.au/individuals-and-families/your-tax-return/help-and-support-to-lodge-your-tax-return/tax-help-program",
+      "sourceName": "ATO: Tax Help program",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "github-student-developer-pack",
+      "title": "GitHub Student Developer Pack: free Pro, Copilot and dev tools",
+      "category": "tech",
+      "universities": "all",
+      "audience": "everyone",
+      "description": "Students get free GitHub Pro, Codespaces and Copilot Student (for verified students), plus partner offers like Azure credits, JetBrains IDEs and learning platforms.",
+      "howToGet": [
+        "Go to the Student Developer Pack page and select 'Sign up for Student Developer Pack'.",
+        "Apply through your GitHub education benefits settings (some offers, like Copilot Student, are for verified students only).",
+        "Once approved, claim each partner offer you want from the pack page."
+      ],
+      "whatToPrepare": ["A GitHub account"],
+      "watchOuts": [
+        "Each offer has its own conditions and time limits (from a week to several years); many end when you stop being a student.",
+        "Azure student offer is for students aged 18+.",
+        "Copilot Student has limited chat/agent usage.",
+        "Partners handle their own support."
+      ],
+      "sourceUrl": "https://education.github.com/pack",
+      "sourceName": "GitHub Education: Student Developer Pack",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "slv-free-access-membership",
+      "title": "State Library Victoria: free digital library card",
+      "category": "study",
+      "universities": "all",
+      "audience": "everyone",
+      "description": "Victorian residents can join State Library Victoria free (Access membership) for ebooks, ejournals, newspapers, databases, reference collections and bookable meeting rooms and studios.",
+      "howToGet": [
+        "Go to State Library Victoria's Membership page.",
+        "Choose 'Free Access' and select Join.",
+        "Complete the online sign-up form."
+      ],
+      "whatToPrepare": [],
+      "watchOuts": [
+        "The free card is for Victorian residents.",
+        "The 6 million titles are for reference within the Library.",
+        "The paid Student membership ($78/year) is optional; you don't need it to get the free card."
+      ],
+      "sourceUrl": "https://www.slv.vic.gov.au/membership",
+      "sourceName": "State Library Victoria: Membership",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "isealp-free-legal-advice",
+      "title": "Free legal advice on work and renting for international students",
+      "category": "work",
+      "universities": "all",
+      "audience": "international",
+      "description": "International students can get free, confidential legal advice on unpaid wages, work rights, sham contracts, unfair dismissal, bonds, rent increases and evictions through Study Melbourne's ISEALP.",
+      "howToGet": [
+        "Contact the Study Melbourne Hub on 1800 056 449 or by email from the Study Melbourne page.",
+        "The Hub team points you to online resources or refers you for an ISEALP appointment.",
+        "Attend in person at the Study Melbourne Hub (17 Hardware Lane, Melbourne), by phone or online."
+      ],
+      "whatToPrepare": [],
+      "watchOuts": [
+        "It's for international students; appointments are by referral.",
+        "Advice is on employment and accommodation issues only."
+      ],
+      "sourceUrl": "https://studymelbourne.vic.gov.au/living-here/help-in-tough-times/get-legal-advice/free-employment-and-accommodation-legal-advice",
+      "sourceName": "Study Melbourne: Free employment and accommodation legal advice",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "fair-work-help-student-visa",
+      "title": "Fair Work Ombudsman: free help if you're underpaid on a student visa",
+      "category": "work",
+      "universities": "all",
+      "audience": "international",
+      "description": "Student visa holders have the same minimum workplace rights as everyone else. The Fair Work Ombudsman gives free advice and help, and your visa won't be cancelled for contacting them.",
+      "howToGet": [
+        "Check your pay with the free Pay and Conditions tool on the Fair Work website.",
+        "Read the International Students fact sheet about your rights at work.",
+        "Contact the Fair Work Ombudsman on 13 13 94, or call TIS on 131 450 and ask them to call Fair Work for help in your language."
+      ],
+      "whatToPrepare": ["Your payslips and a record of the hours you worked"],
+      "watchOuts": [
+        "Working beyond your visa's hour limits may still breach your visa, even though you're entitled to be paid for all hours worked.",
+        "Check your visa conditions on VEVO or with Home Affairs."
+      ],
+      "sourceUrl": "https://www.fairwork.gov.au/find-help-for/visa-holders-migrants",
+      "sourceName": "Fair Work Ombudsman: Visa holders and migrants",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "monash-free-counselling",
+      "title": "Monash: free counselling on campus or by video",
+      "category": "health",
+      "universities": ["monash"],
+      "audience": "everyone",
+      "description": "Monash students get free counselling (in person on campus or Telehealth video) for stress, anxiety, depression, loneliness, relationships and more, plus a specialist sexual harm and family violence counsellor.",
+      "howToGet": [
+        "Book an appointment online via the Monash counselling page, or call University Health Services on (03) 9905 3175.",
+        "Choose an in-person campus appointment or a Telehealth (video) consultation.",
+        "For after-hours support, use the 24/7 services listed on the page."
+      ],
+      "whatToPrepare": [],
+      "watchOuts": [
+        "Free only for Monash students.",
+        "The specialist sexual harm and family violence counsellor is at Clayton or via Telehealth."
+      ],
+      "sourceUrl": "https://www.monash.edu/students/support/health/counselling",
+      "sourceName": "Monash: Counselling for students",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "rmit-free-counselling",
+      "title": "RMIT: free counselling and psychological services",
+      "category": "health",
+      "universities": ["rmit"],
+      "audience": "everyone",
+      "description": "Free, confidential short-term counselling for currently enrolled RMIT students located in Australia, starting with a 30-minute intake then 50-minute sessions if needed.",
+      "howToGet": [
+        "Book an intake appointment online: log in with your RMIT ID and select 'Counselling' as the service.",
+        "Or call Student Connect on +61 3 9925 5000 and choose 'Counselling' (9am–5pm Mon–Thu, 10am–5pm Fri).",
+        "Attend the intake (in person or online); if counselling fits, they book you a 50-minute session."
+      ],
+      "whatToPrepare": [
+        "RMIT ID number and password",
+        "Time to fill in intake forms at your first session"
+      ],
+      "watchOuts": [
+        "Closed 25 December 2026 to 4 January 2027; for urgent support call 1300 305 737 or text 0488 884 162 (24/7).",
+        "Not available to students located outside Australia.",
+        "New intake slots are released every two weeks and wait times can be long."
+      ],
+      "sourceUrl": "https://www.rmit.edu.au/students/support-services/health-safety-wellbeing/mental-health-counselling/counselling",
+      "sourceName": "RMIT: Counselling and Psychological Services",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "rusu-free-food",
+      "title": "RMIT: free breakfast, lunch and groceries from RUSU",
+      "category": "food",
+      "universities": ["rmit"],
+      "audience": "everyone",
+      "description": "RUSU runs free breakfast, Chill N Grill lunch, Free Fruit Fridays and Compass Cupboard free groceries for RMIT students during semester, plus $5 meals at Realfoods Canteen.",
+      "howToGet": [
+        "Check the RUSU Free Food page for times and campuses.",
+        "Free breakfast: weeks 2–12, 9.30–11am. Chill N Grill: 12–2pm.",
+        "For groceries, go to Compass Cupboard (City: Wednesdays 1pm–3:30pm) with your own bag."
+      ],
+      "whatToPrepare": [
+        "RMIT student card (needed for $5 Realfoods meals)",
+        "Your own grocery bag for Compass Cupboard"
+      ],
+      "watchOuts": [
+        "Weekly free food events have finished for 2026 and return in 2027.",
+        "Food runs out; Compass Cupboard spots are limited.",
+        "Semester weeks only, excluding mid-semester break for Compass Cupboard."
+      ],
+      "sourceUrl": "https://rusu.rmit.edu.au/freefood/",
+      "sourceName": "RUSU: Free Food",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "umsu-union-mart",
+      "title": "UniMelb: free food and household items at Union Mart",
+      "category": "food",
+      "universities": ["unimelb"],
+      "audience": "everyone",
+      "description": "Union Mart gives all UniMelb students free food, drinks, household products and FareShare frozen meals using 50 points per week, no questions asked.",
+      "howToGet": [
+        "Go to Union Mart, Room G30, Building 1888, Parkville (open every day during semester).",
+        "Pick items worth up to 50 points (resets Sunday), within product caps.",
+        "Other campuses: Southbank (Tuesdays 12–1:30pm), Werribee, Burnley and Northern Hospital.",
+        "Need more? Apply for the Union Mart reserve fund."
+      ],
+      "whatToPrepare": [],
+      "watchOuts": [
+        "50 points per week; points don't roll over.",
+        "Some items have caps depending on stock.",
+        "Hours are for semester; check the page during breaks."
+      ],
+      "sourceUrl": "https://umsu.unimelb.edu.au/support/welfare/union-mart/",
+      "sourceName": "UMSU: Union Mart",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "deakin-ptv-concession",
+      "title": "Deakin: PTV concession fares via StudentConnect",
+      "category": "transport",
+      "universities": ["deakin"],
+      "audience": "domestic",
+      "description": "Once you have your Deakin Card, you can apply for a PTV concession card so you pay the concession fare instead of full price on Victorian public transport.",
+      "howToGet": [
+        "Get your Deakin Card first (order online via the Deakin Card ID form, or get one on the spot at a campus).",
+        "Log in to StudentConnect and apply via the Transport Concession link in Personal Details.",
+        "If eligible, you'll receive a completed form by email - print it and take it to a PTV office."
+      ],
+      "whatToPrepare": ["Your Deakin Card", "The printed form emailed to you"],
+      "watchOuts": [
+        "Generally available only to domestic students.",
+        "You only get the form if StudentConnect assesses you as eligible."
+      ],
+      "sourceUrl": "https://www.deakin.edu.au/students/new-students/new-domestic-students/digital-setup/deakin-card",
+      "sourceName": "Deakin: Deakin Card (PTV concession)",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "deakin-free-counselling",
+      "title": "Deakin: free short-term counselling for enrolled students",
+      "category": "health",
+      "universities": ["deakin"],
+      "audience": "everyone",
+      "description": "Deakin's psychologists and social workers (CAPS) offer free, confidential, short-term counselling - about 50-minute sessions - to current students located in Australia.",
+      "howToGet": [
+        "Book through the CAPS online booking portal linked from the Counselling page ('Book an appointment').",
+        "Tell them when booking if you'd prefer a male or female counsellor.",
+        "Outside hours, call the After-Hours Mental Health Support Line on 1300 239 002 or text 0485 829 309."
+      ],
+      "whatToPrepare": [],
+      "watchOuts": [
+        "Usually a maximum of six sessions; longer-term needs get referred to community services.",
+        "Appointments can be booked up to a week ahead; peak periods can mean a two-week wait.",
+        "Must be enrolled in a Deakin course with a valid student number and located in Australia (overseas students are referred elsewhere).",
+        "The after-hours line is not an emergency service - call 000 in an emergency."
+      ],
+      "sourceUrl": "https://www.deakin.edu.au/students/student-life-and-services/health-wellbeing-and-safety/hwb/counselling/about-our-service",
+      "sourceName": "Deakin: About our counselling service",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "deakin-dusa-food-pantry",
+      "title": "Deakin: free groceries at the DUSA Food Pantry",
+      "category": "food",
+      "universities": ["deakin"],
+      "audience": "everyone",
+      "description": "DUSA's Food Pantry gives Deakin students free ingredients (fruit, veg and pantry staples) to cook meals, at Burwood, Waurn Ponds, Waterfront and Warrnambool campuses.",
+      "howToGet": [
+        "Check the 2026 Food Pantry events for your campus on the DUSA Food Pantry page.",
+        "For Burwood, Waurn Ponds and Waterfront, register in advance - registrations go live the Friday before each event.",
+        "Turn up on the day and collect your groceries."
+      ],
+      "whatToPrepare": [],
+      "watchOuts": [
+        "Runs as scheduled events on selected weeks, not every day.",
+        "Registration is required at Burwood, Waurn Ponds and Waterfront.",
+        "If you're struggling between events, DUSA's Survival Centre stocks free essential food and grocery items."
+      ],
+      "sourceUrl": "https://www.dusa.org.au/food-pantry",
+      "sourceName": "DUSA: Food Pantry",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "deakin-7-food-vouchers",
+      "title": "Deakin: $7 food voucher every Monday and Thursday (until 17 Dec)",
+      "category": "food",
+      "universities": ["deakin"],
+      "audience": "everyone",
+      "description": "Collect a $7 food voucher on Mondays and Thursdays at participating Deakin cafes (Burwood, Waterfront, Waurn Ponds, Warrnambool) to put towards food of your choice.",
+      "howToGet": [
+        "On a Monday or Thursday, go to a participating cafe: Burwood Pantry or The Social (Burwood), Waterfront Pantry, Union Green Kitchen (Waurn Ponds) or Hopkins River Cafe (Warrnambool).",
+        "Show your Deakin Student ID card to collect the voucher.",
+        "Spend it the same day on food at a participating cafe."
+      ],
+      "whatToPrepare": ["Your Deakin Student ID card"],
+      "watchOuts": [
+        "Runs only from 2 November until Thursday 17 December 2026.",
+        "One voucher per student per day, valid only on the day issued.",
+        "Food only - no drinks, including coffee. No change or credit for purchases under $7."
+      ],
+      "sourceUrl": "https://www.deakin.edu.au/students/student-life-and-services/get-involved/wellbeing-at-deakin/$7-student-food-vouchers",
+      "sourceName": "Deakin: $7 student food vouchers",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": true,
+      "endsOn": "2026-12-17",
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "deakin-hardship-loans-vouchers",
+      "title": "Deakin: interest-free loans, laptops and grocery vouchers in hardship",
+      "category": "money",
+      "universities": ["deakin"],
+      "audience": "everyone",
+      "description": "One application gets you assessed for an interest-free loan up to $2,000, a free refurbished laptop, or a one-off Woolworths essentials voucher if financial hardship is affecting your study.",
+      "howToGet": [
+        "Gather your supporting documents.",
+        "Complete the single financial assistance application form on the Financial hardship page ('Apply now').",
+        "Expect to hear back within 3 business days; payment can take a minimum of one to two weeks."
+      ],
+      "whatToPrepare": [
+        "Photo ID (passport, driver's licence or Deakin Card)",
+        "Bank statements for the last 3 months",
+        "Proof of annual income (tax return or payslips)",
+        "Your annual expenses (rent, utilities, spending)",
+        "Details of any Centrelink payments",
+        "Documents supporting the specific expense (e.g. rental agreement, eviction notice, outstanding bill)"
+      ],
+      "watchOuts": [
+        "You're always considered for a loan first; loans must be repaid (generally within two years).",
+        "Loans of $501-$2,000 need a guarantor who isn't a student or staff member of any Australian university; first-year, first-period students need a guarantor and are capped at $500.",
+        "Must be enrolled in an award course, living in Australia and at least 18; loans can't pay tuition fees.",
+        "Missed repayments can lead to an encumbrance blocking library access, transcripts and graduation."
+      ],
+      "sourceUrl": "https://www.deakin.edu.au/students/enrolment-and-fees/financial-assistance/financial-support",
+      "sourceName": "Deakin: Financial hardship",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "deakin-free-microsoft-office",
+      "title": "Deakin: free Microsoft Office and 1TB OneDrive",
+      "category": "tech",
+      "universities": ["deakin"],
+      "audience": "everyone",
+      "description": "Deakin students get free software from the Deakin Software Library, including the Microsoft Office suite (Word, Excel, PowerPoint, Teams) with 1TB of OneDrive storage, plus Zoom, Adobe Express and EndNote.",
+      "howToGet": [
+        "Go to the Deakin Software Library from the 'Setting up your devices' page.",
+        "Download and install Microsoft Office and any other programs you need."
+      ],
+      "whatToPrepare": [],
+      "watchOuts": [
+        "You still need your own reliable computer - Deakin says a phone or tablet is unlikely to be enough; hardship assistance can help if you can't buy one."
+      ],
+      "sourceUrl": "https://www.deakin.edu.au/students/new-students/new-domestic-students/digital-setup/setting-up-your-devices",
+      "sourceName": "Deakin: Setting up your devices",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "latrobe-ptv-concession",
+      "title": "La Trobe: PTV concession form emailed to eligible students",
+      "category": "transport",
+      "universities": ["latrobe"],
+      "audience": "domestic",
+      "description": "Eligible La Trobe students are automatically emailed a pre-filled application form for the Victorian public transport concession card; international undergrads can buy a 50%-off International Student Travel Pass.",
+      "howToGet": [
+        "Watch your La Trobe student email - eligible students are automatically sent a pre-filled concession application form.",
+        "International and NZ undergraduates: buy an International Student Travel Pass for 90, 180 or 365 days at 50% of the full pass fare."
+      ],
+      "whatToPrepare": [],
+      "watchOuts": [
+        "Only eligible students receive the form; the page points to the PTV concession card FAQ for details.",
+        "The International Student Travel Pass needs full-time enrolment in a diploma, advanced diploma, associate degree or bachelor degree."
+      ],
+      "sourceUrl": "https://www.latrobe.edu.au/transport-central/public-transport/fares-and-zones",
+      "sourceName": "La Trobe: Fares and Zones",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "latrobe-free-counselling",
+      "title": "La Trobe: free short-term counselling for enrolled students",
+      "category": "health",
+      "universities": ["latrobe"],
+      "audience": "everyone",
+      "description": "La Trobe offers free, confidential, short-term counselling to currently enrolled students - about 50-minute appointments in person, by phone or via Zoom, with specialist options available.",
+      "howToGet": [
+        "Complete the online counselling request form ('Book a counselling appointment') on the Counselling page.",
+        "The Wellbeing team reviews your request and connects you with the most appropriate support.",
+        "Choose in person, phone or Zoom; you can ask for specialist counselling (e.g. LGBTIQA+, men's health, multifaith, sexual violence support)."
+      ],
+      "whatToPrepare": [],
+      "watchOuts": [
+        "Short-term service - you may be referred to another service if it better suits your needs.",
+        "For currently enrolled students only.",
+        "Confidentiality has limits, e.g. where there's a risk of harm or disclosure is required by law."
+      ],
+      "sourceUrl": "https://www.latrobe.edu.au/students/services/wellbeing/counselling",
+      "sourceName": "La Trobe: Counselling and Mental Health",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "latrobe-feed-latrobe-food-bank",
+      "title": "La Trobe: free tote bag of food weekly at Feed La Trobe",
+      "category": "food",
+      "universities": ["latrobe"],
+      "audience": "everyone",
+      "description": "The Student Union's Feed La Trobe food bank at Bundoora lets La Trobe students take one tote bag of food and household items for free, once a week.",
+      "howToGet": [
+        "Go to Agora, Ground Floor, Shop 113 (next to the Post Office and ELT) at the Bundoora campus.",
+        "Visit Tuesdays, Wednesdays or Thursdays, 11am-2pm.",
+        "Choose up to one tote bag of items."
+      ],
+      "whatToPrepare": [],
+      "watchOuts": [
+        "Once per week, one tote bag only.",
+        "Opening depends on supply and volunteers.",
+        "This is the Bundoora service; other campuses have their own student pantries."
+      ],
+      "sourceUrl": "https://www.latrobesu.org.au/support/freefood/",
+      "sourceName": "La Trobe Student Union: Free Food",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "latrobe-emergency-aid",
+      "title": "La Trobe: $250 Emergency Aid for a one-off crisis",
+      "category": "money",
+      "universities": ["latrobe"],
+      "audience": "everyone",
+      "description": "If an unexpected one-off emergency leaves you in financial difficulty, you may get a one-off AUD$250 Emergency Aid payment on a digital prepaid Mastercard, usually processed within 1 working day.",
+      "howToGet": [
+        "Check StudentOnLine that you have no financial sanctions and your mobile number is correct.",
+        "Check your phone supports NFC/contactless payments (if not, email scholarships@latrobe.edu.au before applying).",
+        "Complete the online Emergency Aid application describing your circumstances.",
+        "If approved, follow the text message instructions to access your digital Mastercard."
+      ],
+      "whatToPrepare": [
+        "Evidence of your circumstances (you may be asked for it)",
+        "A smartphone that supports NFC/contactless payments"
+      ],
+      "watchOuts": [
+        "Must be enrolled in an undergraduate or postgraduate degree and studying and located in Australia.",
+        "Only one payment per semester, and only for an unexpected one-off emergency.",
+        "Students enrolled through partner institutions, including online providers, aren't eligible.",
+        "The card balance can't be redeemed for cash."
+      ],
+      "sourceUrl": "https://www.latrobe.edu.au/students/services/financial-and-legal/emergency-aid",
+      "sourceName": "La Trobe: Emergency Aid",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "latrobe-free-microsoft-365",
+      "title": "La Trobe: free Microsoft 365 on up to 15 devices",
+      "category": "tech",
+      "universities": ["latrobe"],
+      "audience": "everyone",
+      "description": "While studying at La Trobe you get the Microsoft Office suite free through your student account - install on up to 5 PCs/Macs, 5 tablets and 5 mobiles - plus 30GB OneDrive.",
+      "howToGet": [
+        "Log in to Microsoft 365 with your student account (username format 12345678@students.ltu.edu.au).",
+        "Click 'Install Apps' at the top right, select 'Microsoft 365 apps', then 'Install Office'.",
+        "Run the installer once downloaded; on iOS/Android install apps individually from the app store."
+      ],
+      "whatToPrepare": [],
+      "watchOuts": [
+        "Free only while you're studying at La Trobe.",
+        "Installing it removes any personal Office version already on your computer - keep your own media.",
+        "Your login username isn't your email address."
+      ],
+      "sourceUrl": "https://www.latrobe.edu.au/students/services/it/microsoft365",
+      "sourceName": "La Trobe: Microsoft 365",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "latrobe-careers",
+      "title": "La Trobe: free Career Ready drop-ins and CareerHub",
+      "category": "work",
+      "universities": ["latrobe"],
+      "audience": "everyone",
+      "description": "La Trobe's free career services include Career Ready drop-in sessions for personalised advice, workshops, free LinkedIn Learning courses and CareerHub listings for jobs, internships and volunteering.",
+      "howToGet": [
+        "Join a Career Ready drop-in session for advice on anything from career options to interview prep.",
+        "Use CareerHub for jobs, events, mentoring and career tools.",
+        "Or email the Career Ready team with your question."
+      ],
+      "whatToPrepare": [],
+      "watchOuts": [],
+      "sourceUrl": "https://www.latrobe.edu.au/students/services/careers",
+      "sourceName": "La Trobe: Career services",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "swinburne-ptv-concession",
+      "title": "Swinburne: 50% off public transport for eligible students",
+      "category": "transport",
+      "universities": ["swinburne"],
+      "audience": "domestic",
+      "description": "Local full-time undergraduates can get a PTV Tertiary Student ID to use a concession myki (50% off across Victoria); international students may get a 50%-off International Student Travel Pass.",
+      "howToGet": [
+        "Local full-time undergrads: apply for a Tertiary Student ID card from Public Transport Victoria (PTV), then travel on a concession myki.",
+        "International students: get an International Student Travel Pass code at the international counter at StudentHQ or by emailing internationalshq@swinburne.edu.au.",
+        "Use the code to buy your discounted myki pass on the PTV website."
+      ],
+      "whatToPrepare": [],
+      "watchOuts": [
+        "The Tertiary Student ID route is listed for local full-time undergraduate students only.",
+        "If you hold a Low Income Health Care Card, that also gets you 50% off public transport."
+      ],
+      "sourceUrl": "https://www.swinburne.edu.au/life-at-swinburne/getting-started-at-swinburne/student-discounts-concessions/",
+      "sourceName": "Swinburne: Student discounts and concessions",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "swinburne-free-counselling",
+      "title": "Swinburne: free counselling with Health Services",
+      "category": "health",
+      "universities": ["swinburne"],
+      "audience": "everyone",
+      "description": "Swinburne's counsellors and social workers give free, confidential support at Hawthorn, Croydon and Wantirna - book online via HotDoc, plus a 24/7 student wellbeing line.",
+      "howToGet": [
+        "Register once for health and wellbeing services, then book online through the HotDoc app (Hawthorn).",
+        "For Croydon or Wantirna, contact Health Services: healthservice@swinburne.edu.au or +61 3 9214 8483.",
+        "Need to talk now? Call the student wellbeing support line on 1300 854 144 or text +61 488 884 145."
+      ],
+      "whatToPrepare": [],
+      "watchOuts": [
+        "Appointments are required and must be booked in advance.",
+        "Counselling is free, but psychiatry services are charged, with fees of $60-$275 for missed psychiatrist appointments without 48 hours' notice."
+      ],
+      "sourceUrl": "https://www.swinburne.edu.au/life-at-swinburne/student-support-services/health-wellbeing/counselling-services/",
+      "sourceName": "Swinburne: Counselling services",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "swinburne-finance-housing-advisor",
+      "title": "Swinburne: hardship grants and food/transport vouchers via advisor",
+      "category": "money",
+      "universities": ["swinburne"],
+      "audience": "everyone",
+      "description": "Swinburne's Student Finance and Housing Advisor can help with financial hardship grants, hardship vouchers for food and transport, budgeting, and government and community support.",
+      "howToGet": [
+        "Drop in during opening hours at the Careers Launchpad (24 Wakefield St) or Success Hub (John St, under the Atrium), Hawthorn campus.",
+        "Or book an appointment by emailing financeandhousing@swinburne.edu.au (Croydon/Wantirna students should email to book)."
+      ],
+      "whatToPrepare": [],
+      "watchOuts": [
+        "Drop-ins are first-come, first-served at Hawthorn.",
+        "The advisor can't apply for Centrelink, accommodation or employment on your behalf.",
+        "The page says what 'may be available' - grants and vouchers aren't guaranteed."
+      ],
+      "sourceUrl": "https://www.swinburne.edu.au/life-at-swinburne/student-support-services/financial-support-advice/",
+      "sourceName": "Swinburne: Financial support and advice",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "swinburne-free-office-365",
+      "title": "Swinburne: free Microsoft Office 365 on up to five devices",
+      "category": "tech",
+      "universities": ["swinburne"],
+      "audience": "everyone",
+      "description": "Current Swinburne students can use Office 365 online and install the latest Office apps (Word, Excel, PowerPoint, Outlook, OneNote and more) free on up to five PCs or Macs.",
+      "howToGet": [
+        "Go to the Office 365 download linked on the Student systems page.",
+        "Log in with your student username (StudentNumber@student.swin.edu.au) and install."
+      ],
+      "whatToPrepare": [],
+      "watchOuts": ["For current students only.", "Five-device limit."],
+      "sourceUrl": "https://www.swinburne.edu.au/life-at-swinburne/student-support-services/study-learning-support/student-systems-hardware-software/",
+      "sourceName": "Swinburne: Student systems, hardware and software",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "swinburne-careers-launchpad",
+      "title": "Swinburne: free career drop-ins at the Careers Launchpad",
+      "category": "work",
+      "universities": ["swinburne"],
+      "audience": "everyone",
+      "description": "Drop into the Careers Launchpad (Hawthorn) for a 10-minute chat on resumes, cover letters, internships or career options, or book a 30-minute consultation; SwinEmploy has jobs and events.",
+      "howToGet": [
+        "Drop in to the Careers Launchpad, 24 Wakefield St, Hawthorn (no appointment needed).",
+        "Use SwinEmploy for jobs, tools, events and online Q&A.",
+        "Need more help? Book a 30-minute face-to-face, phone or video appointment with a career consultant."
+      ],
+      "whatToPrepare": [],
+      "watchOuts": [
+        "Summer hours: campus closed 21 Dec 2026 to 8 Jan 2027, fully closed 25 Dec to 3 Jan (SwinEmploy self-service only); online appointments 21-24 Dec and 4-8 Jan.",
+        "Reopens 11 Jan with reduced hours (Mon-Fri 10am-3pm); regular hours resume 27 Jan."
+      ],
+      "sourceUrl": "https://www.swinburne.edu.au/life-at-swinburne/careers-employment/career-services/",
+      "sourceName": "Swinburne: Career services",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "vu-free-counselling",
+      "title": "VU: free counselling for enrolled students",
+      "category": "health",
+      "universities": ["vu"],
+      "audience": "everyone",
+      "description": "Free, confidential one-on-one counselling with professionally trained counsellors about anything affecting your time at VU, study-related or not. In person at City, Footscray Park or St Albans, or by phone/video.",
+      "howToGet": [
+        "Call 03 9919 5400 or email student.counselling@vu.edu.au to request an appointment.",
+        "Complete the client registration form sent to your student email at least one day before your appointment.",
+        "Attend in person (City Campus Level 1; Footscray Park Building M Level 3; St Albans Building 4N, 101) or by phone or video call."
+      ],
+      "whatToPrepare": [
+        "Completed client registration form (sent to your VU student email)"
+      ],
+      "watchOuts": [
+        "Appointment-based only: Monday to Friday, 9am to 4.30pm.",
+        "Not a crisis service. In a life-threatening emergency call 000.",
+        "After hours, VU's 24/7 Mental Health Support Line is 1300 511 971 (text 0485 908 389)."
+      ],
+      "sourceUrl": "https://www.vu.edu.au/student-experience/advice-support/counselling-mental-health/student-counselling-appointments",
+      "sourceName": "VU: Student counselling appointments",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "vu-free-frozen-meals",
+      "title": "VU: free SecondBite frozen meals at Footscray Park",
+      "category": "food",
+      "universities": ["vu"],
+      "audience": "everyone",
+      "description": "Free healthy frozen meal packs (single-serve or 3-4 serve) from SecondBite, collected at Footscray Park three afternoons a week. No registration; VU aims for at least five meal portions per student per week.",
+      "howToGet": [
+        "Go to Footscray Park Campus, Building M, ground level, next to VUHQ (opposite M124).",
+        "Turn up during collection times: Mondays 1-3.30pm, Tuesdays 1-3.30pm, Thursdays 2-4.30pm.",
+        "Show your VU Student ID and take your meal packs home."
+      ],
+      "whatToPrepare": [
+        "VU Student ID (digital ID in the VU App or physical card)",
+        "A bag to carry meals home (an insulated bag is recommended)"
+      ],
+      "watchOuts": [
+        "Holiday closure: last service Thursday 10 December 2026; meals return Monday 8 February 2027.",
+        "Current VU students only, and you must collect your own meals (email studentmeals@vu.edu.au if unwell to nominate someone).",
+        "No set menu and dietary requirements can't be guaranteed; vegetarian/vegan supply is limited.",
+        "Only available to Melbourne students, collected from Footscray Park."
+      ],
+      "sourceUrl": "https://www.vu.edu.au/student-experience/advice-support/cost-of-living-financial-support/free-meals-for-vu-students",
+      "sourceName": "VU: Free meals for VU students",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "vu-student-welfare-emergency-help",
+      "title": "VU: Student Welfare emergency financial help and money advice",
+      "category": "money",
+      "universities": ["vu"],
+      "audience": "everyone",
+      "description": "VU's Student Welfare service gives free, confidential support on money, welfare and housing, including emergency financial assistance for needs like groceries and clothing, budgeting advice and help with grants.",
+      "howToGet": [
+        "Book an appointment with a Senior Welfare Advisor online (VU login required) from the Student Welfare page.",
+        "Explain your situation; the team can assess you for emergency financial assistance, grants, an exceptional circumstances fee extension or referrals."
+      ],
+      "whatToPrepare": [],
+      "watchOuts": [
+        "Emergency assistance is described for needs such as groceries and clothing; VU says it cannot provide funds to pay your course fees.",
+        "No dollar amounts or eligibility rules are published on the page; outcomes depend on the advisor's assessment."
+      ],
+      "sourceUrl": "https://www.vu.edu.au/student-experience/advice-support/student-welfare",
+      "sourceName": "VU: Student Welfare",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "vu-tertiary-concession-myki",
+      "title": "VU: request your tertiary concession card form through MyVU",
+      "category": "transport",
+      "universities": ["vu"],
+      "audience": "domestic",
+      "description": "Eligible full-time domestic students request a pre-filled Transport Victoria tertiary concession form in MyVU, then collect the card at a staffed station to travel on a concession myki at 50% off full fare.",
+      "howToGet": [
+        "Set up your digital VU student ID in the VU App (its photo is used on the form).",
+        "Log in to MyVU and select \"request a public transport concession card\"; check your details and submit.",
+        "VU emails the pre-filled form to your student email. Print the form and photo.",
+        "Take it to a staffed train station (or PTV hub) to get your Transport Victoria tertiary concession card, then buy and use a concession myki."
+      ],
+      "whatToPrepare": [
+        "Digital VU student ID set up in the VU App",
+        "Printed application form and photo emailed by VU"
+      ],
+      "watchOuts": [
+        "Not eligible: postgraduate, international full-fee, apprentice, part-time and off-campus students.",
+        "Must be enrolled full-time in an approved course of 10 weeks or longer.",
+        "Your VU student ID is not a concession card; carry your concession proof when travelling or risk a fine.",
+        "Eligible international students use the International Student Travel Pass (code from VU) instead."
+      ],
+      "sourceUrl": "https://www.vu.edu.au/about-vu/news-events/vu-blog/how-to-get-a-student-myki",
+      "sourceName": "VU blog: How to get a student myki",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "vu-free-office-365",
+      "title": "VU: free Office 365 on up to 5 personal devices",
+      "category": "tech",
+      "universities": ["vu"],
+      "audience": "everyone",
+      "description": "Currently enrolled VU students can download and install Office 365 for free on up to 5 personal computers/devices (Windows, Mac, iPhone, Android), usable offline or online.",
+      "howToGet": [
+        "Log in to your VU student email account.",
+        "Follow Microsoft's instructions for installing Microsoft 365 apps.",
+        "If asked to sign in with a work account, use your student username, e.g. s0000000@live.vu.edu.au."
+      ],
+      "whatToPrepare": ["Your VU student email login"],
+      "watchOuts": [
+        "Connect to the internet at least once every 30 days to keep it activated.",
+        "The licence expires once you graduate."
+      ],
+      "sourceUrl": "https://www.vu.edu.au/about-vu/facilities-services-retail/services-retail/it-services/download-apps-software/office-365-for-students-staff",
+      "sourceName": "VU IT Services: Office 365 for students & staff",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "vu-careers-hub",
+      "title": "VU: Careers Hub job coaching, career consultations and drop-ins",
+      "category": "work",
+      "universities": ["vu"],
+      "audience": "everyone",
+      "description": "Job coaches and career counsellors help with job search, applications, interviews and career planning. Book online or drop in at Footscray Park or City Tower; also a jobs portal with AI resume feedback.",
+      "howToGet": [
+        "Book a virtual or face-to-face appointment (job coaching or career consultation) from the VU Careers Hub page.",
+        "Or drop in at Footscray Park or City Tower, Monday to Friday, 10am-4pm.",
+        "Email careershub@vu.edu.au after hours; use the VU Jobs Portal for listings and AI resume/mock interview tools."
+      ],
+      "whatToPrepare": [],
+      "watchOuts": [
+        "Drop-ins and chat are weekdays 10am-4pm only.",
+        "Resume reviews and templates are offered through the Student Hub rather than in appointments."
+      ],
+      "sourceUrl": "https://www.vu.edu.au/student-experience/careers-employability/vu-careers-hub",
+      "sourceName": "VU Careers Hub",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "federation-free-counselling",
+      "title": "Federation: up to six free counselling sessions a year",
+      "category": "health",
+      "universities": ["federation"],
+      "audience": "everyone",
+      "description": "Free, confidential short-term counselling for students living in Australia: up to six sessions per calendar year, up to 50 minutes each, in person, by phone or on Microsoft Teams. No GP referral or Medicare card needed.",
+      "howToGet": [
+        "Log in to the counselling booking system from the 'Speak with a counsellor' page and pick a time.",
+        "Or phone (03) 5327 9470, or email counselling@federation.edu.au with your student ID, phone number and preferred days/times.",
+        "Complete the registration form if asked after booking."
+      ],
+      "whatToPrepare": [
+        "Valid Federation student ID",
+        "For email bookings: student ID, phone number and preferred days and times"
+      ],
+      "watchOuts": [
+        "Capped at six free sessions per calendar year; longer-term needs are referred outside the university.",
+        "Doesn't provide diagnoses, ADHD/autism assessments, medication management or long-term therapy.",
+        "Students currently overseas should email isa@federation.edu.au; partner-provider students use their campus support.",
+        "Email requests may take longer to process."
+      ],
+      "sourceUrl": "https://www.federation.edu.au/students/wellbeing/mental-health-and-counselling-support/talk-to-a-counsellor-about-your-wellbeing/",
+      "sourceName": "Federation: Speak with a counsellor",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "federation-nourishment-nook-pantry",
+      "title": "Federation: free groceries at the Nourishment Nook pantry",
+      "category": "food",
+      "universities": ["federation"],
+      "audience": "everyone",
+      "description": "Free food pantry open to all Federation students: pantry staples like canned fruit and veg, cereals, rice, flour and hygiene products. One shopping bag per week, at weekly sessions on six campuses.",
+      "howToGet": [
+        "Book a visit for your campus session on the Nourishment Nook page: Berwick Tue 10-11am, Camp St Wed 1-2pm, Gippsland Tue 10-11am, Melbourne City Tue 1-2pm, Mt Helen Tue 10-11am, SMB Thu 1-2pm.",
+        "Turn up at your booked session with a reusable bag and take what you need."
+      ],
+      "whatToPrepare": ["A booking for your session", "A reusable bag"],
+      "watchOuts": [
+        "Bookings are required due to high demand.",
+        "Limit of one shopping bag of items per week; stock depends on availability.",
+        "Much of the food comes from Foodbank Victoria and may be near its best-before date."
+      ],
+      "sourceUrl": "https://www.federation.edu.au/students/wellbeing/cost-of-living-and-housing-support/pantry/",
+      "sourceName": "Federation: Nourishment Nook food pantry",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "federation-hardship-support-grant",
+      "title": "Federation: FedSuccess Hardship Support Grant up to $1,200",
+      "category": "money",
+      "universities": ["federation"],
+      "audience": "everyone",
+      "description": "One-off grant for TAFE, undergrad or postgrad students whose significant financial hardship affects their study: $1,200 for full-time, $600 for part-time. 2027 round opens 4 Jan 2027.",
+      "howToGet": [
+        "From 12am 4 January 2027, open the 2027 FedSuccess Hardship Support Grant in Federation's Scholarships and Grants portal.",
+        "Complete the Pre-Application Form using your Federation student email (private emails are deemed ineligible).",
+        "If assessed as a hardship situation, you advance automatically to the full application form; complete it and upload evidence.",
+        "Your application and documents are then assessed."
+      ],
+      "whatToPrepare": [
+        "Bank statements for the past two months showing hardship",
+        "Evidence of hardship, e.g. due/overdue bills, debts, fines, job loss, medical issues",
+        "A statement or evidence explaining how hardship is affecting your course participation and progression"
+      ],
+      "watchOuts": [
+        "The 2026 round closed 4 December 2026; the 2027 round runs 4 Jan 2027 until 5pm 3 Dec 2027 or until funds run out.",
+        "Full $1,200 requires full-time enrolment for the whole of 2027.",
+        "New starters in Semester 1 2027 are ineligible until after census date 31 March 2027 (Semester 2: 15 August 2027).",
+        "One grant per year; not for tuition, SSAF, visa charges, non-essential travel or debts, or buying a vehicle. No evidence = ineligible."
+      ],
+      "sourceUrl": "https://federation.smapply.io/prog/2027_fedsuccess_-_hardship_support_grant/",
+      "sourceName": "Federation Scholarships and Grants portal: 2027 Hardship Support Grant",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "federation-vpt-concession",
+      "title": "Federation: 50% off Victorian public transport with a VPT concession card",
+      "category": "transport",
+      "universities": ["federation"],
+      "audience": "domestic",
+      "description": "Eligible students can get 50% off Victorian public transport by completing a Victorian Public Transport (VPT) concession form and buying a VPT concession card at a staffed station.",
+      "howToGet": [
+        "Go to Federation's Cost of living and housing support page and follow the link to the correct form and instructions (they differ for domestic and international students).",
+        "Complete the VPT concession form.",
+        "Buy your VPT concession card at a staffed station, then travel on concession fares."
+      ],
+      "whatToPrepare": ["Completed VPT concession form"],
+      "watchOuts": [
+        "Postgraduate and part-time students are not eligible for a VPT concession card (a Health Care Card may still get you concessions).",
+        "Your student ID alone does not entitle you to concession fares; carry both your student ID and VPT concession card when travelling."
+      ],
+      "sourceUrl": "https://www.federation.edu.au/students/wellbeing/cost-of-living-and-housing-support/",
+      "sourceName": "Federation: Cost of living and housing support",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "federation-free-office-365",
+      "title": "Federation: free Microsoft Office 365 download for students",
+      "category": "tech",
+      "universities": ["federation"],
+      "audience": "everyone",
+      "description": "Once your Federation student ID, password and account are active, you can download Microsoft Office 365 for free for Mac or Windows, alongside your student email and other online systems.",
+      "howToGet": [
+        "Get your Federation student ID and password and activate your account.",
+        "Sign in and download Microsoft Office 365 for Mac or Windows.",
+        "For setup help, use the Learning tools support hub, Library peer support, or submit an IT support ticket."
+      ],
+      "whatToPrepare": [
+        "Federation student ID and password (activated account)"
+      ],
+      "watchOuts": ["Only available after your student account is activated."],
+      "sourceUrl": "https://www.federation.edu.au/students/student-essentials/online-systems/",
+      "sourceName": "Federation: Online systems",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "federation-careers-advisor",
+      "title": "Federation: free 30-minute careers advisor appointments",
+      "category": "work",
+      "universities": ["federation"],
+      "audience": "everyone",
+      "description": "Book a free, confidential 30-minute session with the Careers and Employability team for job application feedback, mock interviews, LinkedIn help, placement prep and more. Available up to two years after graduating.",
+      "howToGet": [
+        "Book an appointment from the 'Speak with a careers advisor' page.",
+        "Meet in person (offices at Berwick, Mt Helen and Gippsland), by phone, by email or online."
+      ],
+      "whatToPrepare": [],
+      "watchOuts": [
+        "Advisors can explain course-to-employment pathways but can't advise which units to enrol in."
+      ],
+      "sourceUrl": "https://www.federation.edu.au/students/careers/speak-with-a-careers-advisor/",
+      "sourceName": "Federation: Speak with a careers advisor",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "acu-free-counselling",
+      "title": "ACU: up to six free counselling sessions a year",
+      "category": "health",
+      "universities": ["acu"],
+      "audience": "everyone",
+      "description": "Free, confidential counselling for all ACU students with psychologists or social workers: up to six sessions a year, in person, online or by phone. Plus a 24-hour mental health support line.",
+      "howToGet": [
+        "Log in to the Student Portal and book an appointment (in person, online or phone).",
+        "Or email the Melbourne campus counselling service (address on the Counselling services page); expect a reply within two working days."
+      ],
+      "whatToPrepare": [],
+      "watchOuts": [
+        "Short-term only: up to six sessions each year.",
+        "No diagnostic or crisis services; counsellors may refer you externally for complex issues.",
+        "For after-hours support call the ACU 24-Hour Mental Health Support Line on 1300 638 485 or text 0488 884 191; in an emergency dial 000."
+      ],
+      "sourceUrl": "https://www.acu.edu.au/student-life/student-services/counselling-services",
+      "sourceName": "ACU: Counselling services",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "acu-urgent-financial-hardship-grant",
+      "title": "ACU: Urgent Financial Hardship Grant ($100-$1,000)",
+      "category": "money",
+      "universities": ["acu"],
+      "audience": "everyone",
+      "description": "Equity grant of $100-$1,000 for current ACU students whose financial situation is affecting their ability to continue their studies, e.g. job loss, housing instability or food insecurity.",
+      "howToGet": [
+        "Open the Urgent Financial Hardship Grant page in ACU's scholarship finder.",
+        "Select 'View details and apply' while applications are open."
+      ],
+      "whatToPrepare": [],
+      "watchOuts": [
+        "The 2026 round ran 16 March to 30 November 2026 and is now closed; next-round dates aren't published yet.",
+        "Current students only. Detailed eligibility and evidence requirements are behind the apply link and weren't verified."
+      ],
+      "sourceUrl": "https://www.acu.edu.au/study-at-acu/fees-and-scholarships/find-a-scholarship/urgent-financial-hardship-grant",
+      "sourceName": "ACU: Urgent Financial Hardship Grant",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "acu-library-study-rooms",
+      "title": "ACU: bookable study rooms and after-hours library access",
+      "category": "study",
+      "universities": ["acu"],
+      "audience": "everyone",
+      "description": "Book group study rooms with seating, power and computers at every ACU campus library, including Melbourne's Raheen Library, and swipe in with your student card to study outside staffed hours.",
+      "howToGet": [
+        "Go to the Library's Study spaces page and choose your campus (e.g. Melbourne) under 'Book a study room'.",
+        "Pick a time (default 30-minute blocks) and use the drop-down to book longer.",
+        "For after-hours study, swipe your ACU student card at the Library entrance."
+      ],
+      "whatToPrepare": ["ACU student card (for after-hours access)"],
+      "watchOuts": [
+        "No hot food in Library spaces; cold food and covered drinks only.",
+        "Melbourne's library is Raheen Library, Building 420, 115 Victoria Parade, Fitzroy; check its opening hours before you go."
+      ],
+      "sourceUrl": "https://library.acu.edu.au/our-library/study-spaces",
+      "sourceName": "ACU Library: Study spaces",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "acu-careers-employability",
+      "title": "ACU: Careers and Employability appointments via CareerHub",
+      "category": "work",
+      "universities": ["acu"],
+      "audience": "everyone",
+      "description": "Career appointments, online advice, workshops, employer events, a graduate jobs directory and Application Assist resume/cover letter reviews. Graduates keep access for two years after completing.",
+      "howToGet": [
+        "Log in to ACU CareerHub to book an appointment, browse jobs and register for events.",
+        "Use Application Assist to build your resume, cover letter or selection criteria and submit it for review."
+      ],
+      "whatToPrepare": [],
+      "watchOuts": [
+        "Graduate access ends two years after completing your studies."
+      ],
+      "sourceUrl": "https://www.acu.edu.au/student-life/student-services/careers-and-employability",
+      "sourceName": "ACU: Careers and Employability",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "unimelb-caps-free-counselling",
+      "title": "UniMelb: Free counselling with CAPS",
+      "category": "health",
+      "universities": ["unimelb"],
+      "audience": "everyone",
+      "description": "Counselling and Psychological Services (CAPS) offers free, confidential, short-term counselling to currently enrolled students located in Australia, in person or online, plus free workshops and group programs.",
+      "howToGet": [
+        "Go to the CAPS Student appointments page and log in to book an initial appointment (bookable on the day or for the next day).",
+        "If no appointment is available, contact CAPS during opening hours and a counsellor can arrange a brief triage phone call."
+      ],
+      "whatToPrepare": [
+        "Arrive 10 minutes early to your first appointment to complete health and wellbeing questionnaires.",
+        "Tell CAPS in advance if you need an interpreter or have accessibility needs."
+      ],
+      "watchOuts": [
+        "Counselling is short-term; appointments run up to 50 minutes.",
+        "Initial appointments can be harder to get in peak semester times.",
+        "Students located offshore are not covered by CAPS counselling.",
+        "CAPS cannot always provide documentation such as Health Professional Reports."
+      ],
+      "sourceUrl": "https://services.unimelb.edu.au/counsel/making-an-appointment",
+      "sourceName": "University of Melbourne - CAPS Student appointments",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "unimelb-careers-advice",
+      "title": "UniMelb: Careers appointments and job application drop-ins",
+      "category": "work",
+      "universities": ["unimelb"],
+      "audience": "everyone",
+      "description": "Careers and Employability offers 20-minute one-on-one consultations with a Senior Careers Adviser and a peer-led Job Application Drop-In for resumes, cover letters and mock interviews.",
+      "howToGet": [
+        "Book a careers appointment online; sessions run via Zoom or in person at Level 1, Stop 1, 757 Swanston St.",
+        "For quick help, attend the Job Application Drop-In or Zoom-In (no booking) - check Careers Online event listings for times."
+      ],
+      "whatToPrepare": [
+        "Upload your resume to Smart Resume before an appointment about application documents."
+      ],
+      "watchOuts": [
+        "Limit of five appointments per half-year and one per week."
+      ],
+      "sourceUrl": "https://students.unimelb.edu.au/careers/get-advice/get-career-advice",
+      "sourceName": "University of Melbourne - Get career advice",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "monash-microsoft-365",
+      "title": "Monash: Free Microsoft 365 apps for students",
+      "category": "tech",
+      "universities": ["monash"],
+      "audience": "everyone",
+      "description": "Microsoft 365 (Word, Excel, Teams and more) is available to all current Monash students based in Australia, and can be installed on up to five personal devices.",
+      "howToGet": [
+        "Sign in to Microsoft 365 using your Monash account (Work or School account) via the Monash login page.",
+        "Select Apps in the left side bar, then Install apps > Microsoft 365 apps, and install Office on your device."
+      ],
+      "whatToPrepare": ["Your Monash account username and password."],
+      "watchOuts": [
+        "Only for students based in Australia.",
+        "Maximum of five personal devices at once - deactivate an old device before installing on a new one."
+      ],
+      "sourceUrl": "https://www.monash.edu/esolutions/software/microsoft-365",
+      "sourceName": "Monash eSolutions - Microsoft 365",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "monash-emergency-grant",
+      "title": "Monash: Emergency Grant up to $500",
+      "category": "money",
+      "universities": ["monash"],
+      "audience": "everyone",
+      "description": "Students in genuine financial hardship who are at risk of discontinuing their course may get an Emergency Grant of up to $500 for essentials like accommodation, food, course materials or technology.",
+      "howToGet": [
+        "Fill in the online application form on the Monash Student grants page.",
+        "A Monash Connect team member will contact you to discuss your application, usually within five University working days."
+      ],
+      "whatToPrepare": [
+        "Evidence of your financial hardship and your intention to complete your course."
+      ],
+      "watchOuts": [
+        "Generally one grant per year.",
+        "You must be enrolled at an Australian Monash campus and not deferring or on intermission.",
+        "International students in Australia should apply for the International Student Support Grant instead."
+      ],
+      "sourceUrl": "https://www.monash.edu/students/support/financial-assistance/services/student-grants",
+      "sourceName": "Monash University - Student grants",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "monash-careers-and-jobs",
+      "title": "Monash: Careers advice, internships and jobs board",
+      "category": "work",
+      "universities": ["monash"],
+      "audience": "everyone",
+      "description": "Monash students can access career advice, industry experiences and internships, leadership programs, networking events and a jobs and opportunities board.",
+      "howToGet": [
+        "Visit the Monash Careers and employability page and choose a service.",
+        "For in-person career advice, visit the Careers and Internships Studio.",
+        "Browse casual work, internships and graduate programs on the Monash jobs and opportunities board."
+      ],
+      "whatToPrepare": [],
+      "watchOuts": [
+        "Closed during the University closedown, 23 December 2026 to 3 January 2027."
+      ],
+      "sourceUrl": "https://www.monash.edu/students/careers",
+      "sourceName": "Monash University - Careers and employability",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "rmit-free-software-microsoft-365-adobe",
+      "title": "RMIT: Free Microsoft 365, Adobe Express and other software",
+      "category": "tech",
+      "universities": ["rmit"],
+      "audience": "everyone",
+      "description": "All RMIT students can use Microsoft 365 (Word, Excel, OneDrive, Teams) and Adobe Express Premium for free, plus other software such as EndNote, MATLAB and Miro.",
+      "howToGet": [
+        "Go to Microsoft365.com and log in with your RMIT student email (s-number@student.rmit.edu.au) and password.",
+        "Click Install Office, select Office 365 apps, then run the downloaded installer and sign in with your RMIT email."
+      ],
+      "whatToPrepare": ["Your RMIT ID and password."],
+      "watchOuts": [
+        "Some software is only free for students in particular programs or courses; the full list requires login."
+      ],
+      "sourceUrl": "https://www.rmit.edu.au/students/support-services/it-support-systems/software-apps",
+      "sourceName": "RMIT - Free software and apps for students",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "rmit-career-connect",
+      "title": "RMIT: Free Career Connect advice and resume reviews",
+      "category": "work",
+      "universities": ["rmit"],
+      "audience": "everyone",
+      "description": "Career Connect is free for current RMIT students and recent graduates: 1-on-1 career appointments, resume and cover letter reviews, job-ready workshops and online career tools.",
+      "howToGet": [
+        "Book a 1-on-1 careers appointment or a resume/cover letter review online (login required).",
+        "Or visit Career Connect at City campus, Building 10, Level 4, Room 71, 11am-3pm Monday-Friday."
+      ],
+      "whatToPrepare": [
+        "Your resume or cover letter if booking a document review."
+      ],
+      "watchOuts": [
+        "Physical space closed 21 December 2026 to 18 January 2027; online consultations unavailable 25 December to 4 January 2027.",
+        "Recent graduates are eligible only within 12 months of completion."
+      ],
+      "sourceUrl": "https://www.rmit.edu.au/students/careers-opportunities/jobs-careers-employability/career-connect",
+      "sourceName": "RMIT - Career Connect",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "austudy-25-plus",
+      "title": "Austudy: Centrelink payment for full-time students 25+",
+      "category": "money",
+      "universities": "all",
+      "audience": "domestic",
+      "description": "Austudy is an income support payment for people aged 25 or older studying full time in an approved course at an approved institution, subject to income and assets tests and residence rules.",
+      "howToGet": [
+        "Check eligibility on the Services Australia Austudy page.",
+        "Create a myGov account and link it to Centrelink, then claim online (or call the Youth and students line).",
+        "You can claim up to 13 weeks before you start full-time study."
+      ],
+      "whatToPrepare": [
+        "myGov account linked to Centrelink",
+        "Supporting documents if requested during the claim"
+      ],
+      "watchOuts": [
+        "If you already get Youth Allowance as a student when you turn 25, you stay on Youth Allowance until your current course ends.",
+        "Waiting periods may apply before your first payment.",
+        "Other income support payments stop when Austudy starts."
+      ],
+      "sourceUrl": "https://www.servicesaustralia.gov.au/austudy",
+      "sourceName": "Services Australia - Austudy",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "medicare-mental-health-free-support",
+      "title": "Medicare Mental Health: free mental health support line",
+      "category": "health",
+      "universities": "all",
+      "audience": "everyone",
+      "description": "Free, confidential Australian Government service connecting you with mental health support by phone, online or in person - no GP referral, diagnosis or Mental Health Treatment Plan needed.",
+      "howToGet": [
+        "Call 1800 595 212 (weekdays 8:30am-5pm, excluding public holidays) to speak with a trained professional and peer worker.",
+        "Or use the Medicare Mental Health website to find services and free digital programs (Medicare Mental Health Check In)."
+      ],
+      "whatToPrepare": [],
+      "watchOuts": [
+        "The phone line is not a 24/7 crisis service.",
+        "Need an interpreter? Call TIS National on 131 450 and ask them to call 1800 595 212."
+      ],
+      "sourceUrl": "https://www.medicarementalhealth.gov.au/",
+      "sourceName": "Medicare Mental Health (Australian Government)",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "jobwatch-free-work-rights-line",
+      "title": "JobWatch: free, confidential work rights phone line",
+      "category": "work",
+      "universities": "all",
+      "audience": "everyone",
+      "description": "JobWatch's Telephone Information Service gives Victorian workers free, confidential legal information and referrals about their rights at work.",
+      "howToGet": [
+        "Call (03) 9662 1933 (Melbourne metro) or 1800 331 617 (regional Victoria).",
+        "Lines are open 9am-5pm Monday to Friday, and until 8.30pm on Wednesdays."
+      ],
+      "whatToPrepare": [
+        "Details of your job: whether you are permanent or casual, your role, how long you have worked there and your employer's industry and size."
+      ],
+      "watchOuts": [
+        "Provides legal information, not legal advice; they can refer you to legal advice services."
+      ],
+      "sourceUrl": "https://jobwatch.org.au/what-we-do/telephone-information-service/",
+      "sourceName": "JobWatch - Telephone Information Service",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "cav-renting-rights-international-students",
+      "title": "Same renting rights as locals: CAV guide for international students",
+      "category": "money",
+      "universities": "all",
+      "audience": "international",
+      "description": "Consumer Affairs Victoria explains that international students have the same rights as local renters. Asking your rental provider to meet their obligations won't affect your visa.",
+      "howToGet": [
+        "Read CAV's international students page before you sign a lease.",
+        "If renting a room in a rooming house, check it's on CAV's public register of rooming houses.",
+        "If something goes wrong, use CAV's renting info or contact CAV."
+      ],
+      "whatToPrepare": [],
+      "watchOuts": [
+        "Only sign a rental agreement after you have seen the property in person.",
+        "Breaking a rental agreement early can cost you extra money.",
+        "Rooming houses and share houses follow different rules."
+      ],
+      "sourceUrl": "https://www.consumer.vic.gov.au/resources-and-tools/international-students",
+      "sourceName": "Consumer Affairs Victoria",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "study-melbourne-hub-drop-in",
+      "title": "Study Melbourne Hub: free study space, snacks and welfare support",
+      "category": "study",
+      "universities": "all",
+      "audience": "international",
+      "description": "Free CBD hub for international students with study spaces, free Wi-Fi, tea, coffee and snacks, plus confidential advice from a student welfare team and free interpreter support.",
+      "howToGet": [
+        "Drop in to 17 Hardware Lane, Melbourne, 9 am-5 pm Monday to Friday (excluding public holidays).",
+        "Or call 1800 056 449 (+61 3 9623 1512 from overseas) to make an appointment."
+      ],
+      "whatToPrepare": [],
+      "watchOuts": [
+        "Weekdays only and closed on public holidays.",
+        "Only one location, in the Melbourne CBD."
+      ],
+      "sourceUrl": "https://studymelbourne.vic.gov.au/our-hub",
+      "sourceName": "Study Melbourne (Victorian Government)",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "study-melbourne-work-ready-program",
+      "title": "Free resume, cover letter and interview help at the Study Melbourne Hub",
+      "category": "work",
+      "universities": "all",
+      "audience": "international",
+      "description": "The Work Ready Program gives international students free drop-in employment consultations: resumes, cover letters, interview prep, job searching and employment paperwork.",
+      "howToGet": [
+        "Go to the Study Melbourne Hub, 17 Hardware Lane, Melbourne, Monday to Friday 1-4:15 pm.",
+        "No booking needed: just drop in."
+      ],
+      "whatToPrepare": [
+        "Your current resume or a job ad you want to apply for"
+      ],
+      "watchOuts": [
+        "Drop-in hours are only 1-4:15 pm on weekdays.",
+        "The program closes over the summer break (closed 22 December, reopening 4 January)."
+      ],
+      "sourceUrl": "https://studymelbourne.vic.gov.au/our-hub",
+      "sourceName": "Study Melbourne (Victorian Government)",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "study-melbourne-language-exchange",
+      "title": "Free language exchange meetups for international students",
+      "category": "study",
+      "universities": "all",
+      "audience": "international",
+      "description": "Study Melbourne Hub runs free, themed language exchange events with snacks where newly arrived international students practise languages, meet people and learn cross-cultural communication.",
+      "howToGet": [
+        "Follow Study Melbourne on Humanitix for event notifications.",
+        "Register for an upcoming language exchange event and attend at the Hub, 17 Hardware Lane, Melbourne."
+      ],
+      "whatToPrepare": [],
+      "watchOuts": [
+        "Events run on set dates, not every week. Check the Hub events list.",
+        "Some events need you to register in advance, and places can be limited."
+      ],
+      "sourceUrl": "https://studymelbourne.vic.gov.au/news/study-melbourne-language-exchange-events",
+      "sourceName": "Study Melbourne (Victorian Government)",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "student-visa-work-hour-limit",
+      "title": "Student visa work limit: 48 hours a fortnight during your course",
+      "category": "work",
+      "universities": "all",
+      "audience": "international",
+      "description": "On a Student visa (subclass 500) you can work up to 48 hours a fortnight while your course is in session. Master's by research and doctoral students (and their families) have no work limit.",
+      "howToGet": [
+        "Read the 'With this visa you can' section on the Home Affairs Student visa (subclass 500) page.",
+        "Check your own visa conditions in VEVO before you take on extra shifts."
+      ],
+      "whatToPrepare": [],
+      "watchOuts": [
+        "Working more than 48 hours a fortnight during your course can breach your visa conditions.",
+        "The no-limit rule only covers master's by research and doctoral students, not coursework master's students."
+      ],
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+      "sourceName": "Department of Home Affairs",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "oshc-overseas-student-health-cover",
+      "title": "OSHC: the health cover you must keep on a student visa",
+      "category": "health",
+      "universities": "all",
+      "audience": "international",
+      "description": "Holding Overseas Student Health Cover is a student visa condition. It helps pay for medical and hospital care and ambulance services, with limited cover for medicines.",
+      "howToGet": [
+        "Buy OSHC from one of the approved insurers: ahm, Allianz Care, Bupa, CBHS International Health, Medibank or nib.",
+        "Keep your cover paid and up to date for your whole visa, and tell your insurer if your visa changes."
+      ],
+      "whatToPrepare": [
+        "Passport and visa or CoE details",
+        "Course start and end dates"
+      ],
+      "watchOuts": [
+        "OSHC does not cover dental, optical or physio. You need separate extras cover for those.",
+        "Medicines are capped at $50 per item and $500 a year (single).",
+        "If your payments fall behind you may not be able to claim for care you got during that time."
+      ],
+      "sourceUrl": "https://www.privatehealth.gov.au/health_insurance/overseas/overseas_student_health_cover.htm",
+      "sourceName": "privatehealth.gov.au (Australian Government)",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "ato-free-tfn-application-visa-holders",
+      "title": "Apply for a tax file number (TFN) for free",
+      "category": "money",
+      "universities": "all",
+      "audience": "international",
+      "description": "Temporary visa holders in Australia with work rights can apply for a TFN online for free through the ATO's Individual Auto-Registration system. No documents need to be posted.",
+      "howToGet": [
+        "Check that your visa has work rights and none of the conditions 8101, 8103 or 8116.",
+        "Apply online through the ATO's Individual Auto-Registration (IAR) system.",
+        "Wait up to 28 days for your TFN to be posted to your Australian address."
+      ],
+      "whatToPrepare": ["Passport", "Australian postal address"],
+      "watchOuts": [
+        "You must be in Australia with a valid work rights visa to use the online form.",
+        "Your TFN comes by post and can take up to 28 days, so don't apply twice.",
+        "Never pay a third-party site to get a TFN: it's free from the ATO."
+      ],
+      "sourceUrl": "https://www.ato.gov.au/individuals-and-families/tax-file-number/apply-for-a-tfn/foreign-passport-holders-permanent-migrants-and-temporary-visitors-tfn-application",
+      "sourceName": "Australian Taxation Office",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "free-24-7-crisis-and-after-hours-support",
+      "title": "Free 24/7 crisis lines and after-hours help (Lifeline, Nurse-on-call)",
+      "category": "health",
+      "universities": "all",
+      "audience": "everyone",
+      "description": "Study Melbourne lists free after-hours services: Lifeline 13 11 14 (24/7 crisis support), Suicide Call Back Service 1300 659 467, NURSE-ON-CALL 1300 60 60 24, plus housing and family violence lines.",
+      "howToGet": [
+        "For a life-threatening emergency, call 000.",
+        "For crisis support, call Lifeline on 13 11 14 any time.",
+        "For health advice from a registered nurse, call NURSE-ON-CALL on 1300 60 60 24."
+      ],
+      "whatToPrepare": [],
+      "watchOuts": [
+        "These are phone and online support services, not ongoing treatment.",
+        "Some lines on the list have limited hours (for example Rainbow Door 10 am-5 pm)."
+      ],
+      "sourceUrl": "https://studymelbourne.vic.gov.au/living-here/help-in-tough-times/after-hours-support-services",
+      "sourceName": "Study Melbourne (Victorian Government)",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "jetbrains-student-pack",
+      "title": "JetBrains Student Pack: all JetBrains IDEs free while you study",
+      "category": "tech",
+      "universities": "all",
+      "audience": "everyone",
+      "description": "Free access to all JetBrains IDEs (IntelliJ IDEA, PyCharm, WebStorm and more), plugins and coding courses for verified students, renewed every year.",
+      "howToGet": [
+        "Click 'Request now' on the Student Pack page.",
+        "Verify with your university email, an ISIC/ITIC card, or your GitHub Student Developer Pack.",
+        "Renew each year using the link in your JetBrains Account."
+      ],
+      "whatToPrepare": ["University email address"],
+      "watchOuts": [
+        "Non-commercial use only: not for your job, internship or freelance work.",
+        "You must be in an accredited program lasting more than one year.",
+        "It renews yearly. After it ends you get 40% off for two years, not free access."
+      ],
+      "sourceUrl": "https://www.jetbrains.com/academy/student-pack/",
+      "sourceName": "JetBrains",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "azure-for-students",
+      "title": "Azure for Students: free cloud credit, no credit card",
+      "category": "tech",
+      "universities": "all",
+      "audience": "everyone",
+      "description": "Full-time university students get a $100 Azure credit to use within 12 months, free monthly amounts of popular services, and no credit card is needed. Renew yearly while you're a student.",
+      "howToGet": [
+        "Go to the Azure for Students page and click Sign up.",
+        "Verify your student status with your university account.",
+        "Renew your subscription each year while you are still a student."
+      ],
+      "whatToPrepare": ["University email address"],
+      "watchOuts": [
+        "Only for full-time university students.",
+        "The credit expires after 12 months. The 12-month free services are for new Azure customers only.",
+        "Watch your usage: services stop being free once you go past the free amounts or credit."
+      ],
+      "sourceUrl": "https://azure.microsoft.com/en-us/free/students",
+      "sourceName": "Microsoft Azure",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "office-365-education-a1-free",
+      "title": "Free Office 365 (Word, Excel, PowerPoint online) with your uni email",
+      "category": "tech",
+      "universities": "all",
+      "audience": "everyone",
+      "description": "Students with an eligible education email can get Office 365 A1 for free. It includes web versions of Outlook, Word, Excel, PowerPoint, OneNote and Teams for as long as you're enrolled.",
+      "howToGet": [
+        "Check with your uni first: many already give students Microsoft 365.",
+        "Otherwise go to Microsoft's Office 365 Education page, click 'Get started for students' and enter your uni email."
+      ],
+      "whatToPrepare": ["University email address"],
+      "watchOuts": [
+        "A1 is web apps only. Desktop apps need a paid plan or your uni's licence.",
+        "Access ends when you're no longer enrolled, and Microsoft can re-check your eligibility at any time."
+      ],
+      "sourceUrl": "https://www.microsoft.com/en-au/education/products/office",
+      "sourceName": "Microsoft Education",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "apple-education-pricing-au",
+      "title": "Apple education pricing on Mac and iPad (AU Education Store)",
+      "category": "tech",
+      "universities": "all",
+      "audience": "everyone",
+      "description": "Apple's AU Education Store offers education pricing for current and newly accepted university students (and parents buying for them).",
+      "howToGet": [
+        "Shop through Apple's Education Store at apple.com/au-edu/store, or ask in an Apple Store.",
+        "Confirm you are a current or newly accepted university student when asked."
+      ],
+      "whatToPrepare": ["Proof of enrolment or acceptance, if asked"],
+      "watchOuts": [
+        "Eligibility is checked under Apple's education terms, so you may be asked for proof.",
+        "Trade-in credit is only for people aged 18 or over."
+      ],
+      "sourceUrl": "https://www.apple.com/au-edu/store",
+      "sourceName": "Apple (Australia)",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "figma-education-plan",
+      "title": "Figma and FigJam free for students (Education plan)",
+      "category": "tech",
+      "universities": "all",
+      "audience": "everyone",
+      "description": "Verified higher-ed students get Figma's Professional tier free through the Education plan. Figma says it's 100% free for students and educators.",
+      "howToGet": [
+        "Go to figma.com/education and choose 'Verify higher ed status'.",
+        "Verify your student status and create an Education team."
+      ],
+      "whatToPrepare": ["Proof of student status"],
+      "watchOuts": [
+        "You need to be in a structured education program and verify your status.",
+        "Self-serve sign-up is for students over 13."
+      ],
+      "sourceUrl": "https://www.figma.com/education/",
+      "sourceName": "Figma",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "notion-education-plan",
+      "title": "Notion Education plan free for students",
+      "category": "tech",
+      "universities": "all",
+      "audience": "everyone",
+      "description": "A free one-member Notion workspace for students who sign in with their institution's email. It includes unlimited pages and blocks, file uploads and 30-day version history.",
+      "howToGet": [
+        "Sign up for or log in to Notion with your university email address.",
+        "Use the Education plan for your personal workspace."
+      ],
+      "whatToPrepare": ["University email address"],
+      "watchOuts": [
+        "Your uni's email domain has to be recognised by Notion (based on the WHED list).",
+        "It's a single-member workspace. Free team plans are only for verified volunteer student organisations."
+      ],
+      "sourceUrl": "https://www.notion.com/product/notion-for-education",
+      "sourceName": "Notion",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "spotify-premium-student-au",
+      "title": "Spotify Premium Student: 1 month free, then $7.99/month",
+      "category": "tech",
+      "universities": "all",
+      "audience": "everyone",
+      "description": "Students at eligible higher education institutions get Premium free for 1 month, then $7.99/month (vs $15.99 for Individual). You can stay on it for up to 4 years.",
+      "howToGet": [
+        "Go to spotify.com/au/student and choose Get Premium.",
+        "Verify your student status through SheerID."
+      ],
+      "whatToPrepare": ["Proof of enrolment for SheerID verification"],
+      "watchOuts": [
+        "You must be 18+ and at an eligible accredited higher education institution.",
+        "The free month isn't available if you've already tried Premium.",
+        "Max 4 years. If you are no longer a student at re-verification (up to every 12 months) it auto-switches to Premium Individual at $15.99/month."
+      ],
+      "sourceUrl": "https://www.spotify.com/au/student/",
+      "sourceName": "Spotify (AU)",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "adobe-creative-cloud-pro-student-au",
+      "title": "Adobe Creative Cloud Pro student price: A$23.99/month for year 1",
+      "category": "tech",
+      "universities": "all",
+      "audience": "everyone",
+      "description": "Students 13+ at accredited institutions get Creative Cloud Pro for A$23.99/month (incl. GST) in the first year on an annual, billed-monthly plan.",
+      "howToGet": [
+        "Go to Adobe's AU students page and choose the Creative Cloud Pro student plan.",
+        "Verify your student status with your school email or documents if Adobe asks."
+      ],
+      "whatToPrepare": [
+        "School-issued email, or a student ID, transcript or enrolment document"
+      ],
+      "watchOuts": [
+        "The intro price is first year only: from year 2 it's A$63.99/month (A$767.88/yr), subject to change.",
+        "It's an annual plan billed monthly, so check Adobe's offer terms before cancelling early.",
+        "It must be bought with a credit card by someone 18 or over."
+      ],
+      "sourceUrl": "https://www.adobe.com/au/creativecloud/buy/students.html",
+      "sourceName": "Adobe (Australia)",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    }
+  ]
+}

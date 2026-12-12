@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "universities": [
+    {
+      "id": "unimelb",
+      "name": "The University of Melbourne",
+      "shortName": "UniMelb",
+      "website": "https://www.unimelb.edu.au"
+    },
+    {
+      "id": "monash",
+      "name": "Monash University",
+      "shortName": "Monash",
+      "website": "https://www.monash.edu"
+    },
+    {
+      "id": "rmit",
+      "name": "RMIT University",
+      "shortName": "RMIT",
+      "website": "https://www.rmit.edu.au"
+    },
+    {
+      "id": "deakin",
+      "name": "Deakin University",
+      "shortName": "Deakin",
+      "website": "https://www.deakin.edu.au"
+    },
+    {
+      "id": "latrobe",
+      "name": "La Trobe University",
+      "shortName": "La Trobe",
+      "website": "https://www.latrobe.edu.au"
+    },
+    {
+      "id": "swinburne",
+      "name": "Swinburne University of Technology",
+      "shortName": "Swinburne",
+      "website": "https://www.swinburne.edu.au"
+    },
+    {
+      "id": "vu",
+      "name": "Victoria University",
+      "shortName": "VU",
+      "website": "https://www.vu.edu.au"
+    },
+    {
+      "id": "federation",
+      "name": "Federation University Australia",
+      "shortName": "Federation",
+      "website": "https://www.federation.edu.au"
+    },
+    {
+      "id": "acu",
+      "name": "Australian Catholic University",
+      "shortName": "ACU",
+      "website": "https://www.acu.edu.au"
+    }
+  ]
+}

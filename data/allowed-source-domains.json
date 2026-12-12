@@ -1,14 +1,36 @@
 {
   "domains": [
+    "acu.edu.au",
+    "adobe.com",
+    "apple.com",
     "ato.gov.au",
+    "consumer.vic.gov.au",
+    "deakin.edu.au",
+    "dusa.org.au",
     "education.github.com",
     "fairwork.gov.au",
+    "federation.edu.au",
+    "federation.smapply.io",
+    "figma.com",
+    "homeaffairs.gov.au",
+    "jetbrains.com",
+    "jobwatch.org.au",
+    "latrobe.edu.au",
+    "latrobesu.org.au",
+    "medicarementalhealth.gov.au",
+    "microsoft.com",
     "monash.edu",
+    "notion.com",
+    "privatehealth.gov.au",
     "ptv.vic.gov.au",
     "rmit.edu.au",
     "servicesaustralia.gov.au",
     "slv.vic.gov.au",
+    "spotify.com",
     "studymelbourne.vic.gov.au",
-    "unimelb.edu.au"
+    "swinburne.edu.au",
+    "transport.vic.gov.au",
+    "unimelb.edu.au",
+    "vu.edu.au"
   ]
 }
