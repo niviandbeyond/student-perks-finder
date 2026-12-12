@@ -48,7 +48,9 @@ jobs:
 
       - name: Validate data
         if: steps.gate.outputs.run == 'true'
-        run: npm run validate:data
+        run: |
+          npx prettier --write data > /dev/null
+          npm run validate:data
 
       - name: Summarise
         if: steps.gate.outputs.run == 'true'

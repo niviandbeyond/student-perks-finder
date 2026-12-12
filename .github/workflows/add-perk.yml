@@ -39,8 +39,11 @@ jobs:
           ANTHROPIC_WORKSPACE_ID: ${{ secrets.ANTHROPIC_WORKSPACE_ID }}
         run: npx tsx scripts/add-perk-from-url.mts "$PERK_URL" "$PERK_UNI"
 
+      # Match the repo's formatting so the PR shows only the new perk.
       - name: Validate data
-        run: npm run validate:data
+        run: |
+          npx prettier --write data > /dev/null
+          npm run validate:data
 
       - name: Open a pull request
         id: pr
