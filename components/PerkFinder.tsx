@@ -205,7 +205,7 @@ export function PerkFinder({ perks, universities, region, uni }: Props) {
               planOnly ? "bg-green" : "bg-paper"
             }`}
           >
-            My plan
+            My list
             <span className="font-sans text-base font-extrabold tabular-nums">
               {planDone}/{plan.length}
             </span>
@@ -269,14 +269,14 @@ export function PerkFinder({ perks, universities, region, uni }: Props) {
                 )
                 .join("\n");
               await navigator.clipboard.writeText(
-                `My student perks plan\n\n${text}\n`,
+                `My student perks list\n\n${text}\n`,
               );
               setCopied(true);
               setTimeout(() => setCopied(false), 2000);
             }}
             className="press border-ink bg-paper shadow-brut focus-visible:outline-pink inline-flex min-h-11 items-center rounded-xl border-[3px] px-4 font-extrabold focus-visible:outline-3 focus-visible:outline-offset-2"
           >
-            {copied ? "✓ Copied" : "Copy my plan"}
+            {copied ? "✓ Copied" : "Copy my list"}
           </button>
           <button
             type="button"
@@ -286,7 +286,7 @@ export function PerkFinder({ perks, universities, region, uni }: Props) {
             Print
           </button>
           <span role="status" className="sr-only">
-            {copied ? "Plan copied to clipboard" : ""}
+            {copied ? "List copied to clipboard" : ""}
           </span>
         </div>
       )}
@@ -295,12 +295,12 @@ export function PerkFinder({ perks, universities, region, uni }: Props) {
         <div className="border-ink bg-paper shadow-brut-lg mt-10 rounded-2xl border-[3px] px-6 py-14 text-center">
           <p className="font-display text-4xl tracking-wide">
             {planOnly && !plan.length
-              ? "Your plan is empty"
+              ? "Your list is empty"
               : "Nothing matches"}
           </p>
           <p className="text-soft mx-auto mt-2 max-w-md font-semibold">
             {planOnly && !plan.length
-              ? "Press “+ Plan” on any perk to add it here, then tick it off once you've claimed it."
+              ? "Press “+ Save” on any perk you want to claim. It stays on this device. Tick it Done once you've claimed it."
               : "Try fewer words, another category, or “Any student”."}
           </p>
           <button
@@ -335,12 +335,23 @@ export function PerkFinder({ perks, universities, region, uni }: Props) {
               ? `Plus, for every student in ${region.name}`
               : `For every student in ${region.name}`}
           </h2>
-          {!uni && (
-            <p className="mt-1 font-semibold">
-              Pick your university above to see its own support too.
-            </p>
-          )}
           {list(general)}
+        </section>
+      )}
+
+      {!uni && own.length > 0 && (
+        <section aria-labelledby="own" className="mt-12">
+          <h2
+            id="own"
+            className="font-display text-4xl tracking-wide sm:text-5xl"
+          >
+            At specific universities
+          </h2>
+          <p className="mt-1 font-semibold">
+            Each one says which uni it&apos;s for. Pick yours above to see only
+            those.
+          </p>
+          {list(own)}
         </section>
       )}
     </>

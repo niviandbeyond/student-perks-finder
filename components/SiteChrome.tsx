@@ -68,8 +68,8 @@ export function SiteFooter() {
         <p className="max-w-2xl">
           Every perk links to its official source and shows when it was last
           checked. Details change, so confirm on the official page before you
-          rely on one. Not affiliated with any university. Your plan is saved in
-          this browser only.
+          rely on one. Not affiliated with any university. Your saved list is
+          kept in this browser only.
         </p>
       </div>
     </footer>

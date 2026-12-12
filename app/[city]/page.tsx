@@ -39,11 +39,11 @@ export default async function CityPage({ params }: PageProps<"/[city]">) {
           title={`Stop missing out on student perks in ${city.name}`}
         >
           Cheaper myki, free counselling, free food, free software and money
-          help. Pick your uni, add perks to your plan, and tick them off as you
-          claim them.
+          help. Pick your uni, save the perks you want to My list, and tick them
+          off as you claim them.
         </Hero>
         <PerkFinder
-          perks={live.filter((p) => p.universities === "all")}
+          perks={live}
           universities={universities}
           region={{ id: city.id, name: city.name }}
         />

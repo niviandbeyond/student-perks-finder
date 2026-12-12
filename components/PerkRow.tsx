@@ -2,9 +2,9 @@ import type { ReactNode } from "react";
 import { getCategoryLabel } from "@/lib/categories";
 import { buildFeedbackUrl } from "@/lib/feedback-url";
 import { formatDate } from "@/lib/format";
-import { parseHttpsUrl } from "@/lib/safe-url";
 import type { Perk } from "@/lib/schema";
 import { CATEGORY_BG } from "./category-colors";
+import { Button, ExternalLink, Panel, Tag } from "./ui";
 
 type Props = {
   perk: Perk;
@@ -21,8 +21,6 @@ const AUDIENCE = {
   domestic: "Domestic only",
   international: "International only",
 };
-const tag =
-  "inline-flex items-center rounded-lg border-2 border-ink px-2 py-0.5 text-xs font-extrabold";
 
 /** Wraps search words in <mark>. Words are regex-escaped first. */
 export function highlight(text: string, words: string[]): ReactNode {
@@ -33,6 +31,21 @@ export function highlight(text: string, words: string[]): ReactNode {
   // eslint-disable-next-line security/detect-non-literal-regexp -- built only from escaped search words
   const parts = text.split(new RegExp(`(${escaped})`, "gi"));
   return parts.map((part, i) => (i % 2 ? <mark key={i}>{part}</mark> : part));
+}
+
+function Steps({ items, words }: { items: string[]; words: string[] }) {
+  return (
+    <ol className="mt-2 space-y-2.5">
+      {items.map((s, i) => (
+        <li key={i} className="flex gap-3">
+          <span className="border-ink bg-green flex size-7 shrink-0 items-center justify-center rounded-full border-2 text-sm font-extrabold">
+            {i + 1}
+          </span>
+          <span className="pt-0.5 font-medium">{highlight(s, words)}</span>
+        </li>
+      ))}
+    </ol>
+  );
 }
 
 export function PerkRow({
@@ -46,21 +59,17 @@ export function PerkRow({
 }: Props) {
   const audience = AUDIENCE[p.audience];
   return (
-    <li
-      className={`border-ink bg-paper shadow-brut rounded-2xl border-[3px] transition-colors ${done ? "bg-cream" : ""}`}
-    >
+    <Panel as="li" tone={done ? "cream" : "paper"}>
       <div className="grid grid-cols-[minmax(0,1fr)_auto] gap-x-3 p-4 sm:p-5">
         <details className="group min-w-0">
           <summary className="hover:bg-cream focus-visible:outline-pink -m-2 cursor-pointer list-none rounded-xl p-2 focus-visible:outline-3 [&::-webkit-details-marker]:hidden">
             <span className="flex flex-wrap items-center gap-2">
-              <span className={`${tag} ${CATEGORY_BG[p.category]}`}>
+              <Tag className={CATEGORY_BG[p.category]}>
                 {getCategoryLabel(p.category)}
-              </span>
-              {audience && (
-                <span className={`${tag} bg-paper`}>{audience}</span>
-              )}
+              </Tag>
+              {audience && <Tag className="bg-paper">{audience}</Tag>}
               {p.status === "needs-review" && (
-                <span className={`${tag} bg-lemon`}>Being re-checked</span>
+                <Tag className="bg-lemon">Being re-checked</Tag>
               )}
             </span>
             <span
@@ -98,18 +107,7 @@ export function PerkRow({
               <h4 className="font-display text-xl tracking-wide">
                 How to get it
               </h4>
-              <ol className="mt-2 space-y-2.5">
-                {p.howToGet.map((s, i) => (
-                  <li key={i} className="flex gap-3">
-                    <span className="border-ink bg-green flex size-7 shrink-0 items-center justify-center rounded-full border-2 text-sm font-extrabold">
-                      {i + 1}
-                    </span>
-                    <span className="pt-0.5 font-medium">
-                      {highlight(s, words)}
-                    </span>
-                  </li>
-                ))}
-              </ol>
+              <Steps items={p.howToGet} words={words} />
               {p.whatToPrepare.length > 0 && (
                 <>
                   <h4 className="font-display mt-4 text-xl tracking-wide">
@@ -136,59 +134,42 @@ export function PerkRow({
                   </ul>
                 </div>
               )}
-              <div className="flex flex-wrap items-center gap-3 text-sm">
-                {/* Re-checked at render: data is validated at build, but links never trust it alone. */}
-                {parseHttpsUrl(p.sourceUrl) && (
-                  <a
-                    href={p.sourceUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="press border-ink bg-teal shadow-brut focus-visible:outline-pink inline-flex min-h-11 items-center gap-1 rounded-xl border-[3px] px-4 font-extrabold focus-visible:outline-3 focus-visible:outline-offset-2"
-                  >
-                    {p.sourceName}
-                    <span aria-hidden>↗</span>
-                    <span className="sr-only">(opens in new tab)</span>
-                  </a>
-                )}
+              <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm">
+                <ExternalLink href={p.sourceUrl} tone="teal">
+                  {p.sourceName}
+                </ExternalLink>
                 <span className="text-soft font-semibold">
                   Checked{" "}
                   <time dateTime={p.verifiedOn}>
                     {formatDate(p.verifiedOn)}
                   </time>
                 </span>
-                <a
+                <ExternalLink
                   href={buildFeedbackUrl(p)}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-soft hover:text-pink inline-flex min-h-11 items-center font-semibold underline underline-offset-4"
+                  className="text-soft hover:text-pink"
                 >
                   Report a problem
-                  <span className="sr-only">
-                    {" "}
-                    with this perk (opens GitHub in a new tab)
-                  </span>
-                </a>
+                </ExternalLink>
               </div>
             </div>
           </div>
         </details>
 
         <div className="flex flex-col items-end gap-2">
-          <button
-            type="button"
+          <Button
+            tone={saved ? "green" : "paper"}
+            size="lg"
             aria-pressed={saved}
             aria-label={
               saved
-                ? `Remove "${title}" from my plan`
-                : `Add "${title}" to my plan`
+                ? `Remove "${title}" from my list`
+                : `Save "${title}" to my list`
             }
             onClick={() => onSave(p.id)}
-            className={`press border-ink font-display shadow-brut focus-visible:outline-pink inline-flex min-h-11 items-center gap-1 rounded-xl border-[3px] px-3.5 text-lg tracking-wide focus-visible:outline-3 focus-visible:outline-offset-2 ${
-              saved ? "bg-green" : "bg-paper"
-            }`}
+            className="px-3.5! text-lg!"
           >
-            {saved ? "✓ In plan" : "+ Plan"}
-          </button>
+            {saved ? "✓ Saved" : "+ Save"}
+          </Button>
           {saved && (
             <label className="hover:bg-cream inline-flex min-h-11 cursor-pointer items-center gap-2 rounded-xl px-2 font-extrabold select-none">
               <input
@@ -202,6 +183,6 @@ export function PerkRow({
           )}
         </div>
       </div>
-    </li>
+    </Panel>
   );
 }
