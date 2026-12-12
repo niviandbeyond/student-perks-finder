@@ -2232,6 +2232,35 @@
       "status": "needs-review",
       "contentHash": "sha256:7622c8845afabe257f548e9e39f2c672002594aae6cd13ca47cc58254b6381a3",
       "reviewReason": "content-changed"
+    },
+    {
+      "id": "lenovo-education-store",
+      "title": "Lenovo Education: member-only pricing and rewards on PCs",
+      "category": "tech",
+      "universities": "all",
+      "audience": "everyone",
+      "description": "Join Lenovo Education for free to unlock member-only pricing on PCs, tablets, monitors and accessories. You also earn 3% in My Lenovo Rewards, plus an extra $20 in rewards when you sign up.",
+      "howToGet": [
+        "Go to the Lenovo Education page on Lenovo's Australian website.",
+        "Select 'Register for free', or sign in if you already have an account.",
+        "Once you're signed in, shop student PCs and accessories to see member-only pricing.",
+        "Your purchases earn 3% back in My Lenovo Rewards, and new members get an extra $20 in rewards."
+      ],
+      "whatToPrepare": [
+        "Details to register a Lenovo Education account. The page says it is for verified students and educators."
+      ],
+      "watchOuts": [
+        "The page also lists short-term deals, such as up to 35% off select tablets, monitors and options, and Cyber Monday 2X Rewards. These are limited-time offers and the page gives no end dates.",
+        "Discounts on the flash deal apply only to select products, not everything in the store.",
+        "Rewards are store credit with Lenovo, not cash."
+      ],
+      "sourceUrl": "https://www.lenovo.com/au/en/lenovo-edu/student/benefits/?orgRef=https%253A%252F%252Fwww.google.com%252F&srsltid=AY6E963A0B6MPh3y-xf5NOggzO-mmvVe8DrSlmUIrFtN-NAx4ap4Toa2",
+      "sourceName": "Lenovo",
+      "verifiedOn": "2026-12-13",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": "sha256:6080f80128bfd11cc0ab576dd04b477a5a1243e6b2b50a7ef3046e8f67e3f391",
+      "reviewReason": null
     }
   ]
 }
