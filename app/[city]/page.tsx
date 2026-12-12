@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
+import { PageSkeleton } from "@/components/PageSkeleton";
 import { notFound } from "next/navigation";
 import { PerkFinder } from "@/components/PerkFinder";
 import { Hero, SiteFooter, SiteHeader } from "@/components/SiteChrome";
@@ -20,7 +22,7 @@ export async function generateMetadata({
     : {};
 }
 
-export default async function CityPage({ params }: PageProps<"/[city]">) {
+async function CityPage({ params }: PageProps<"/[city]">) {
   const data = await getCity((await params).city);
   if (!data) notFound();
   const { city, universities, perks } = data;
@@ -49,5 +51,14 @@ export default async function CityPage({ params }: PageProps<"/[city]">) {
       </main>
       <SiteFooter />
     </>
+  );
+}
+
+// Params are read inside Suspense so client navigation shows a shell instantly.
+export default function Page(props: PageProps<"/[city]">) {
+  return (
+    <Suspense fallback={<PageSkeleton />}>
+      <CityPage {...props} />
+    </Suspense>
   );
 }

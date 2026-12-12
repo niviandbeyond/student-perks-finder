@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
+import { PageSkeleton } from "@/components/PageSkeleton";
 import { notFound } from "next/navigation";
 import { HolidayPlanner } from "@/components/HolidayPlanner";
 import { Hero, SiteFooter, SiteHeader } from "@/components/SiteChrome";
@@ -30,9 +32,7 @@ export async function generateMetadata(
   };
 }
 
-export default async function HolidaysPage(
-  props: PageProps<"/[city]/holidays">,
-) {
+async function HolidaysPage(props: PageProps<"/[city]/holidays">) {
   const { city, holidays } = await load((await props.params).city);
 
   return (
@@ -95,5 +95,14 @@ export default async function HolidaysPage(
       </main>
       <SiteFooter />
     </>
+  );
+}
+
+// Params are read inside Suspense so client navigation shows a shell instantly.
+export default function Page(props: PageProps<"/[city]/holidays">) {
+  return (
+    <Suspense fallback={<PageSkeleton />}>
+      <HolidaysPage {...props} />
+    </Suspense>
   );
 }

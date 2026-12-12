@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
+import { PageSkeleton } from "@/components/PageSkeleton";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PerkFinder } from "@/components/PerkFinder";
@@ -34,9 +36,7 @@ export async function generateMetadata({
     : {};
 }
 
-export default async function UniversityPage({
-  params,
-}: PageProps<"/[city]/[university]">) {
+async function UniversityPage({ params }: PageProps<"/[city]/[university]">) {
   const data = await load(params);
   if (!data) notFound();
   const { city, uni, universities, perks } = data;
@@ -74,5 +74,14 @@ export default async function UniversityPage({
       </main>
       <SiteFooter />
     </>
+  );
+}
+
+// Params are read inside Suspense so client navigation shows a shell instantly.
+export default function Page(props: PageProps<"/[city]/[university]">) {
+  return (
+    <Suspense fallback={<PageSkeleton />}>
+      <UniversityPage {...props} />
+    </Suspense>
   );
 }

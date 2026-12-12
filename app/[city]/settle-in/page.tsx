@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
+import { PageSkeleton } from "@/components/PageSkeleton";
 import { notFound } from "next/navigation";
 import { SettleInGuide } from "@/components/SettleInGuide";
 import { Hero, SiteFooter, SiteHeader } from "@/components/SiteChrome";
@@ -28,9 +30,7 @@ export async function generateMetadata(
   };
 }
 
-export default async function SettleInPage(
-  props: PageProps<"/[city]/settle-in">,
-) {
+async function SettleInPage(props: PageProps<"/[city]/settle-in">) {
   const { city, guide } = await load((await props.params).city);
 
   return (
@@ -52,5 +52,14 @@ export default async function SettleInPage(
       </main>
       <SiteFooter />
     </>
+  );
+}
+
+// Params are read inside Suspense so client navigation shows a shell instantly.
+export default function Page(props: PageProps<"/[city]/settle-in">) {
+  return (
+    <Suspense fallback={<PageSkeleton />}>
+      <SettleInPage {...props} />
+    </Suspense>
   );
 }
