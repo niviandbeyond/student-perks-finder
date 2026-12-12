@@ -4,6 +4,7 @@ import {
   validateCityData,
   validateRegionFile,
   type CityData,
+  type RawCityFiles,
   type RegionFile,
 } from "./schema";
 
@@ -27,19 +28,28 @@ export function listCityIds(): string[] {
     .sort();
 }
 
-/** Reads and validates one city's data. Throws with every problem listed if it is invalid. */
+export function readAllowedDomains(): unknown {
+  return readJson(join(DATA_DIR, "allowed-source-domains.json"));
+}
+
+/** Validates one city's files from any source (git or database). Throws with every problem listed. */
+export function checkCity(raw: RawCityFiles): CityData {
+  const result = validateCityData(raw);
+  if (!result.ok)
+    throw new Error(`Invalid data:\n  ${result.errors.join("\n  ")}`);
+  return result.data;
+}
+
+/** Reads and validates one city's data from git. */
 export function loadCity(folder: string): CityData {
   const dir = join(DATA_DIR, "cities", folder);
-  const result = validateCityData({
+  return checkCity({
     folder,
     city: readJson(join(dir, "city.json")),
     universities: readJson(join(dir, "universities.json")),
     perks: readJson(join(dir, "perks.json")),
-    allowedDomains: readJson(join(DATA_DIR, "allowed-source-domains.json")),
+    allowedDomains: readAllowedDomains(),
   });
-  if (!result.ok)
-    throw new Error(`Invalid data:\n  ${result.errors.join("\n  ")}`);
-  return result.data;
 }
 
 /** Reads and validates an optional region file. Returns null when the region doesn't have it. */
