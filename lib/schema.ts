@@ -236,3 +236,44 @@ export function validateCityData(
         warnings,
       };
 }
+
+export const holidaysFileSchema = z
+  .strictObject({
+    sourceUrl: httpsUrl,
+    sourceName: text(200),
+    verifiedOn: isoDate,
+    notes: z.array(text(400)),
+    days: z.array(z.strictObject({ date: isoDate, name: text(80) })).min(1),
+  })
+  .refine(
+    (h) => h.days.every((d, i) => i === 0 || h.days[i - 1]!.date < d.date),
+    "days must be sorted by date with no duplicates",
+  );
+
+export type Holidays = z.infer<typeof holidaysFileSchema>;
+
+/** Validates a region's optional holidays.json, including the source allowlist. */
+export function validateHolidays(
+  folder: string,
+  raw: unknown,
+  allowedDomains: unknown,
+): { ok: true; data: Holidays } | { ok: false; errors: string[] } {
+  const file = `data/cities/${folder}/holidays.json`;
+  const h = holidaysFileSchema.safeParse(raw);
+  const d = allowedDomainsSchema.safeParse(allowedDomains);
+  if (!h.success) return { ok: false, errors: formatIssues(file, h.error) };
+  if (!d.success)
+    return {
+      ok: false,
+      errors: formatIssues("data/allowed-source-domains.json", d.error),
+    };
+  const host = parseHttpsUrl(h.data.sourceUrl)!.hostname;
+  if (!isHostAllowed(host, d.data.domains))
+    return {
+      ok: false,
+      errors: [
+        `${file}: sourceUrl: domain '${host}' is not in data/allowed-source-domains.json`,
+      ],
+    };
+  return { ok: true, data: h.data };
+}

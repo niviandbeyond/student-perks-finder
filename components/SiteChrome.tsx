@@ -30,9 +30,26 @@ export function SiteHeader({
             </span>
             Student Perks
           </Link>
-          <span className="border-ink bg-lemon rounded-lg border-2 px-2.5 py-0.5 text-sm font-extrabold">
-            {regionName}
-          </span>
+          <nav
+            aria-label="Sections"
+            className="flex items-center gap-1 sm:gap-2"
+          >
+            <Link
+              href={`/${regionId}`}
+              className="hover:bg-cream focus-visible:outline-pink rounded-lg px-2 py-1 font-extrabold focus-visible:outline-3"
+            >
+              Perks
+            </Link>
+            <Link
+              href={`/${regionId}/holidays`}
+              className="hover:bg-cream focus-visible:outline-pink rounded-lg px-2 py-1 font-extrabold focus-visible:outline-3"
+            >
+              Holidays
+            </Link>
+            <span className="border-ink bg-lemon hidden rounded-lg border-2 px-2.5 py-0.5 text-sm font-extrabold sm:inline">
+              {regionName}
+            </span>
+          </nav>
         </div>
       </header>
     </>

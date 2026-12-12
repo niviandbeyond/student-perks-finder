@@ -1,7 +1,7 @@
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { listCityIds } from "../lib/load-data";
-import { validateCityData } from "../lib/schema";
+import { validateCityData, validateHolidays } from "../lib/schema";
 
 // Build gate: lists every error across every city, exits 1 if any.
 const dataDir = join(process.cwd(), "data");
@@ -24,6 +24,20 @@ for (const folder of listCityIds()) {
     console.error(`✗ ${folder}: ${(e as Error).message}`);
     failed = true;
     continue;
+  }
+  const holidaysPath = `cities/${folder}/holidays.json`;
+  // eslint-disable-next-line security/detect-non-literal-fs-filename -- path from the repo's own data folder
+  if (existsSync(join(dataDir, holidaysPath))) {
+    const h = validateHolidays(
+      folder,
+      read(holidaysPath),
+      read("allowed-source-domains.json"),
+    );
+    if (h.ok) console.log(`✓ ${folder}: ${h.data.days.length} public holidays`);
+    else {
+      failed = true;
+      for (const e of h.errors) console.error(`✗ ${e}`);
+    }
   }
   for (const w of result.warnings) console.warn(`  warning: ${w}`);
   if (result.ok) {

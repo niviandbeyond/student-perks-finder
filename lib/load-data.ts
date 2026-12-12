@@ -1,6 +1,11 @@
-import { readdirSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { validateCityData, type CityData } from "./schema";
+import {
+  validateCityData,
+  validateHolidays,
+  type CityData,
+  type Holidays,
+} from "./schema";
 
 const DATA_DIR = join(process.cwd(), "data");
 
@@ -32,6 +37,21 @@ export function loadCity(folder: string): CityData {
     perks: readJson(join(dir, "perks.json")),
     allowedDomains: readJson(join(DATA_DIR, "allowed-source-domains.json")),
   });
+  if (!result.ok)
+    throw new Error(`Invalid data:\n  ${result.errors.join("\n  ")}`);
+  return result.data;
+}
+
+/** Reads and validates a region's holidays.json. Returns null when the region has none. */
+export function loadHolidays(folder: string): Holidays | null {
+  const path = join(DATA_DIR, "cities", folder, "holidays.json");
+  // eslint-disable-next-line security/detect-non-literal-fs-filename -- path built from DATA_DIR and a repo folder name
+  if (!existsSync(path)) return null;
+  const result = validateHolidays(
+    folder,
+    readJson(path),
+    readJson(join(DATA_DIR, "allowed-source-domains.json")),
+  );
   if (!result.ok)
     throw new Error(`Invalid data:\n  ${result.errors.join("\n  ")}`);
   return result.data;
