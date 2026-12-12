@@ -1955,6 +1955,251 @@
       "status": "active",
       "contentHash": null,
       "reviewReason": null
+    },
+    {
+      "id": "unimelb-airport-pickup",
+      "title": "UniMelb: free airport pickup (some new students)",
+      "category": "transport",
+      "universities": ["unimelb"],
+      "audience": "international",
+      "description": "A free chauffeur ride (Hughes) from Melbourne Airport (Tullamarine) to your accommodation, but only for certain groups of new international students starting in 2027.",
+      "howToGet": [
+        "Check you are an international student starting in 2027 AND an Australia Awards Scholar, inbound Exchange/Study Abroad student, in the Under 18 supervision program, or a UniMelb scholarship recipient.",
+        "Fill in the online airport pickup form on the University's airport pickup service page at least four calendar days before you fly.",
+        "List any family members travelling with you when you book."
+      ],
+      "whatToPrepare": [
+        "Your flight number and arrival time",
+        "The address of your accommodation in Melbourne",
+        "Names of any family members coming with you"
+      ],
+      "watchOuts": [
+        "Not open to every new international student: you must also be in one of the eligible groups.",
+        "Book at least four calendar days before departure.",
+        "Free covers 2 checked bags and 1 carry-on. Extra bags cost $75 each (max 2 extra); family members cost $25 each.",
+        "The driver waits up to 45 minutes after arrival. If they can't find you, you pay for your own transport."
+      ],
+      "sourceUrl": "https://students.unimelb.edu.au/new-students/international-student-checklist/airport-pickup-service",
+      "sourceName": "University of Melbourne: Airport pickup service",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "needs-review",
+      "contentHash": null,
+      "reviewReason": "source-unreadable"
+    },
+    {
+      "id": "monash-airport-pickup",
+      "title": "Monash: free airport pickup (some new students)",
+      "category": "transport",
+      "universities": ["monash"],
+      "audience": "international",
+      "description": "A free car (Aero Corporate Cars) from Melbourne Airport to your accommodation for eligible international students arriving in Australia for the first time.",
+      "howToGet": [
+        "Check you are in an eligible group: Australia Awards Scholar, exchange/study abroad student from a partner uni, under 18, or a holder of certain Monash scholarships or fully funded sponsorships.",
+        "Book on Monash's airport pick-up page at least four working days before you arrive in Melbourne.",
+        "Monash College students book through Monash College instead."
+      ],
+      "whatToPrepare": [
+        "Your flight details",
+        "Your accommodation address",
+        "Luggage that fits: 2 bags up to about 76-80cm plus 1 carry-on"
+      ],
+      "watchOuts": [
+        "Only for eligible groups, not every new international student. The published list is for 2026 starters, so check it has been updated for 2027.",
+        "Book at least four working days (not counting weekends) before you land.",
+        "Changes must reach Aero at least 14 hours before arrival. The driver can't stop for keys, food or money exchange."
+      ],
+      "sourceUrl": "https://www.monash.edu/students/support/international/before-leaving/airport-pick-up",
+      "sourceName": "Monash University: Airport pick-up",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "needs-review",
+      "contentHash": null,
+      "reviewReason": "source-unreadable"
+    },
+    {
+      "id": "rmit-airport-pickup",
+      "title": "RMIT: $100 airport taxi pass (free pickup for under-18s)",
+      "category": "transport",
+      "universities": ["rmit"],
+      "audience": "international",
+      "description": "Under-18 students get a free RMIT airport pickup. Other new international students get a one-off AU$100 Cabcharge taxi pass from Melbourne (Tullamarine) or Avalon Airport to their accommodation.",
+      "howToGet": [
+        "Under 18: submit RMIT's under-18 airport pick-up form at least one week before you arrive.",
+        "Everyone else: accept your offer, get your CoE, book your flight, secure accommodation and hold your visa, then apply for the Cabcharge Digital Pass 5 to 30 days before arrival.",
+        "The pass arrives in your RMIT student email within three business days. Save it to your phone wallet."
+      ],
+      "whatToPrepare": [
+        "Your CoE, visa grant and flight booking",
+        "Your accommodation address, written down to show the taxi driver",
+        "Cash or a card in case the fare goes over AU$100"
+      ],
+      "watchOuts": [
+        "The free driver pickup is only for under-18s. Adults get a taxi pass, not a driver.",
+        "The pass is worth AU$100. You pay anything above that.",
+        "It only works in authorised taxis at the airport rank, not rideshare. Don't add it to the 13cabs or Silver Service apps.",
+        "Apply no later than 5 days before arrival. Requests with less than 1 business day's notice won't be processed."
+      ],
+      "sourceUrl": "https://www.rmit.edu.au/study-with-us/international-students/prepare-to-arrive",
+      "sourceName": "RMIT University: Prepare to arrive",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "deakin-airport-pickup",
+      "title": "Deakin: free airport pickup",
+      "category": "transport",
+      "universities": ["deakin"],
+      "audience": "international",
+      "description": "A free pickup from Melbourne Airport (Tullamarine) or Avalon Airport to your pre-arranged accommodation, if you are coming to Australia as a Deakin international student for the first time.",
+      "howToGet": [
+        "Arrange your accommodation first.",
+        "Submit Deakin's online airport pick-up form at least three full business days (AEST) before your flight.",
+        "At Melbourne Airport, wait at the Meeting Point in the International Arrivals Hall for a driver holding a sign with the provider's logo."
+      ],
+      "whatToPrepare": [
+        "Your confirmed accommodation address (or Deakin residence booking)",
+        "Your flight details",
+        "Luggage that fits: up to 2 standard suitcases, 1 small trolley case and 1 backpack"
+      ],
+      "watchOuts": [
+        "First-time arrivals only, and your accommodation must be booked before you apply.",
+        "Late forms may not be processed.",
+        "People travelling with you who aren't students pay the driver at least $50 each.",
+        "No boxes, sports gear or musical instruments. Give 48 hours' notice to change or cancel, or you may be charged."
+      ],
+      "sourceUrl": "https://www.deakin.edu.au/students/new-students/new-international-students/preparing-for-your-arrival/flights-and-airport-pick-up",
+      "sourceName": "Deakin University: Flights and airport pick-up",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "needs-review",
+      "contentHash": null,
+      "reviewReason": "source-unreadable"
+    },
+    {
+      "id": "swinburne-airport-pickup",
+      "title": "Swinburne: free airport pickup",
+      "category": "transport",
+      "universities": ["swinburne"],
+      "audience": "international",
+      "description": "A free Hughes car from Melbourne (Tullamarine) Airport to your accommodation in Melbourne, for students arriving for the first time to start studying at Swinburne.",
+      "howToGet": [
+        "18 or over: book through the Hughes booking portal at least five working days before you arrive. You'll get a confirmation email.",
+        "Under 18: email U18request@swinburne.edu.au with your flight details and accommodation address. Swinburne books it for you.",
+        "At the international terminal, meet your driver at the Welcome Centre. They hold a tablet with a Swinburne welcome sign."
+      ],
+      "whatToPrepare": [
+        "Your flight details and accommodation address",
+        "A WhatsApp number the driver can contact",
+        "Luggage that fits a sedan: up to 2 check-in suitcases and 2 carry-on bags"
+      ],
+      "watchOuts": [
+        "Tullamarine only. There is no pickup from Avalon Airport.",
+        "First-time arrivals starting at Swinburne only. If you're not eligible, you arrange your own transport.",
+        "Family or friends travelling with you must book their own transfer with Hughes.",
+        "Under-18s must use this service and can only enter Australia on the date on their CAAW."
+      ],
+      "sourceUrl": "https://www.swinburne.edu.au/life-at-swinburne/living-in-melbourne/plan-your-arrival/",
+      "sourceName": "Swinburne University: Plan your arrival in Melbourne",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "vu-airport-pickup",
+      "title": "VU: free airport pickup",
+      "category": "transport",
+      "universities": ["vu"],
+      "audience": "international",
+      "description": "One free airport pickup (Aero Corporate Cars) that takes you to your accommodation, for VU international students studying at VU Melbourne.",
+      "howToGet": [
+        "Fill in the Aero Corporate Cars booking form linked from VU's airport reception page at least 4 days (96 hours) before you arrive in Melbourne.",
+        "Each student must send their own request.",
+        "Wait for the booking confirmation by email. After landing, the driver will call or text you."
+      ],
+      "whatToPrepare": [
+        "Your flight details and accommodation address",
+        "A phone with international roaming, or use the airport's free Wi-Fi",
+        "Luggage that fits: 2 standard check-in bags and 1 carry-on"
+      ],
+      "watchOuts": [
+        "Book at least 96 hours ahead. An incomplete form means your pickup can't be guaranteed.",
+        "Only one free pickup per student.",
+        "Family members pay AUD$50 each, in cash to the driver.",
+        "No boxes, sports gear or musical instruments. You pay to move extra luggage."
+      ],
+      "sourceUrl": "https://www.vu.edu.au/study-at-vu/life-at-vu/coming-from-overseas-interstate-or-regional-victoria/airport-reception-for-international-students",
+      "sourceName": "Victoria University: Airport reception for international students",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "federation-airport-pickup",
+      "title": "Federation: airport transfer help",
+      "category": "transport",
+      "universities": ["federation"],
+      "audience": "international",
+      "description": "Help getting from Melbourne Tullamarine Airport to your campus area. For Melbourne/Berwick you get part of a taxi or Uber fare back. For Ballarat or Gippsland, the uni arranges transport to the Ballarat or Morwell train station.",
+      "howToGet": [
+        "Complete Federation's airport pick-up application form at least 5 business days before you depart.",
+        "You'll get your travel arrangements by email.",
+        "Going to Melbourne or Berwick? Take a taxi from the official rank or book an Uber, then claim part of the fare back."
+      ],
+      "whatToPrepare": [
+        "Your flight details, ideally landing between 9am and 5pm on a business day",
+        "Money to pay the fare up front (you are only partly reimbursed later)",
+        "Receipts for any taxi or Uber trip"
+      ],
+      "watchOuts": [
+        "It's not door-to-door. Ballarat and Gippsland students are taken to a train station, not their home.",
+        "Melbourne/Berwick fares are only partly reimbursed. The page doesn't say how much.",
+        "Tullamarine arrivals only. Send changes to airportservice@federation.edu.au."
+      ],
+      "sourceUrl": "https://www.federation.edu.au/students/get-started/relocating-to-australia/",
+      "sourceName": "Federation University: Relocating to Australia",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "acu-airport-pickup",
+      "title": "ACU: paid airport pickup",
+      "category": "transport",
+      "universities": ["acu"],
+      "audience": "international",
+      "description": "A paid car (Astra Limousines) booked through ACU to take you from Melbourne Airport into the city: A$150 from the international terminal or A$140 from domestic. Study abroad and exchange students get a free transfer.",
+      "howToGet": [
+        "Fill in ACU's airport pick-up booking form at least 3 working days before you arrive.",
+        "Study abroad or exchange students: contact Global Learning to arrange the free transfer instead."
+      ],
+      "whatToPrepare": [
+        "Your accommodation address (you need it to fill in the form)",
+        "Your flight details",
+        "A$150 (international terminal) or A$140 (domestic terminal) for the Melbourne CBD fare"
+      ],
+      "watchOuts": [
+        "It costs money unless you are a study abroad or exchange student.",
+        "The office is closed on weekends and public holidays, so forms sent then are processed the next business day.",
+        "Cancelling on the day costs A$120, and you're charged if you don't use a booked ride.",
+        "Under-18 students must use ACU's approved provider, Australian Homestay Network."
+      ],
+      "sourceUrl": "https://www.acu.edu.au/international-students/arriving-and-living-in-australia/airport-pick-up",
+      "sourceName": "Australian Catholic University: Airport pick-up",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "needs-review",
+      "contentHash": null,
+      "reviewReason": "source-unreadable"
     }
   ]
 }

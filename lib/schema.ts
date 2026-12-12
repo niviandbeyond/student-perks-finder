@@ -72,7 +72,12 @@ export const perkSchema = z
       .regex(/^sha256:[0-9a-f]{64}$/, "must be 'sha256:<64 hex chars>'")
       .nullable(),
     reviewReason: z
-      .enum(["content-changed", "source-broken", "expired"])
+      .enum([
+        "content-changed",
+        "source-broken",
+        "expired",
+        "source-unreadable",
+      ])
       .nullable(),
     placeholder: z.literal(true).optional(),
   })
@@ -266,6 +271,10 @@ export const settleInFileSchema = z.strictObject({
         watchOuts: z.array(text(300)),
         sourceUrl: httpsUrl,
         sourceName: text(120),
+        /** Other official pages a step's facts come from. */
+        moreSources: z
+          .array(z.strictObject({ url: httpsUrl, name: text(120) }))
+          .optional(),
         verifiedOn: isoDate,
       }),
     )
@@ -286,7 +295,11 @@ export const REGION_FILES = {
   },
   "settle-in.json": {
     schema: settleInFileSchema,
-    urls: (d: SettleIn) => d.steps.map((s) => s.sourceUrl),
+    urls: (d: SettleIn) =>
+      d.steps.flatMap((s) => [
+        s.sourceUrl,
+        ...(s.moreSources ?? []).map((m) => m.url),
+      ]),
   },
 } as const;
 export type RegionFile = keyof typeof REGION_FILES;

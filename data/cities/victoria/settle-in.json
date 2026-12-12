@@ -1,6 +1,57 @@
 {
   "steps": [
     {
+      "id": "get-your-student-visa",
+      "title": "Get your Student visa (subclass 500)",
+      "audience": "international",
+      "when": "before-arrival",
+      "why": "Most international students need a Student visa (subclass 500) to study in Australia. You apply after you have enrolled, and you need the visa before you travel.",
+      "steps": [
+        "Accept your offer and get your Confirmation of Enrolment (CoE) from your education provider. You generally need a CoE before you can apply, and it must still be valid when your visa is decided.",
+        "Arrange Overseas Student Health Cover (OSHC) for your stay, unless an exemption applies.",
+        "Gather your evidence. Home Affairs uses your main course to decide what financial and English language evidence you must provide. Use the Home Affairs Document Checklist Tool to see what applies to you.",
+        "Take an accepted English test if you need one. Only certain English tests are accepted for Student visa applications.",
+        "Apply online using ImmiAccount. You do not need an agent to lodge. You will be asked about your circumstances and study plans so Home Affairs can check you meet the Genuine Student requirement.",
+        "Pay the visa application charge. From 1 July 2026 it costs from AU$2,500 per application unless you are exempt.",
+        "Complete a health examination if you are asked to. Whether you need one depends on your circumstances.",
+        "Apply early enough to allow for processing before your planned travel, and check current processing times.",
+        "Once granted, read your visa grant letter and check your visa conditions (including work rights) in VEVO."
+      ],
+      "bring": [
+        "Confirmation of Enrolment (CoE) from your provider",
+        "Passport",
+        "Overseas Student Health Cover (OSHC) details",
+        "English test results (from an accepted test), unless exempt",
+        "Financial evidence showing you can support yourself",
+        "Information about your circumstances and study plans for the Genuine Student requirement",
+        "Payment for the visa application charge"
+      ],
+      "watchOuts": [
+        "Do not book travel assuming your visa will be granted. Published processing times are only a guide.",
+        "The application charge changes. It rose to from AU$2,500 on 1 July 2026, and you may also pay for health checks, police certificates or biometrics. Check the current fee before you pay.",
+        "From 2 October 2026, if you apply from outside Australia you must also be outside Australia when the visa is granted.",
+        "If your CoE changes while your application is being assessed, upload the new CoE through ImmiAccount. A cancelled CoE is no longer valid.",
+        "You must keep OSHC for the required period while you are in Australia."
+      ],
+      "sourceUrl": "https://www.studyaustralia.gov.au/en/plan-your-move/your-guide-to-visas/student-visa-subclass-500",
+      "sourceName": "Study Australia: Student visa (subclass 500)",
+      "moreSources": [
+        {
+          "url": "https://www.studyaustralia.gov.au/en/plan-your-move/visa-application-process",
+          "name": "Study Australia: Visa application process"
+        },
+        {
+          "url": "https://www.studyaustralia.gov.au/en/tools-and-resources/news/student-visa-changes-october-2026",
+          "name": "Study Australia: Student visa changes, October 2026"
+        },
+        {
+          "url": "https://www.rmit.edu.au/study-with-us/international-students/study/cost-of-studying-in-australia",
+          "name": "RMIT: Cost of studying in Australia (visa fee)"
+        }
+      ],
+      "verifiedOn": "2026-12-12"
+    },
+    {
       "id": "check-oshc-and-visa-work-conditions",
       "title": "Check your OSHC cover and student visa work conditions",
       "audience": "international",
@@ -12,11 +63,7 @@
         "Check your visa details and conditions in VEVO (Visa Entitlement Verification Online).",
         "Before taking a job, note the limits: you can't work before your course starts, and you can work up to 48 hours a fortnight while your course is in session."
       ],
-      "bring": [
-        "Passport",
-        "Visa grant details",
-        "OSHC policy details"
-      ],
+      "bring": ["Passport", "Visa grant details", "OSHC policy details"],
       "watchOuts": [
         "You may be refused entry to Australia if you can't prove you have health insurance in place when you arrive.",
         "Don't enter Australia before your OSHC begins.",
@@ -25,6 +72,66 @@
       ],
       "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
       "sourceName": "Department of Home Affairs – Student visa (subclass 500)",
+      "verifiedOn": "2026-12-12"
+    },
+    {
+      "id": "find-somewhere-to-live",
+      "title": "Find somewhere to live",
+      "audience": "international",
+      "when": "before-arrival",
+      "why": "It is best to book temporary accommodation before you arrive, then look for a long-term place once you are in Victoria and can see properties in person.",
+      "steps": [
+        "Book temporary or short-term accommodation for your first weeks before you leave home.",
+        "Ask your university or school for help. Many list purpose-built student accommodation you can book before you arrive, and some offer accommodation advisers.",
+        "Once you arrive, look for long-term housing that suits your needs and budget.",
+        "Visit the property yourself before you sign anything or pay a deposit or bond.",
+        "If it is a rooming house, check it is on the public register of rooming houses before you sign or move in.",
+        "Fill in the rental application. Providers can only ask for information on the official application form.",
+        "Pay your bond and make sure the landlord or agent lodges it with the Residential Tenancies Bond Authority (RTBA). You should get an RTBA receipt within 7 days of lodgement."
+      ],
+      "bring": [
+        "Up to two ID documents from the official list, such as a foreign passport and Australian visa, or a tertiary student ID card",
+        "Up to two documents showing you can pay rent, such as a bank statement without transaction details. Without regular income you may be asked for proof of savings",
+        "Previous rental or residential history",
+        "Contact details of personal referees",
+        "Money for bond (usually up to one month's rent) and rent in advance"
+      ],
+      "watchOuts": [
+        "Do not pay a deposit or bond for a place you have not visited yourself. Be wary if the owner keeps making excuses, like being overseas, for why you cannot see it.",
+        "Rental scams: fake ads on real property websites ask for a month's bond and rent upfront. Avoid money transfer services, verify the agent with their agency, and reverse image search the photos.",
+        "In most cases a bond can't be more than one month's rent, unless weekly rent is over $900 or VCAT has set a higher bond. Rooming houses have lower limits (14 or 28 days' rent).",
+        "A landlord cannot ask for more than one month's rent in advance (14 days if rent is paid weekly). There are no limits if rent is over $900 a week.",
+        "The landlord must lodge your bond with the RTBA within 14 days. You can tell them in writing that you want to pay the bond straight to the RTBA instead.",
+        "Landlords and agents cannot charge you fees to apply for a rental or to view a property. A holding deposit must be refunded once the lease is signed."
+      ],
+      "sourceUrl": "https://www.consumer.vic.gov.au/resources-and-tools/international-students",
+      "sourceName": "Consumer Affairs Victoria: International students",
+      "moreSources": [
+        {
+          "url": "https://www.consumer.vic.gov.au/housing/renting/rent-bond-bills-and-condition-reports/bond/bond-amounts-and-paying-a-bond",
+          "name": "Consumer Affairs Victoria: Bond amounts"
+        },
+        {
+          "url": "https://www.consumer.vic.gov.au/housing/renting/rent-bond-bills-and-condition-reports/bond/lodging-the-bond-with-the-rtba",
+          "name": "Consumer Affairs Victoria: Lodging the bond"
+        },
+        {
+          "url": "https://www.consumer.vic.gov.au/housing/renting/rent-bond-bills-and-condition-reports/rent/rent-payments-and-rent-in-advance",
+          "name": "Consumer Affairs Victoria: Rent in advance"
+        },
+        {
+          "url": "https://www.consumer.vic.gov.au/housing/renting/starting-and-changing-rental-agreements/applying-signing-and-moving-in/applying-for-a-property",
+          "name": "Consumer Affairs Victoria: Applying for a property"
+        },
+        {
+          "url": "https://www.consumer.vic.gov.au/consumers-and-businesses/scams/consumer-scams/rental-scam",
+          "name": "Consumer Affairs Victoria: Rental scams"
+        },
+        {
+          "url": "https://www.rmit.edu.au/study-with-us/international-students/prepare-to-arrive",
+          "name": "RMIT: Prepare to arrive"
+        }
+      ],
       "verifiedOn": "2026-12-12"
     },
     {
@@ -52,6 +159,103 @@
       ],
       "sourceUrl": "https://www.studymelbourne.vic.gov.au/living-here/money-and-budgeting/open-a-bank-account",
       "sourceName": "Study Melbourne (Victorian Government) – Open a bank account",
+      "verifiedOn": "2026-12-12"
+    },
+    {
+      "id": "pack-what-to-bring",
+      "title": "Pack the right things and declare what you must",
+      "audience": "international",
+      "when": "before-arrival",
+      "why": "Your main bag might be delayed, and you'll need your documents at the border. Food, medicine or large amounts of cash that you don't declare can get you fined or even have your visa cancelled.",
+      "steps": [
+        "Put your passport, visa papers and CoE in your hand luggage, along with your accommodation address and a pen for the Incoming Passenger Card.",
+        "Pack a change of clothes and basic toiletries in your carry-on in case your checked bag is late. Keep liquids in containers of 100ml or less.",
+        "Look up average temperatures for your city and pack for that weather. Check your airline's baggage allowance, because extra baggage is usually cheaper online.",
+        "Bring a travel adaptor for Australian power points.",
+        "Declare all food, plant material and animal products on arrival. If you're unsure about an item, declare it or don't bring it.",
+        "If you carry AUD 10,000 or more in cash (Australian and foreign combined), fill in AUSTRAC's online declaration form before you go through customs."
+      ],
+      "bring": [
+        "Passport and all visa documents, including your Confirmation of Enrolment (eCoE), in your hand luggage",
+        "Your Australian accommodation address (you need it for the Incoming Passenger Card)",
+        "A pen to fill in the Incoming Passenger Card",
+        "Any prescription medicine you need, with a copy of your prescription",
+        "Emergency contacts: a family member, your education provider, and your agent if you have one",
+        "A change of clothes, toothbrush, toothpaste and deodorant in your carry-on",
+        "A travel adaptor for Australian power points",
+        "Some Australian dollars for when you land"
+      ],
+      "watchOuts": [
+        "Not declaring biosecurity items can bring an infringement notice of up to $7,280, and your visa may be cancelled. You might then be unable to return to Australia for up to 3 years.",
+        "Declaring is safe: you won't be penalised for declaring an item, even if it isn't allowed in.",
+        "Not declaring AUD 10,000 or more can mean fines or imprisonment.",
+        "Splitting cash between travellers, or making several trips, to stay under AUD 10,000 is called structuring and is illegal.",
+        "Your checked bag can arrive late, so keep documents and essentials in your carry-on."
+      ],
+      "sourceUrl": "https://www.studyaustralia.gov.au/en/plan-your-move/preparing-to-travel",
+      "sourceName": "Study Australia: Preparing to travel",
+      "moreSources": [
+        {
+          "url": "https://www.agriculture.gov.au/biosecurity-trade/travelling/to-australia/studying-in-australia",
+          "name": "Department of Agriculture: Studying in Australia (biosecurity)"
+        },
+        {
+          "url": "https://www.austrac.gov.au/general-public/moving-money-overseas",
+          "name": "AUSTRAC: Moving money overseas"
+        }
+      ],
+      "verifiedOn": "2026-12-12"
+    },
+    {
+      "id": "get-a-sim-and-phone-plan",
+      "title": "Get an Australian SIM and phone plan",
+      "audience": "everyone",
+      "when": "after-arrival",
+      "why": "Get an Australian mobile number as soon as you arrive. Banks, accommodation and some official services use it to verify you, your uni may text you about enrolment and visa matters, and a local plan avoids expensive roaming charges.",
+      "steps": [
+        "Check whether your phone is unlocked. If it is locked to your home provider, you may need to buy a new phone in Australia.",
+        "If your phone is unlocked, choose between a prepaid service or a SIM-only plan. Many prepaid plans include calls, texts and data.",
+        "Buy a SIM once you are in Australia. Prepaid SIMs are sold in many shops and supermarkets as well as mobile phone provider stores. If your phone supports it, you can use an eSIM instead.",
+        "If you want a contract, know that most providers let you pay off a phone as part of the monthly contract, and the contract includes a set allowance of calls, texts and data.",
+        "Top up a prepaid service online or at retail outlets before your credit runs out.",
+        "Give your new number to your uni and the Department of Home Affairs as soon as you have it.",
+        "Turn on two-factor authentication (a text or email code) for your email and social media accounts."
+      ],
+      "bring": [
+        "Your phone, preferably unlocked so it works with an Australian SIM",
+        "Your name, date of birth and home address for activation (ACMA rule for prepaid)",
+        "ID documents the telco can check, such as your passport"
+      ],
+      "watchOuts": [
+        "Don't let strangers take you to phone shops or 'help' you buy phones. In one scam, students sign phone contracts, the phones are taken and the students are left paying. Some telcos say they can't cancel these contracts.",
+        "Never give passwords, PINs or verification codes to anyone who calls or texts you. Your uni will never ask you to 'verify' your account through an SMS link.",
+        "Don't click links in texts from unknown numbers. Hang up on suspicious calls and contact the organisation yourself, using the number on its official website.",
+        "Never hand over or sell your ID documents or account details. Criminals use them to open accounts in your name. If you think your identity has been misused, call IDCARE on 1800 595 160."
+      ],
+      "sourceUrl": "https://www.studyaustralia.gov.au/en/plan-your-move/your-first-week-in-australia",
+      "sourceName": "Study Australia: Your first week in Australia",
+      "moreSources": [
+        {
+          "url": "https://www.acma.gov.au/id-checks-prepaid-mobiles",
+          "name": "ACMA: ID checks for prepaid mobiles"
+        },
+        {
+          "url": "https://www.federation.edu.au/students/get-started/relocating-to-australia/",
+          "name": "Federation University: Relocating to Australia"
+        },
+        {
+          "url": "https://www.studyaustralia.gov.au/en/tools-and-resources/tips-and-advice-for-students/a-guide-to-online-safety-and-cyber-security",
+          "name": "Study Australia: Online safety"
+        },
+        {
+          "url": "https://www.rmit.edu.au/students/news/2023/oct/scams-targeting-students",
+          "name": "RMIT: Scams targeting students"
+        },
+        {
+          "url": "https://www.vu.edu.au/about-vu/facilities-services/it-services/online-safety-security",
+          "name": "VU: Online safety"
+        }
+      ],
       "verifiedOn": "2026-12-12"
     },
     {
@@ -89,11 +293,7 @@
         "Enter an Australian postal address; your TFN is posted there.",
         "Wait up to 28 days. If it hasn't arrived after 28 days, contact the ATO with your receipt ID."
       ],
-      "bring": [
-        "Passport",
-        "Visa details",
-        "Australian postal address"
-      ],
+      "bring": ["Passport", "Visa details", "Australian postal address"],
       "watchOuts": [
         "Applying for a TFN is free.",
         "You can't use IAR if your visa has condition 8101, 8103 or 8116 (no work).",
@@ -215,10 +415,7 @@
         "If you're not covered by an award or agreement, the National Minimum Wage applies.",
         "International students can read Fair Work's International students fact sheet."
       ],
-      "bring": [
-        "Your job title and industry",
-        "Your payslips"
-      ],
+      "bring": ["Your job title and industry", "Your payslips"],
       "watchOuts": [
         "From 1 July 2026, the National Minimum Wage is $26.44 per hour ($1004.90 per week), before tax.",
         "A student visa doesn't change your minimum workplace rights.",

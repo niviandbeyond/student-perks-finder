@@ -72,6 +72,15 @@ function StepCard({ s, n }: { s: Step; n: number }) {
               <ExternalLink href={s.sourceUrl} tone="teal">
                 {s.sourceName}
               </ExternalLink>
+              {s.moreSources?.map((m) => (
+                <ExternalLink
+                  key={m.url}
+                  href={m.url}
+                  className="text-soft hover:text-pink"
+                >
+                  {m.name}
+                </ExternalLink>
+              ))}
               <span className="text-soft">
                 Checked{" "}
                 <time dateTime={s.verifiedOn}>{formatDate(s.verifiedOn)}</time>
