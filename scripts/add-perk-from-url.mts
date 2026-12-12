@@ -80,7 +80,11 @@ const Draft = z.object({
   endsOn: z.string(),
 });
 
-const client = new Anthropic();
+// Org-wide keys must name a workspace; keys made inside a workspace don't need this.
+const workspace = process.env.ANTHROPIC_WORKSPACE_ID;
+const client = new Anthropic(
+  workspace ? { defaultHeaders: { "anthropic-workspace-id": workspace } } : {},
+);
 const response = await client.beta.messages.parse({
   model: "claude-opus-5-5",
   max_tokens: 16000,

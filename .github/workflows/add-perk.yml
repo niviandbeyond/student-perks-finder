@@ -36,6 +36,7 @@ jobs:
         id: draft
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_WORKSPACE_ID: ${{ secrets.ANTHROPIC_WORKSPACE_ID }}
         run: npx tsx scripts/add-perk-from-url.mts "$PERK_URL" "$PERK_UNI"
 
       - name: Validate data
