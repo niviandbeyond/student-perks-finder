@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { PerkExplorer } from "@/components/PerkExplorer";
-import { SiteFooter, SiteHeader } from "@/components/SiteChrome";
+import { PerkFinder } from "@/components/PerkFinder";
+import { Hero, SiteFooter, SiteHeader } from "@/components/SiteChrome";
 import { getCity, getCityIds } from "@/lib/data";
 
 export async function generateStaticParams() {
@@ -39,7 +39,7 @@ export default async function UniversityPage({
 }: PageProps<"/[city]/[university]">) {
   const data = await load(params);
   if (!data) notFound();
-  const { city, uni, perks } = data;
+  const { city, uni, universities, perks } = data;
   const relevant = perks.filter(
     (p) =>
       p.status !== "ended" &&
@@ -50,36 +50,26 @@ export default async function UniversityPage({
   return (
     <>
       <SiteHeader regionId={city.id} regionName={city.name} />
-      <main id="main" className="mx-auto w-full max-w-6xl flex-1 px-5">
-        <section className="pt-10 pb-10 sm:pt-14">
-          <nav aria-label="Breadcrumb" className="text-ink-soft text-sm">
+      <main id="main" className="mx-auto w-full max-w-5xl flex-1 px-5">
+        <Hero
+          kicker={
             <Link
               href={`/${city.id}`}
-              className="hover:text-accent hover:underline"
+              className="press border-ink bg-paper shadow-brut focus-visible:outline-pink inline-flex min-h-11 items-center gap-1 rounded-xl border-[3px] px-4 font-extrabold focus-visible:outline-3 focus-visible:outline-offset-2"
             >
-              All universities
+              <span aria-hidden>←</span> All universities
             </Link>
-            <span aria-hidden className="mx-2">
-              /
-            </span>
-            <span aria-current="page" className="text-ink">
-              {uni.shortName}
-            </span>
-          </nav>
-          <h1 className="text-ink mt-4 font-serif text-4xl leading-tight font-semibold tracking-tight sm:text-5xl">
-            Perks for {uni.name} students
-          </h1>
-          <p className="text-ink-soft mt-4 max-w-2xl text-lg leading-relaxed">
-            {own} {own === 1 ? "perk" : "perks"} only at {uni.shortName}, plus{" "}
-            {relevant.length - own} you can get anywhere in {city.name}. Save
-            the ones you want and work through them.
-          </p>
-        </section>
-
-        <PerkExplorer
+          }
+          title={`${uni.name} perks`}
+        >
+          {own} {own === 1 ? "perk" : "perks"} only at {uni.shortName}, plus{" "}
+          {relevant.length - own} every student in {city.name} can get.
+        </Hero>
+        <PerkFinder
           perks={relevant}
-          regionName={city.name}
-          university={{ id: uni.id, shortName: uni.shortName }}
+          universities={universities}
+          region={{ id: city.id, name: city.name }}
+          uni={uni}
         />
       </main>
       <SiteFooter />

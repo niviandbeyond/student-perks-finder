@@ -1,4 +1,5 @@
 import Link from "next/link";
+import type { ReactNode } from "react";
 
 export function SiteHeader({
   regionId,
@@ -11,35 +12,64 @@ export function SiteHeader({
     <>
       <a
         href="#main"
-        className="focus:bg-ink sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-lg focus:px-4 focus:py-2 focus:text-white"
+        className="focus:border-ink focus:bg-paper sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-xl focus:border-[3px] focus:px-4 focus:py-2 focus:font-extrabold"
       >
         Skip to content
       </a>
-      <header className="border-line bg-paper/90 border-b backdrop-blur">
-        <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5">
+      <header className="border-ink bg-paper border-b-[3px]">
+        <div className="mx-auto flex h-16 max-w-5xl items-center justify-between px-5">
           <Link
             href={`/${regionId}`}
-            className="text-ink focus-visible:outline-accent flex items-center gap-2 font-serif text-xl font-semibold tracking-tight focus-visible:outline-2 focus-visible:outline-offset-4"
+            className="font-display focus-visible:outline-pink flex items-center gap-2 text-2xl tracking-wide focus-visible:outline-3 focus-visible:outline-offset-4"
           >
-            <span aria-hidden className="bg-accent size-2.5 rounded-full" />
+            <span
+              aria-hidden
+              className="border-ink bg-pink flex size-9 items-center justify-center rounded-lg border-[3px] text-lg text-white shadow-[2px_2px_0_#000]"
+            >
+              %
+            </span>
             Student Perks
           </Link>
-          <span className="text-ink-soft text-sm">{regionName}</span>
+          <span className="border-ink bg-lemon rounded-lg border-2 px-2.5 py-0.5 text-sm font-extrabold">
+            {regionName}
+          </span>
         </div>
       </header>
     </>
   );
 }
 
+export function Hero({
+  kicker,
+  title,
+  children,
+}: {
+  kicker: ReactNode;
+  title: ReactNode;
+  children: ReactNode;
+}) {
+  return (
+    <section className="pt-10 sm:pt-14">
+      {kicker}
+      <h1 className="font-display mt-4 max-w-4xl text-5xl leading-[1.02] tracking-wide text-white [text-shadow:3px_3px_0_#000,-1px_-1px_0_#000,1px_-1px_0_#000,-1px_1px_0_#000] sm:text-7xl">
+        {title}
+      </h1>
+      <p className="border-ink bg-paper shadow-brut-lg mt-5 max-w-2xl rounded-2xl border-[3px] p-4 text-lg font-bold sm:text-xl">
+        {children}
+      </p>
+    </section>
+  );
+}
+
 export function SiteFooter() {
   return (
-    <footer className="border-line mt-24 border-t">
-      <div className="text-ink-soft mx-auto max-w-6xl px-5 py-10 text-sm leading-relaxed">
+    <footer className="border-ink bg-paper mt-20 border-t-[3px]">
+      <div className="text-soft mx-auto max-w-5xl px-5 py-8 text-sm font-semibold">
         <p className="max-w-2xl">
-          Every perk links to its official source and shows when we last checked
-          it. Details change, so confirm on the official page before you rely on
-          one. Not affiliated with any university. Saved perks stay in this
-          browser only.
+          Every perk links to its official source and shows when it was last
+          checked. Details change, so confirm on the official page before you
+          rely on one. Not affiliated with any university. Your plan is saved in
+          this browser only.
         </p>
       </div>
     </footer>

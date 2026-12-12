@@ -2,27 +2,9 @@
 
 import { useCallback, useSyncExternalStore } from "react";
 
-// Saved perk ids, saved in this browser only. Nothing is sent anywhere.
-const KEY = "student-perks:saved";
-const EMPTY: string[] = [];
+// Small localStorage-backed stores. Everything stays in this browser; nothing is sent anywhere.
 const listeners = new Set<() => void>();
-let cache: { raw: string | null; ids: string[] } = { raw: null, ids: EMPTY };
-
-function read(): string[] {
-  const raw = localStorage.getItem(KEY);
-  if (raw === cache.raw) return cache.ids;
-  let ids = EMPTY;
-  try {
-    const parsed: unknown = JSON.parse(raw ?? "[]");
-    // Storage is user-editable: keep only short string ids.
-    if (Array.isArray(parsed))
-      ids = parsed.filter(
-        (x): x is string => typeof x === "string" && x.length <= 80,
-      );
-  } catch {}
-  cache = { raw, ids };
-  return ids;
-}
+const cache = new Map<string, { raw: string | null; value: unknown }>();
 
 function subscribe(cb: () => void) {
   listeners.add(cb);
@@ -33,13 +15,60 @@ function subscribe(cb: () => void) {
   };
 }
 
-export function useSaved() {
-  const saved = useSyncExternalStore(subscribe, read, () => EMPTY);
-  const toggle = useCallback((id: string) => {
-    const now = read();
-    const next = now.includes(id) ? now.filter((x) => x !== id) : [...now, id];
-    localStorage.setItem(KEY, JSON.stringify(next));
-    listeners.forEach((l) => l());
-  }, []);
-  return { saved, toggle };
+function readJson<T>(key: string, parse: (v: unknown) => T, fallback: T): T {
+  const raw = localStorage.getItem(key);
+  const hit = cache.get(key);
+  if (hit && hit.raw === raw) return hit.value as T;
+  let value = fallback;
+  try {
+    value = raw === null ? fallback : parse(JSON.parse(raw));
+  } catch {}
+  cache.set(key, { raw, value });
+  return value;
+}
+
+function write(key: string, value: unknown) {
+  localStorage.setItem(key, JSON.stringify(value));
+  listeners.forEach((l) => l());
+}
+
+const EMPTY: string[] = [];
+// Storage is user-editable: keep only short string ids.
+const idList = (v: unknown) =>
+  Array.isArray(v)
+    ? v.filter((x): x is string => typeof x === "string" && x.length <= 80)
+    : EMPTY;
+
+/** A set of perk ids (saved, done…) persisted under `key`. */
+export function useIdSet(key: string) {
+  const ids = useSyncExternalStore(
+    subscribe,
+    () => readJson(key, idList, EMPTY),
+    () => EMPTY,
+  );
+  const toggle = useCallback(
+    (id: string) => {
+      const now = readJson(key, idList, EMPTY);
+      write(key, now.includes(id) ? now.filter((x) => x !== id) : [...now, id]);
+    },
+    [key],
+  );
+  return [ids, toggle] as const;
+}
+
+/** One remembered choice from a fixed list. */
+export function useChoice<T extends string>(
+  key: string,
+  options: readonly T[],
+  fallback: T,
+) {
+  const parse = (v: unknown) =>
+    options.includes(v as T) ? (v as T) : fallback;
+  const value = useSyncExternalStore(
+    subscribe,
+    () => readJson(key, parse, fallback),
+    () => fallback,
+  );
+  const set = useCallback((v: T) => write(key, v), [key]);
+  return [value, set] as const;
 }

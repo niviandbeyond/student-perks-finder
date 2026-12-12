@@ -1,5 +1,13 @@
 import type { Metadata } from "next";
+import { Bangers } from "next/font/google";
 import "./globals.css";
+
+// Self-hosted at build by next/font, so no third-party font requests at runtime.
+const bangers = Bangers({
+  subsets: ["latin"],
+  weight: "400",
+  variable: "--font-bangers",
+});
 
 export const metadata: Metadata = {
   title: "Student Perks",
@@ -9,7 +17,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en-AU" className="h-full">
+    <html lang="en-AU" className={`${bangers.variable} h-full`}>
       <body className="flex min-h-full flex-col">{children}</body>
     </html>
   );

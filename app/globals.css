@@ -1,32 +1,80 @@
 @import "tailwindcss";
 
-/* Calm, editorial palette. Navy ink and plum accent come from the Nivi & Beyond brand; yellow is used sparingly. */
+/* CampusConnect design system: orange pop ground, black outlines, hard offset shadows, Bangers display. */
 @theme {
-  --color-paper: #faf8f4;
-  --color-surface: #ffffff;
-  --color-ink: #0a2236;
-  --color-ink-soft: #4a5a6a;
-  --color-ink-faint: #6b7785;
-  --color-line: #e7e2d9;
-  --color-accent: #6d1f6b;
-  --color-accent-hover: #561854;
-  --color-accent-soft: #f6edf5;
-  --color-highlight: #ffcc33;
+  --color-sun: #ff9f1c;
+  --color-sun-light: #ffbf69;
+  --color-pink: #ff0055;
+  --color-green: #22c55e;
+  --color-teal: #2ec4b6;
+  --color-sky: #60a5fa;
+  --color-grape: #a78bfa;
+  --color-lemon: #fde047;
+  --color-ink: #000000;
+  --color-soft: #3b3b3b;
+  --color-paper: #ffffff;
+  --color-cream: #fff6e8;
 
-  --font-serif:
-    "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
-  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: var(--font-bangers), "Impact", sans-serif;
+  --font-sans: ui-sans-serif, system-ui, "Segoe UI", Roboto, sans-serif;
+
+  --shadow-brut: 4px 4px 0 0 #000;
+  --shadow-brut-lg: 6px 6px 0 0 #000;
+
+  --animate-reveal: reveal 200ms ease-out;
+  @keyframes reveal {
+    from {
+      opacity: 0;
+      transform: translateY(-6px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
 }
 
 html {
   color-scheme: light;
+  scroll-padding-top: 160px;
 }
 
 body {
-  background: var(--color-paper);
+  background-color: var(--color-sun);
+  background-image:
+    radial-gradient(rgb(0 0 0 / 0.09) 1.2px, transparent 1.2px),
+    linear-gradient(135deg, var(--color-sun), var(--color-sun-light));
+  background-size:
+    18px 18px,
+    100% 100%;
+  background-attachment: fixed;
   color: var(--color-ink);
   font-family: var(--font-sans);
-  -webkit-font-smoothing: antialiased;
+  font-size: 16px;
+  line-height: 1.55;
+  overflow-x: clip;
+}
+
+mark {
+  background: var(--color-lemon);
+  color: inherit;
+  border-radius: 3px;
+  padding: 0 2px;
+}
+
+/* Brutal press: the shadow collapses as the button moves into it. */
+.press {
+  transition:
+    transform 80ms ease-out,
+    box-shadow 80ms ease-out;
+}
+.press:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0 0 #000;
+}
+.press:active {
+  transform: translate(4px, 4px);
+  box-shadow: 0 0 0 0 #000;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -35,5 +83,23 @@ body {
   *::after {
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  body {
+    background: #fff;
+  }
+  header,
+  footer,
+  nav,
+  .sticky,
+  button,
+  [role="radiogroup"] {
+    display: none !important;
+  }
+  li {
+    break-inside: avoid;
+    box-shadow: none !important;
   }
 }
