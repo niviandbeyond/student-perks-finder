@@ -44,3 +44,6 @@ next-env.d.ts
 
 # perk checker output
 /.check-perks
+
+# graphify knowledge graph (local)
+graphify-out/
