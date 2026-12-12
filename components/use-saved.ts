@@ -2,7 +2,7 @@
 
 import { useCallback, useSyncExternalStore } from "react";
 
-// Small localStorage-backed stores. Everything stays in this browser; nothing is sent anywhere.
+// Small localStorage-backed store (remembers the domestic/international choice). Everything stays in this browser; nothing is sent anywhere.
 const listeners = new Set<() => void>();
 const cache = new Map<string, { raw: string | null; value: unknown }>();
 
@@ -30,30 +30,6 @@ function readJson<T>(key: string, parse: (v: unknown) => T, fallback: T): T {
 function write(key: string, value: unknown) {
   localStorage.setItem(key, JSON.stringify(value));
   listeners.forEach((l) => l());
-}
-
-const EMPTY: string[] = [];
-// Storage is user-editable: keep only short string ids.
-const idList = (v: unknown) =>
-  Array.isArray(v)
-    ? v.filter((x): x is string => typeof x === "string" && x.length <= 80)
-    : EMPTY;
-
-/** A set of perk ids (saved, done…) persisted under `key`. */
-export function useIdSet(key: string) {
-  const ids = useSyncExternalStore(
-    subscribe,
-    () => readJson(key, idList, EMPTY),
-    () => EMPTY,
-  );
-  const toggle = useCallback(
-    (id: string) => {
-      const now = readJson(key, idList, EMPTY);
-      write(key, now.includes(id) ? now.filter((x) => x !== id) : [...now, id]);
-    },
-    [key],
-  );
-  return [ids, toggle] as const;
 }
 
 /** One remembered choice from a fixed list. */

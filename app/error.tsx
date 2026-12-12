@@ -26,8 +26,7 @@ export default function Error({
       <Panel className="p-8 text-center">
         <h1 className="font-display text-5xl tracking-wide">Something broke</h1>
         <p className="mt-3 text-lg font-semibold">
-          This page hit an error. It&apos;s been logged so we can fix it. Your
-          saved list is safe.
+          This page hit an error. It&apos;s been logged so we can fix it.
         </p>
         {digest && (
           <p className="text-soft mt-2 text-sm">Reference: {digest}</p>

@@ -6,7 +6,7 @@ import { CATEGORIES, type CategoryId } from "@/lib/categories";
 import { filterPerks, normalizeText } from "@/lib/perks";
 import type { Perk, University } from "@/lib/schema";
 import { PerkRow } from "./PerkRow";
-import { useChoice, useIdSet } from "./use-saved";
+import { useChoice } from "./use-saved";
 
 const AUDIENCES = ["everyone", "domestic", "international"] as const;
 const AUDIENCE_LABEL = {
@@ -27,15 +27,11 @@ type Props = {
 export function PerkFinder({ perks, universities, region, uni }: Props) {
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState<CategoryId | "all">("all");
-  const [planOnly, setPlanOnly] = useState(false);
-  const [copied, setCopied] = useState(false);
   const [audience, setAudience] = useChoice(
     "student-perks:audience",
     AUDIENCES,
     "everyone",
   );
-  const [saved, toggleSaved] = useIdSet("student-perks:saved");
-  const [done, toggleDone] = useIdSet("student-perks:done");
   const searchRef = useRef<HTMLInputElement>(null);
   const searchId = useId();
 
@@ -55,23 +51,19 @@ export function PerkFinder({ perks, universities, region, uni }: Props) {
     return () => window.removeEventListener("keydown", onKey);
   }, []);
 
-  const savedSet = new Set(saved);
-  const doneSet = new Set(done);
   const words = normalizeText(query).split(" ").filter(Boolean);
   const matching = filterPerks(perks, {
     query,
     category: "all",
     audience,
     university: uni?.id ?? "all",
-  }).filter((p) => !planOnly || savedSet.has(p.id));
+  });
   const shown =
     category === "all"
       ? matching
       : matching.filter((p) => p.category === category);
   const own = shown.filter((p) => p.universities !== "all");
   const general = shown.filter((p) => p.universities === "all");
-  const plan = perks.filter((p) => savedSet.has(p.id));
-  const planDone = plan.filter((p) => doneSet.has(p.id)).length;
 
   // On a uni page, "Deakin: free counselling" reads as "Free counselling" under "Only at Deakin".
   const displayTitle = (p: Perk) => {
@@ -88,22 +80,12 @@ export function PerkFinder({ perks, universities, region, uni }: Props) {
   const reset = () => {
     setQuery("");
     setCategory("all");
-    setPlanOnly(false);
   };
 
   const list = (items: Perk[]) => (
     <ul className="mt-5 space-y-4">
       {items.map((p) => (
-        <PerkRow
-          key={p.id}
-          perk={p}
-          title={displayTitle(p)}
-          words={words}
-          saved={savedSet.has(p.id)}
-          done={doneSet.has(p.id)}
-          onSave={toggleSaved}
-          onDone={toggleDone}
-        />
+        <PerkRow key={p.id} perk={p} title={displayTitle(p)} words={words} />
       ))}
     </ul>
   );
@@ -197,30 +179,6 @@ export function PerkFinder({ perks, universities, region, uni }: Props) {
               /
             </kbd>
           </div>
-          <button
-            type="button"
-            aria-pressed={planOnly}
-            onClick={() => setPlanOnly((v) => !v)}
-            className={`press border-ink font-display shadow-brut focus-visible:outline-pink inline-flex min-h-12 items-center justify-center gap-3 rounded-xl border-[3px] px-5 text-xl tracking-wide focus-visible:outline-3 focus-visible:outline-offset-2 ${
-              planOnly ? "bg-green" : "bg-paper"
-            }`}
-          >
-            My list
-            <span className="font-sans text-base font-extrabold tabular-nums">
-              {planDone}/{plan.length}
-            </span>
-            <span
-              aria-hidden
-              className="border-ink bg-paper h-3 w-16 overflow-hidden rounded-full border-2"
-            >
-              <span
-                className="bg-pink block h-full transition-[width] duration-500"
-                style={{
-                  width: `${plan.length ? (planDone / plan.length) * 100 : 0}%`,
-                }}
-              />
-            </span>
-          </button>
         </div>
 
         <div
@@ -253,64 +211,15 @@ export function PerkFinder({ perks, universities, region, uni }: Props) {
         </div>
       </div>
 
-      {!plan.length && !planOnly && (
-        <p className="border-ink bg-paper mt-6 rounded-xl border-2 px-4 py-3 font-semibold">
-          <strong>Tip:</strong> press <strong>+ Save</strong> on perks you want
-          to claim. They collect in <strong>My list</strong> so you can work
-          through them and tick each one Done. Kept on this device only, no
-          account needed.
-        </p>
-      )}
-
       <p aria-live="polite" className="sr-only">
         {shown.length} perks shown
       </p>
 
-      {planOnly && plan.length > 0 && (
-        <div className="mt-6 flex flex-wrap gap-3">
-          <button
-            type="button"
-            onClick={async () => {
-              const text = plan
-                .map(
-                  (p) =>
-                    `${doneSet.has(p.id) ? "[x]" : "[ ]"} ${p.title}\n    ${p.sourceUrl}`,
-                )
-                .join("\n");
-              await navigator.clipboard.writeText(
-                `My student perks list\n\n${text}\n`,
-              );
-              setCopied(true);
-              setTimeout(() => setCopied(false), 2000);
-            }}
-            className="press border-ink bg-paper shadow-brut focus-visible:outline-pink inline-flex min-h-11 items-center rounded-xl border-[3px] px-4 font-extrabold focus-visible:outline-3 focus-visible:outline-offset-2"
-          >
-            {copied ? "✓ Copied" : "Copy my list"}
-          </button>
-          <button
-            type="button"
-            onClick={() => window.print()}
-            className="press border-ink bg-paper shadow-brut focus-visible:outline-pink inline-flex min-h-11 items-center rounded-xl border-[3px] px-4 font-extrabold focus-visible:outline-3 focus-visible:outline-offset-2"
-          >
-            Print
-          </button>
-          <span role="status" className="sr-only">
-            {copied ? "List copied to clipboard" : ""}
-          </span>
-        </div>
-      )}
-
       {!shown.length && (
         <div className="border-ink bg-paper shadow-brut-lg mt-10 rounded-2xl border-[3px] px-6 py-14 text-center">
-          <p className="font-display text-4xl tracking-wide">
-            {planOnly && !plan.length
-              ? "Your list is empty"
-              : "Nothing matches"}
-          </p>
+          <p className="font-display text-4xl tracking-wide">Nothing matches</p>
           <p className="text-soft mx-auto mt-2 max-w-md font-semibold">
-            {planOnly && !plan.length
-              ? "Press “+ Save” on any perk you want to claim. It stays on this device. Tick it Done once you've claimed it."
-              : "Try fewer words, another category, or “Any student”."}
+            {"Try fewer words, another category, or “Any student”."}
           </p>
           <button
             type="button"

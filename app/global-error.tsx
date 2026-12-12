@@ -31,7 +31,7 @@ export default function GlobalError({
           color: "#000",
         }}
       >
-        <title>Something went wrong · Student Perks</title>
+        <title>Something went wrong · Student Perk Finder</title>
         <main style={{ maxWidth: 560, margin: "15vh auto", padding: 24 }}>
           <div
             style={{
@@ -44,7 +44,7 @@ export default function GlobalError({
           >
             <h1 style={{ margin: 0, fontSize: 32 }}>Something went wrong</h1>
             <p style={{ fontSize: 18, fontWeight: 600 }}>
-              The error has been logged. Your saved list is safe.
+              The error has been logged.
             </p>
             {digest && (
               <p style={{ fontSize: 14, color: "#3b3b3b" }}>

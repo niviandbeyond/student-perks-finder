@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { SITE } from "@/lib/site-config";
 
 export function SiteHeader({
   regionId,
@@ -28,7 +29,7 @@ export function SiteHeader({
             >
               %
             </span>
-            Student Perks
+            {SITE.name}
           </Link>
           <nav
             aria-label="Sections"
@@ -85,8 +86,10 @@ export function SiteFooter() {
         <p className="max-w-2xl">
           Every perk links to its official source and shows when it was last
           checked. Details change, so confirm on the official page before you
-          rely on one. Not affiliated with any university. Your saved list is
-          kept in this browser only.
+          rely on one. Not affiliated with any university.
+        </p>
+        <p className="font-display text-ink mt-4 text-xl tracking-wide">
+          Powered by {SITE.poweredBy}
         </p>
       </div>
     </footer>

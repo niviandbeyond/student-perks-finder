@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SITE } from "@/lib/site-config";
 import { Bangers } from "next/font/google";
 import "./globals.css";
 
@@ -10,7 +11,7 @@ const bangers = Bangers({
 });
 
 export const metadata: Metadata = {
-  title: "Student Perks",
+  title: { default: SITE.name, template: `%s · ${SITE.name}` },
   description:
     "Free and discounted perks for uni students, with the steps to get each one and the catch.",
 };
