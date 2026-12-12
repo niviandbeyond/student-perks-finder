@@ -21,7 +21,6 @@ jobs:
     timeout-minutes: 15
     env:
       HAS_DB: ${{ secrets.SUPABASE_DB_URL != '' }}
-      HAS_DISCORD: ${{ secrets.DISCORD_WEBHOOK_URL != '' }}
       HAS_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK_URL != '' }}
     steps:
       - uses: actions/checkout@v4
@@ -58,10 +57,10 @@ jobs:
         run: curl -fsS -X POST "$VERCEL_DEPLOY_HOOK_URL" > /dev/null
 
       - name: Tell Discord
-        if: env.HAS_DB == 'true' && env.HAS_DISCORD == 'true'
+        if: env.HAS_DB == 'true'
         env:
-          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          DISCORD_CHANNEL_ID: ${{ secrets.DISCORD_CHANNEL_ID }}
         run: |
-          jq -n --arg c "Supabase updated from main ($(git rev-parse --short HEAD)). The site is redeploying." \
-            '{content: $c, allowed_mentions: {parse: []}}' \
-            | curl -fsS -H "Content-Type: application/json" -d @- "$DISCORD_WEBHOOK_URL"
+          echo "Supabase updated from main ($(git rev-parse --short HEAD)). The site is redeploying." > note.md
+          npx tsx scripts/discord-post.ts note.md

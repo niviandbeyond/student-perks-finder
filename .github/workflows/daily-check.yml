@@ -18,8 +18,6 @@ jobs:
   check:
     runs-on: ubuntu-latest
     timeout-minutes: 30
-    env:
-      HAS_DISCORD: ${{ secrets.DISCORD_WEBHOOK_URL != '' }}
     steps:
       - name: Only run at 9 PM Melbourne
         id: gate
@@ -70,25 +68,15 @@ jobs:
           git add data
           git commit -m "Daily data check: proposed changes"
           git push -f origin "$branch"
-          url=$(gh pr create --base main --head "$branch" \
-                  --title "Daily data check $(TZ=Australia/Melbourne date +%Y-%m-%d)" \
-                  --body-file summary.md 2>/dev/null) \
-            || url=$(gh pr view "$branch" --json url -q .url 2>/dev/null) \
-            || url="https://github.com/${GITHUB_REPOSITORY}/compare/main...${branch}?expand=1"
-          echo "url=$url" >> "$GITHUB_OUTPUT"
+          gh pr create --base main --head "$branch" \
+            --title "Daily data check $(TZ=Australia/Melbourne date +%Y-%m-%d)" \
+            --body-file summary.md 2>/dev/null || true
+          echo "url=$(gh pr view "$branch" --json url -q .url)" >> "$GITHUB_OUTPUT"
+          echo "number=$(gh pr view "$branch" --json number -q .number)" >> "$GITHUB_OUTPUT"
 
-      - name: Message Discord
-        if: steps.gate.outputs.run == 'true' && env.HAS_DISCORD == 'true'
+      - name: Message Discord (Approve / Reject buttons)
+        if: steps.gate.outputs.run == 'true'
         env:
-          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-          PR_URL: ${{ steps.pr.outputs.url }}
-        run: |
-          {
-            cat summary.md
-            if [ -n "$PR_URL" ]; then
-              printf '\n\n**To approve:** review and merge %s\nMerging updates the site and Supabase. Close it to reject.\n' "$PR_URL"
-            fi
-          } > message.md
-          # allowed_mentions: none, so text from web pages can never ping anyone.
-          jq -n --rawfile c message.md '{content: $c, allowed_mentions: {parse: []}}' \
-            | curl -fsS -H "Content-Type: application/json" -d @- "$DISCORD_WEBHOOK_URL"
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          DISCORD_CHANNEL_ID: ${{ secrets.DISCORD_CHANNEL_ID }}
+        run: npx tsx scripts/discord-post.ts summary.md "${{ steps.pr.outputs.number }}" "${{ steps.pr.outputs.url }}"

@@ -1,0 +1,68 @@
+name: Add perk from Discord
+
+# Started by /addperk in Discord (app/api/discord). Drafts the perk, opens a PR,
+# and posts it to Discord with Approve / Reject buttons. Nothing goes live until approved.
+on:
+  repository_dispatch:
+    types: [add-perk]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency: add-perk
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      # From Discord: only ever used as quoted env vars, never pasted into the script.
+      PERK_URL: ${{ github.event.client_payload.url }}
+      PERK_UNI: ${{ github.event.client_payload.uni }}
+      DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+      DISCORD_CHANNEL_ID: ${{ secrets.DISCORD_CHANNEL_ID }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - run: npm ci --ignore-scripts
+
+      - name: Draft the perk with Claude
+        id: draft
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: npx tsx scripts/add-perk-from-url.ts "$PERK_URL" "$PERK_UNI"
+
+      - name: Validate data
+        run: npm run validate:data
+
+      - name: Open a pull request
+        id: pr
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          id=$(cat perk-id.txt)
+          branch="add-perk/$id"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add data
+          git commit -m "Add perk: $id"
+          git push -f origin "$branch"
+          gh pr create --base main --head "$branch" --title "Add perk: $id" --body-file pr-body.md 2>/dev/null || true
+          echo "url=$(gh pr view "$branch" --json url -q .url)" >> "$GITHUB_OUTPUT"
+          echo "number=$(gh pr view "$branch" --json number -q .number)" >> "$GITHUB_OUTPUT"
+
+      - name: Send it to Discord for approval
+        run: npx tsx scripts/discord-post.ts pr-body.md "${{ steps.pr.outputs.number }}" "${{ steps.pr.outputs.url }}"
+
+      - name: Tell Discord it didn't work
+        if: failure()
+        run: |
+          { echo "Couldn't add a perk from <$PERK_URL>:"; cat pr-body.md 2>/dev/null || echo "the job failed; see GitHub Actions."; } > failed.md
+          npx tsx scripts/discord-post.ts failed.md
