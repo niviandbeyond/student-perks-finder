@@ -1,4 +1,4 @@
-import { listCityIds, loadCity, loadHolidays } from "./load-data";
+import { listCityIds, loadCity, loadRegionFile } from "./load-data";
 
 // App-side data access. Cached so it runs once at build: validation reads "today",
 // which Next's Cache Components only allows inside a cached scope.
@@ -14,5 +14,14 @@ export async function getCityIds() {
 
 export async function getHolidays(id: string) {
   "use cache";
-  return listCityIds().includes(id) ? loadHolidays(id) : null;
+  return listCityIds().includes(id)
+    ? loadRegionFile(id, "holidays.json")
+    : null;
+}
+
+export async function getSettleIn(id: string) {
+  "use cache";
+  return listCityIds().includes(id)
+    ? loadRegionFile(id, "settle-in.json")
+    : null;
 }

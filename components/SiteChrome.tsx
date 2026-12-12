@@ -18,7 +18,7 @@ export function SiteHeader({
         Skip to content
       </a>
       <header className="border-ink bg-paper border-b-[3px]">
-        <div className="mx-auto flex h-16 max-w-5xl items-center justify-between px-5">
+        <div className="mx-auto flex min-h-16 max-w-5xl flex-wrap items-center justify-between gap-x-4 gap-y-1 px-5 py-2">
           <Link
             href={`/${regionId}`}
             className="font-display focus-visible:outline-pink flex items-center gap-2 text-2xl tracking-wide focus-visible:outline-3 focus-visible:outline-offset-4"
@@ -46,6 +46,12 @@ export function SiteHeader({
               className="hover:bg-cream focus-visible:outline-pink rounded-lg px-2 py-1 font-extrabold focus-visible:outline-3"
             >
               Holidays
+            </Link>
+            <Link
+              href={`/${regionId}/settle-in`}
+              className="hover:bg-cream focus-visible:outline-pink rounded-lg px-2 py-1 font-extrabold focus-visible:outline-3"
+            >
+              Settle in
             </Link>
             <span className="border-ink bg-lemon hidden rounded-lg border-2 px-2.5 py-0.5 text-sm font-extrabold sm:inline">
               {regionName}

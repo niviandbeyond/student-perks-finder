@@ -2,9 +2,9 @@ import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import {
   validateCityData,
-  validateHolidays,
+  validateRegionFile,
   type CityData,
-  type Holidays,
+  type RegionFile,
 } from "./schema";
 
 const DATA_DIR = join(process.cwd(), "data");
@@ -42,13 +42,14 @@ export function loadCity(folder: string): CityData {
   return result.data;
 }
 
-/** Reads and validates a region's holidays.json. Returns null when the region has none. */
-export function loadHolidays(folder: string): Holidays | null {
-  const path = join(DATA_DIR, "cities", folder, "holidays.json");
-  // eslint-disable-next-line security/detect-non-literal-fs-filename -- path built from DATA_DIR and a repo folder name
+/** Reads and validates an optional region file. Returns null when the region doesn't have it. */
+export function loadRegionFile<F extends RegionFile>(folder: string, name: F) {
+  const path = join(DATA_DIR, "cities", folder, name);
+  // eslint-disable-next-line security/detect-non-literal-fs-filename -- path built from DATA_DIR, a repo folder name and a fixed file name
   if (!existsSync(path)) return null;
-  const result = validateHolidays(
+  const result = validateRegionFile(
     folder,
+    name,
     readJson(path),
     readJson(join(DATA_DIR, "allowed-source-domains.json")),
   );

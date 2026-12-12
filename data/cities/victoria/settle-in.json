@@ -1,0 +1,258 @@
+{
+  "steps": [
+    {
+      "id": "check-oshc-and-visa-work-conditions",
+      "title": "Check your OSHC cover and student visa work conditions",
+      "audience": "international",
+      "when": "before-arrival",
+      "why": "Your Student visa (subclass 500) requires health cover from the day you arrive and limits how much you can work while your course is in session.",
+      "steps": [
+        "Arrange Overseas Student Health Cover (OSHC) from an approved Australian health insurance provider so it starts on the day you arrive in Australia, not the day your course starts.",
+        "Keep your OSHC in place for your whole stay, until you leave Australia.",
+        "Check your visa details and conditions in VEVO (Visa Entitlement Verification Online).",
+        "Before taking a job, note the limits: you can't work before your course starts, and you can work up to 48 hours a fortnight while your course is in session."
+      ],
+      "bring": [
+        "Passport",
+        "Visa grant details",
+        "OSHC policy details"
+      ],
+      "watchOuts": [
+        "You may be refused entry to Australia if you can't prove you have health insurance in place when you arrive.",
+        "Don't enter Australia before your OSHC begins.",
+        "Master's by research and doctoral students have no work limit; master's by coursework students are still limited to 48 hours a fortnight while their course is in session.",
+        "Some nationalities covered by their own national schemes (e.g. certain Norwegian, Swedish and Belgian students) are exempt from OSHC; check the exceptions."
+      ],
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+      "sourceName": "Department of Home Affairs – Student visa (subclass 500)",
+      "verifiedOn": "2026-12-12"
+    },
+    {
+      "id": "open-bank-account-international",
+      "title": "Open an Australian bank account (international students)",
+      "audience": "international",
+      "when": "before-arrival",
+      "why": "Australia is largely cash-free. A local account lets you get paid and avoid fees and delays on international transfers.",
+      "steps": [
+        "Compare banks and credit unions: look for transaction accounts with no or low fees.",
+        "Apply online, either before you arrive in Australia or after you get here. Your university or college may also be able to help.",
+        "After your online application is approved, go to the bank in person to verify your ID with your passport.",
+        "Once your ID is verified, collect your debit card and register for phone and internet banking."
+      ],
+      "bring": [
+        "Passport",
+        "Letter of offer or Electronic Confirmation of Enrolment (eCoE)",
+        "Other forms of identification",
+        "Australian Tax File Number (TFN), once you have it"
+      ],
+      "watchOuts": [
+        "You can only access money deposited in an account opened online after you verify your ID in person with your passport.",
+        "ID requirements vary, so check with your chosen bank or credit union.",
+        "Using another bank's ATM may cost a fee."
+      ],
+      "sourceUrl": "https://www.studymelbourne.vic.gov.au/living-here/money-and-budgeting/open-a-bank-account",
+      "sourceName": "Study Melbourne (Victorian Government) – Open a bank account",
+      "verifiedOn": "2026-12-12"
+    },
+    {
+      "id": "open-bank-account-id-check",
+      "title": "Have your ID ready to open a bank account",
+      "audience": "domestic",
+      "when": "after-arrival",
+      "why": "Banks must verify who you are before opening an account, under Australia's anti-money laundering laws.",
+      "steps": [
+        "Pick a transaction account with low or no fees.",
+        "Ask the bank or credit union which ID documents it accepts.",
+        "Provide your ID when you apply, online or in a branch."
+      ],
+      "bring": [
+        "Photo ID showing your full name, residential address and date of birth (e.g. a driver licence; digital driver licences are accepted)",
+        "Any other ID documents your bank asks for"
+      ],
+      "watchOuts": [
+        "The type and amount of ID you're asked for depends on the institution; it will tell you what it accepts.",
+        "In some cases one photo ID is enough; banks may ask for more information later."
+      ],
+      "sourceUrl": "https://www.austrac.gov.au/general-public/why-you-might-be-asked-id",
+      "sourceName": "AUSTRAC – Why you might be asked for ID",
+      "verifiedOn": "2026-12-12"
+    },
+    {
+      "id": "get-tfn-international",
+      "title": "Get your Tax File Number (TFN) online after you arrive",
+      "audience": "international",
+      "when": "after-arrival",
+      "why": "To work in Australia you need a TFN and a visa with work rights. Applying is free and done online once you're in Australia.",
+      "steps": [
+        "Make sure you are in Australia and hold a visa with work rights (a Student visa without a no-work condition).",
+        "Apply online using the ATO's Individual Auto-Registration (IAR) system. You don't need to send documents.",
+        "Enter an Australian postal address; your TFN is posted there.",
+        "Wait up to 28 days. If it hasn't arrived after 28 days, contact the ATO with your receipt ID."
+      ],
+      "bring": [
+        "Passport",
+        "Visa details",
+        "Australian postal address"
+      ],
+      "watchOuts": [
+        "Applying for a TFN is free.",
+        "You can't use IAR if your visa has condition 8101, 8103 or 8116 (no work).",
+        "Don't lodge a second application during the 28-day processing period; it causes delays."
+      ],
+      "sourceUrl": "https://www.ato.gov.au/individuals-and-families/tax-file-number/apply-for-a-tfn/foreign-passport-holders-permanent-migrants-and-temporary-visitors-tfn-application",
+      "sourceName": "ATO – Permanent migrants and temporary visitors TFN application",
+      "verifiedOn": "2026-12-12"
+    },
+    {
+      "id": "get-tfn-domestic",
+      "title": "Get your Tax File Number (TFN)",
+      "audience": "domestic",
+      "when": "after-arrival",
+      "why": "Australian residents can apply for a TFN at any age, and it's free. The fastest way is online with a Strong Digital ID.",
+      "steps": [
+        "Fastest way: apply online with a Strong Digital ID (such as myID) if you're 15 or older.",
+        "Otherwise, complete the ATO online form, print the summary, and visit a participating Australia Post outlet within 30 days with your original ID documents.",
+        "Or apply in person at a Services Australia centre using the paper form (NAT 1432), or apply by post as a last resort.",
+        "Allow up to 28 days for your TFN to arrive if it isn't issued straight away."
+      ],
+      "bring": [
+        "Current original proof of identity documents",
+        "Application summary (if applying via Australia Post)"
+      ],
+      "watchOuts": [
+        "Applying for a TFN is free, including lodging at Australia Post.",
+        "If applying by post, send certified copies, not originals.",
+        "Don't lodge a second application while you wait."
+      ],
+      "sourceUrl": "https://www.ato.gov.au/individuals-and-families/tax-file-number/apply-for-a-tfn/australian-residents-tfn-application",
+      "sourceName": "ATO – Australian residents TFN application",
+      "verifiedOn": "2026-12-12"
+    },
+    {
+      "id": "enrol-in-medicare",
+      "title": "Check your Medicare enrolment or get your own card",
+      "audience": "domestic",
+      "when": "after-arrival",
+      "why": "Medicare is Australia's public health care system. You need to be enrolled to claim benefits.",
+      "steps": [
+        "If you're on your parent's Medicare card, you're already enrolled; from 15 you can get your own card.",
+        "If you're not enrolled, enrol online through myGov and upload your supporting documents.",
+        "If you can't enrol online, mail or email the Medicare enrolment form with your documents.",
+        "Get a digital copy of your Medicare card in the myGov app."
+      ],
+      "bring": [
+        "Current passport or ImmiCard (for online enrolment)",
+        "Identity documents for your circumstances",
+        "myGov account"
+      ],
+      "watchOuts": [
+        "You need to be in Australia to enrol.",
+        "Your online progress won't save if your session times out, so have documents ready first.",
+        "Email uploads: each file 5 MB max, 10 MB in total."
+      ],
+      "sourceUrl": "https://www.servicesaustralia.gov.au/enrolling-medicare",
+      "sourceName": "Services Australia – Enrolling in Medicare",
+      "verifiedOn": "2026-12-12"
+    },
+    {
+      "id": "get-victorian-proof-of-age-card",
+      "title": "Get a Victorian Proof of Age card",
+      "audience": "everyone",
+      "when": "after-arrival",
+      "why": "A Victorian Government photo ID you can use to prove your age once you turn 18.",
+      "steps": [
+        "Get an application form from a VicRoads branch, Australia Post branch or selected pharmacy.",
+        "Have someone you've known for at least 1 year who is enrolled to vote witness your form and original ID.",
+        "Sign your declaration in front of an authorised person (e.g. a Justice of the Peace, pharmacist or police officer).",
+        "Get your photo taken at an approved photo location, lodge your form and pay $10.",
+        "Wait 3 to 4 weeks for your card. A digital version is also available in the Service Victoria app."
+      ],
+      "bring": [
+        "2 original ID documents (no copies): one such as a passport or full Australian birth certificate, and one such as a Medicare card, bank card or student ID",
+        "Completed application form"
+      ],
+      "watchOuts": [
+        "Costs $10; replacement cards cost $25.",
+        "You can apply from 17 years and 11 months, but can't use the card until you turn 18.",
+        "Applying doesn't update your electoral enrolment.",
+        "Australia Post's Australian Keypass is an alternative photo ID."
+      ],
+      "sourceUrl": "https://service.vic.gov.au/find-services/personal/apply-for-a-proof-of-age-card",
+      "sourceName": "Service Victoria – Apply for a Proof of Age card",
+      "verifiedOn": "2026-12-12"
+    },
+    {
+      "id": "check-myki-concession-fares",
+      "title": "Check if you can get concession fares on public transport",
+      "audience": "everyone",
+      "when": "after-arrival",
+      "why": "Concession fares are 50% off for most concession types, including students, on Victorian trains, trams and buses.",
+      "steps": [
+        "Check your concession eligibility on the Transport Victoria concession page.",
+        "Pay with a myki card, Mobile myki (Android only), or contactless bank card, phone or smartwatch.",
+        "Look at cheaper options: free early-bird train travel if you tap off before 7.15am on weekdays, and cheaper travel after 6pm."
+      ],
+      "bring": [
+        "Proof of concession eligibility, as required by Transport Victoria"
+      ],
+      "watchOuts": [
+        "Public transport is half price until 1 January 2027; fare caps quoted until then reflect this discount.",
+        "Daily cap (half-price period): weekday $5.70 full fare / $2.85 concession; weekend and public holidays $4.00 / $2.00."
+      ],
+      "sourceUrl": "https://transport.vic.gov.au/tickets-and-payments",
+      "sourceName": "Transport Victoria – Tickets and payments",
+      "verifiedOn": "2026-12-12"
+    },
+    {
+      "id": "check-your-pay-rate",
+      "title": "Check you're paid the right minimum wage",
+      "audience": "everyone",
+      "when": "after-arrival",
+      "why": "All employees in Australia are entitled to a minimum wage, whatever their visa. Most minimum rates are set by the award for your job.",
+      "steps": [
+        "Find the award or registered agreement that covers your job.",
+        "Use the Fair Work Ombudsman's free Pay and Conditions Tool to work out your minimum pay, penalty rates and allowances.",
+        "If you're not covered by an award or agreement, the National Minimum Wage applies.",
+        "International students can read Fair Work's International students fact sheet."
+      ],
+      "bring": [
+        "Your job title and industry",
+        "Your payslips"
+      ],
+      "watchOuts": [
+        "From 1 July 2026, the National Minimum Wage is $26.44 per hour ($1004.90 per week), before tax.",
+        "A student visa doesn't change your minimum workplace rights.",
+        "Junior rates can apply to younger employees.",
+        "Rates change each year, usually from the first full pay period on or after 1 July."
+      ],
+      "sourceUrl": "https://www.fairwork.gov.au/pay-and-wages/minimum-wages",
+      "sourceName": "Fair Work Ombudsman – Minimum wages",
+      "verifiedOn": "2026-12-12"
+    },
+    {
+      "id": "understand-your-super",
+      "title": "Understand super when you start work",
+      "audience": "everyone",
+      "when": "after-arrival",
+      "why": "Most people who work in Australia get employer super contributions for retirement. Keeping one account can make it easier to manage and save fees.",
+      "steps": [
+        "When you start a job, you can usually choose your own super fund; if you don't, your employer will choose one for you.",
+        "Compare funds with the ATO YourSuper comparison tool.",
+        "Check your payslips and your fund account to see that your employer pays super.",
+        "Check through myGov for multiple accounts and combine them if it makes sense."
+      ],
+      "bring": [
+        "Your TFN",
+        "Your super fund details (if you already have one)"
+      ],
+      "watchOuts": [
+        "Super is paid at 12% of your qualifying earnings.",
+        "If you're 18 or older your employer must usually pay you super; under 18, only if you work more than 30 hours a week.",
+        "Before combining accounts, check you won't lose insurance you want."
+      ],
+      "sourceUrl": "https://moneysmart.gov.au/how-super-works/superannuation-explained",
+      "sourceName": "Moneysmart – Superannuation explained",
+      "verifiedOn": "2026-12-12"
+    }
+  ]
+}

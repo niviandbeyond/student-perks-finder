@@ -252,28 +252,73 @@ export const holidaysFileSchema = z
 
 export type Holidays = z.infer<typeof holidaysFileSchema>;
 
-/** Validates a region's optional holidays.json, including the source allowlist. */
-export function validateHolidays(
+export const settleInFileSchema = z.strictObject({
+  steps: z
+    .array(
+      z.strictObject({
+        id: slug,
+        title: text(120),
+        audience: z.enum(["everyone", "domestic", "international"]),
+        when: z.enum(["before-arrival", "after-arrival"]),
+        why: text(300),
+        steps: steps.min(1),
+        bring: z.array(text(300)),
+        watchOuts: z.array(text(300)),
+        sourceUrl: httpsUrl,
+        sourceName: text(120),
+        verifiedOn: isoDate,
+      }),
+    )
+    .min(1)
+    .refine(
+      (s) => new Set(s.map((x) => x.id)).size === s.length,
+      "step ids must be unique",
+    ),
+});
+
+export type SettleIn = z.infer<typeof settleInFileSchema>;
+
+/** Optional per-region files beside perks.json: name → schema, and where its source URLs are. */
+export const REGION_FILES = {
+  "holidays.json": {
+    schema: holidaysFileSchema,
+    urls: (d: Holidays) => [d.sourceUrl],
+  },
+  "settle-in.json": {
+    schema: settleInFileSchema,
+    urls: (d: SettleIn) => d.steps.map((s) => s.sourceUrl),
+  },
+} as const;
+export type RegionFile = keyof typeof REGION_FILES;
+type RegionData<F extends RegionFile> = z.infer<
+  (typeof REGION_FILES)[F]["schema"]
+>;
+
+/** Validates one optional region file, including the source-domain allowlist. */
+export function validateRegionFile<F extends RegionFile>(
   folder: string,
+  name: F,
   raw: unknown,
   allowedDomains: unknown,
-): { ok: true; data: Holidays } | { ok: false; errors: string[] } {
-  const file = `data/cities/${folder}/holidays.json`;
-  const h = holidaysFileSchema.safeParse(raw);
+): { ok: true; data: RegionData<F> } | { ok: false; errors: string[] } {
+  const file = `data/cities/${folder}/${name}`;
+  const spec = REGION_FILES[name];
+  const parsed = spec.schema.safeParse(raw);
   const d = allowedDomainsSchema.safeParse(allowedDomains);
-  if (!h.success) return { ok: false, errors: formatIssues(file, h.error) };
+  if (!parsed.success)
+    return { ok: false, errors: formatIssues(file, parsed.error) };
   if (!d.success)
     return {
       ok: false,
       errors: formatIssues("data/allowed-source-domains.json", d.error),
     };
-  const host = parseHttpsUrl(h.data.sourceUrl)!.hostname;
-  if (!isHostAllowed(host, d.data.domains))
-    return {
-      ok: false,
-      errors: [
-        `${file}: sourceUrl: domain '${host}' is not in data/allowed-source-domains.json`,
-      ],
-    };
-  return { ok: true, data: h.data };
+  const data = parsed.data as RegionData<F>;
+  const errors = (spec.urls as (x: RegionData<F>) => string[])(data)
+    .map((u) => parseHttpsUrl(u)!.hostname)
+    .filter((host) => !isHostAllowed(host, d.data.domains))
+    .map(
+      (host) =>
+        `${file}: source domain '${host}' is not in data/allowed-source-domains.json`,
+    );
+  return errors.length ? { ok: false, errors } : { ok: true, data };
 }
