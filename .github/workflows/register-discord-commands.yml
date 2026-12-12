@@ -1,0 +1,24 @@
+name: Register Discord commands
+
+# Run by hand after changing the bot's commands. Uses the bot token stored as a secret.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  register:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - run: npx tsx scripts/register-discord-commands.ts
+        env:
+          DISCORD_APP_ID: "1581152101009072263"
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}

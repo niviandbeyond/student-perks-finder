@@ -36,4 +36,6 @@ const res = await fetch(
     ]),
   },
 );
-console.log(res.status, await res.text());
+const out = await res.text();
+console.log(res.status, out);
+if (!res.ok) process.exit(1);
