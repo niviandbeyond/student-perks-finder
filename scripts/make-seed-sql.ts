@@ -19,9 +19,9 @@ for (const folder of listCityIds()) {
       `insert into public.universities (region_id, id, name, short_name, website) values (${q(city.id)}, ${q(u.id)}, ${q(u.name)}, ${q(u.shortName)}, ${q(u.website)})
   on conflict (region_id, id) do update set name = excluded.name, short_name = excluded.short_name, website = excluded.website;`,
     );
-  for (const p of perks)
+  for (const [i, p] of perks.entries())
     out.push(
-      `insert into public.perks (region_id, id, title, category, universities, audience, description, how_to_get, what_to_prepare, watch_outs, source_url, source_name, verified_on, is_temporary, ends_on, status, content_hash, review_reason, updated_at) values (${[
+      `insert into public.perks (region_id, id, title, category, universities, audience, description, how_to_get, what_to_prepare, watch_outs, source_url, source_name, verified_on, is_temporary, ends_on, status, content_hash, review_reason, sort_order, updated_at) values (${[
         q(city.id),
         q(p.id),
         q(p.title),
@@ -40,9 +40,10 @@ for (const folder of listCityIds()) {
         q(p.status),
         q(p.contentHash),
         q(p.reviewReason),
+        String(i),
         "now()",
       ].join(", ")})
-  on conflict (region_id, id) do update set title = excluded.title, category = excluded.category, universities = excluded.universities, audience = excluded.audience, description = excluded.description, how_to_get = excluded.how_to_get, what_to_prepare = excluded.what_to_prepare, watch_outs = excluded.watch_outs, source_url = excluded.source_url, source_name = excluded.source_name, verified_on = excluded.verified_on, is_temporary = excluded.is_temporary, ends_on = excluded.ends_on, status = excluded.status, content_hash = excluded.content_hash, review_reason = excluded.review_reason, updated_at = now();`,
+  on conflict (region_id, id) do update set title = excluded.title, category = excluded.category, universities = excluded.universities, audience = excluded.audience, description = excluded.description, how_to_get = excluded.how_to_get, what_to_prepare = excluded.what_to_prepare, watch_outs = excluded.watch_outs, source_url = excluded.source_url, source_name = excluded.source_name, verified_on = excluded.verified_on, is_temporary = excluded.is_temporary, ends_on = excluded.ends_on, status = excluded.status, content_hash = excluded.content_hash, review_reason = excluded.review_reason, sort_order = excluded.sort_order, updated_at = now();`,
     );
   // Perks removed from git are removed from the database too.
   out.push(
