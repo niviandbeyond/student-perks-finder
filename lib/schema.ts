@@ -1,0 +1,236 @@
+import { z } from "zod";
+import { CATEGORY_IDS } from "./categories";
+import { todayIn as todayInTz } from "./format";
+import { isHostAllowed, parseHttpsUrl } from "./safe-url";
+
+const slug = z
+  .string()
+  .max(80)
+  .refine(
+    (s) => s.split("-").every((part) => /^[a-z0-9]+$/.test(part)),
+    "must be a lowercase slug like 'my-perk'",
+  );
+const isoDate = z.iso.date();
+const text = (max: number) => z.string().trim().min(1).max(max);
+const steps = z.array(text(300));
+const httpsUrl = z
+  .string()
+  .refine(
+    (s) => parseHttpsUrl(s) !== null,
+    "must be a plain https:// URL (no credentials or IP address)",
+  );
+
+export const citySchema = z.strictObject({
+  schemaVersion: z.literal(1),
+  id: slug,
+  name: text(80),
+  country: z
+    .string()
+    .regex(/^[A-Z]{2}$/, "must be an ISO country code like 'AU'"),
+  timezone: z.string().refine((tz) => {
+    try {
+      new Intl.DateTimeFormat("en", { timeZone: tz });
+      return true;
+    } catch {
+      return false;
+    }
+  }, "must be an IANA timezone like 'Australia/Melbourne'"),
+});
+
+export const universitySchema = z.strictObject({
+  id: slug,
+  name: text(120),
+  shortName: text(30),
+  website: httpsUrl,
+});
+
+export const universitiesFileSchema = z.strictObject({
+  schemaVersion: z.literal(1),
+  universities: z.array(universitySchema).min(1),
+});
+
+export const perkSchema = z
+  .strictObject({
+    id: slug,
+    title: text(80),
+    category: z.enum(CATEGORY_IDS),
+    universities: z.union([z.literal("all"), z.array(slug).min(1)]),
+    description: text(240),
+    howToGet: steps.min(1),
+    whatToPrepare: steps,
+    watchOuts: steps,
+    sourceUrl: httpsUrl,
+    sourceName: text(80),
+    verifiedOn: isoDate,
+    isTemporary: z.boolean(),
+    endsOn: isoDate.optional(),
+    status: z.enum(["active", "needs-review", "ended"]),
+    contentHash: z
+      .string()
+      .regex(/^sha256:[0-9a-f]{64}$/, "must be 'sha256:<64 hex chars>'")
+      .nullable(),
+    reviewReason: z
+      .enum(["content-changed", "source-broken", "expired"])
+      .nullable(),
+    placeholder: z.literal(true).optional(),
+  })
+  .superRefine((p, ctx) => {
+    const issue = (path: string, message: string) =>
+      ctx.addIssue({ code: "custom", path: [path], message });
+    if (p.isTemporary !== (p.endsOn !== undefined))
+      issue(
+        "endsOn",
+        "endsOn is required when isTemporary is true, and not allowed otherwise",
+      );
+    if ((p.status === "needs-review") !== (p.reviewReason !== null))
+      issue(
+        "reviewReason",
+        "reviewReason must be set when status is 'needs-review', and null otherwise",
+      );
+    if (p.placeholder && !p.title.startsWith("[PLACEHOLDER]"))
+      issue(
+        "title",
+        "placeholder perks must have a title starting with '[PLACEHOLDER]'",
+      );
+    if (
+      Array.isArray(p.universities) &&
+      new Set(p.universities).size !== p.universities.length
+    )
+      issue("universities", "university ids must be unique");
+  });
+
+export const perksFileSchema = z.strictObject({
+  schemaVersion: z.literal(1),
+  perks: z.array(perkSchema),
+});
+
+export const allowedDomainsSchema = z.strictObject({
+  domains: z
+    .array(
+      z
+        .string()
+        .max(253)
+        .refine((d) => {
+          const labels = d.split(".");
+          return (
+            labels.length >= 2 &&
+            labels.every((l) => /^[a-z0-9-]+$/.test(l)) &&
+            /^[a-z]{2,}$/.test(labels.at(-1)!)
+          );
+        }, "must be a lowercase hostname"),
+    )
+    .min(1)
+    .refine(
+      (d) => !d.includes("example.com"),
+      "example.com must never be allowlisted",
+    ),
+});
+
+export type City = z.infer<typeof citySchema>;
+export type University = z.infer<typeof universitySchema>;
+export type Perk = z.infer<typeof perkSchema>;
+export type CityData = {
+  city: City;
+  universities: University[];
+  perks: Perk[];
+};
+
+export type RawCityFiles = {
+  folder: string;
+  city: unknown;
+  universities: unknown;
+  perks: unknown;
+  allowedDomains: unknown;
+};
+
+export type ValidationResult =
+  | { ok: true; data: CityData; warnings: string[] }
+  | { ok: false; errors: string[]; warnings: string[] };
+
+function formatIssues(file: string, error: z.ZodError): string[] {
+  return error.issues.map(
+    (i) => `${file}: ${i.path.map(String).join(".") || "(root)"}: ${i.message}`,
+  );
+}
+
+function duplicates(ids: string[]): string[] {
+  return [...new Set(ids.filter((id, i) => ids.indexOf(id) !== i))];
+}
+
+/** Validates one city's files, including cross-file rules. `today` defaults to today in the city's timezone. */
+export function validateCityData(
+  raw: RawCityFiles,
+  today?: string,
+): ValidationResult {
+  const dir = `data/cities/${raw.folder}`;
+  const city = citySchema.safeParse(raw.city);
+  const unis = universitiesFileSchema.safeParse(raw.universities);
+  const perks = perksFileSchema.safeParse(raw.perks);
+  const domains = allowedDomainsSchema.safeParse(raw.allowedDomains);
+  const errors = [
+    ...(city.success ? [] : formatIssues(`${dir}/city.json`, city.error)),
+    ...(unis.success
+      ? []
+      : formatIssues(`${dir}/universities.json`, unis.error)),
+    ...(perks.success ? [] : formatIssues(`${dir}/perks.json`, perks.error)),
+    ...(domains.success
+      ? []
+      : formatIssues("data/allowed-source-domains.json", domains.error)),
+  ];
+  if (!city.success || !unis.success || !perks.success || !domains.success)
+    return { ok: false, errors, warnings: [] };
+
+  const warnings: string[] = [];
+  const allowed = domains.data.domains;
+  const universities = unis.data.universities;
+  const perkList = perks.data.perks;
+  const now = today ?? todayInTz(city.data.timezone);
+  const uniIds = new Set(universities.map((u) => u.id));
+
+  if (city.data.id !== raw.folder)
+    errors.push(
+      `${dir}/city.json: id: '${city.data.id}' must equal the folder name '${raw.folder}'`,
+    );
+  for (const id of duplicates(universities.map((u) => u.id)))
+    errors.push(`${dir}/universities.json: duplicate university id '${id}'`);
+  for (const id of duplicates(perkList.map((p) => p.id)))
+    errors.push(`${dir}/perks.json: duplicate perk id '${id}'`);
+
+  universities.forEach((u, i) => {
+    if (!isHostAllowed(parseHttpsUrl(u.website)!.hostname, allowed))
+      errors.push(
+        `${dir}/universities.json: universities.${i}.website: domain is not in data/allowed-source-domains.json`,
+      );
+  });
+
+  perkList.forEach((p, i) => {
+    const at = `${dir}/perks.json: perks.${i} ('${p.id}')`;
+    const host = parseHttpsUrl(p.sourceUrl)!.hostname;
+    const isExample = host === "example.com" || host.endsWith(".example.com");
+    if (isExample ? !p.placeholder : !isHostAllowed(host, allowed))
+      errors.push(
+        isExample
+          ? `${at}.sourceUrl: example.com is only allowed on placeholder perks`
+          : `${at}.sourceUrl: domain '${host}' is not in data/allowed-source-domains.json`,
+      );
+    if (Array.isArray(p.universities))
+      for (const u of p.universities.filter((u) => !uniIds.has(u)))
+        errors.push(`${at}.universities: unknown university id '${u}'`);
+    if (p.verifiedOn > now)
+      errors.push(
+        `${at}.verifiedOn: ${p.verifiedOn} is in the future (today is ${now})`,
+      );
+    if (p.status === "active" && p.endsOn && p.endsOn < now)
+      warnings.push(
+        `${at}: active but endsOn ${p.endsOn} has passed (the checker will flag it)`,
+      );
+  });
+
+  return errors.length
+    ? { ok: false, errors, warnings }
+    : {
+        ok: true,
+        data: { city: city.data, universities, perks: perkList },
+        warnings,
+      };
+}

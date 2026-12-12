@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "universities": [
+    {
+      "id": "unimelb",
+      "name": "The University of Melbourne",
+      "shortName": "UniMelb",
+      "website": "https://www.unimelb.edu.au"
+    },
+    {
+      "id": "monash",
+      "name": "Monash University",
+      "shortName": "Monash",
+      "website": "https://www.monash.edu"
+    },
+    {
+      "id": "rmit",
+      "name": "RMIT University",
+      "shortName": "RMIT",
+      "website": "https://www.rmit.edu.au"
+    }
+  ]
+}

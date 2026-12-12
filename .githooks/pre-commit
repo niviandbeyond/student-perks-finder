@@ -1,0 +1,16 @@
+#!/bin/sh
+# Security + quality gate before every commit (OWASP: secrets, vulnerable deps, injection patterns, data integrity).
+set -e
+echo "pre-commit: gitleaks (secrets in staged changes)"
+if ! command -v gitleaks >/dev/null 2>&1; then
+  echo "gitleaks is not installed. Install it (winget install Gitleaks.Gitleaks) and retry." >&2
+  exit 1
+fi
+gitleaks git --staged --redact --no-banner
+echo "pre-commit: npm audit (high+ vulnerabilities)"
+npm audit --audit-level=high
+echo "pre-commit: lint (incl. eslint-plugin-security), typecheck, tests, data validation"
+npm run --silent lint
+npm run --silent typecheck
+npm run --silent test
+npm run --silent validate:data

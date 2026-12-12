@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "perks": [
+    {
+      "id": "international-student-travel-pass",
+      "title": "International Student Travel Pass: 50% off myki passes",
+      "category": "transport",
+      "universities": "all",
+      "description": "International undergraduate students at participating education providers get 50% off a 90-, 180- or 365-day myki pass, usable for all travel including the Night Network.",
+      "howToGet": [
+        "Check with your uni that it participates and that you are eligible, then get your registration code from them.",
+        "Register for a Student account on the International Student Travel Pass website.",
+        "Choose a 90-, 180- or 365-day pass and the zones you need (state-wide, or Zone 2 only if your campus is in Zone 2), then order it online."
+      ],
+      "whatToPrepare": [
+        "Your uni-issued registration code",
+        "Email address for your Student account",
+        "Payment method"
+      ],
+      "watchOuts": [
+        "Only for international undergraduates at participating providers; RMIT says the pass is no longer available to its students (from January 2025).",
+        "Only 90-, 180- and 365-day passes are covered."
+      ],
+      "sourceUrl": "https://internationalstudent.ptv.vic.gov.au/",
+      "sourceName": "PTV: International Student Travel Pass",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "unimelb-ptv-tertiary-concession",
+      "title": "UniMelb: concession myki fares for full-time undergrads",
+      "category": "transport",
+      "universities": ["unimelb"],
+      "description": "Full-time UniMelb undergrads who are Australian citizens, PRs, humanitarian visa holders, Australia Awards or approved exchange students can apply for a PTV Tertiary ID to pay concession fares.",
+      "howToGet": [
+        "Get your UniMelb student card first if you are a new student.",
+        "Go to the PTV Tertiary ID page in my.unimelb; the prefilled form is emailed to your student email.",
+        "Print the form and take it to a premium station listed on the Transport Victoria website.",
+        "If you can't access the form, contact Stop 1."
+      ],
+      "whatToPrepare": [
+        "Current UniMelb student card",
+        "Printed PTV Tertiary ID form from your student email",
+        "Full-time enrolment (at least 37.5 credit points in the semester/half year)"
+      ],
+      "watchOuts": [
+        "2026 applications closed 4 December 2026; the 2027 program opens 5 January 2027.",
+        "Graduate and part-time students aren't eligible; international undergrads use the International Student Travel Pass instead.",
+        "Full-time for only one half-year gets you a half-year card, not a full-year one.",
+        "Carry proof of your concession; PTV inspectors can fine you."
+      ],
+      "sourceUrl": "https://students.unimelb.edu.au/student-life/campuses-and-facilities/transport-and-parking/public-transport",
+      "sourceName": "UniMelb: Public transport",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "rmit-ptv-concession-myki",
+      "title": "RMIT: PTV concession myki for eligible domestic students",
+      "category": "transport",
+      "universities": ["rmit"],
+      "description": "RMIT students who are Australian citizens or PRs (or refugee, approved exchange or Australia Awards students) with at least a 75% load each half year can get a PTV concession form.",
+      "howToGet": [
+        "Enrol in a full-time load (at least 75% each half year).",
+        "Order your student card so your photo is approved.",
+        "Get your prefilled PTV Concession form from your RMIT email ('Transport Concession form is attached') or myRMIT > myServices > Print your PTV Concession Form.",
+        "Submit the form in person at a Melbourne Premium Station (e.g. Flinders Street, Southern Cross, Melbourne Central), a staffed V/Line station or a PTV Hub."
+      ],
+      "whatToPrepare": [
+        "Approved student card photo",
+        "Printed PTV Concession form with the university representative's signature visible"
+      ],
+      "watchOuts": [
+        "Forms for Semester 1 2027 are available from 6 January 2027.",
+        "Not for postgraduate, PhD, international (ISTP no longer available to RMIT students since January 2025), NZ citizen, OUA, online-program, apprentice/trainee or RMIT English Worldwide students.",
+        "Forms issued after 1 July expire at the end of February the following year.",
+        "Your RMIT student card alone does not get you concession fares."
+      ],
+      "sourceUrl": "https://www.rmit.edu.au/students/support-services/my-details-id-card/public-transport-concession-card",
+      "sourceName": "RMIT: Public transport concession card",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "monash-tertiary-student-id",
+      "title": "Monash: Transport Victoria Tertiary Student ID for concession fares",
+      "category": "transport",
+      "universities": ["monash"],
+      "description": "Full-time Monash undergrads (min 0.375 EFTSL per semester) who are citizens, PRs, refugees, Australia Awards, Study Abroad or EXCHANGE students can pay concession fares; you get a free concession myki.",
+      "howToGet": [
+        "Make sure you're enrolled in units and have finished all enrolment steps.",
+        "Make sure your M-Pass photo is approved.",
+        "Apply using the transport concession form in WES.",
+        "Take your completed form and photo to a Transport Victoria Hub, premium station, V/Line ticket agent or staffed V/Line station (call 1800 800 007 for locations)."
+      ],
+      "whatToPrepare": [
+        "Approved M-Pass photo",
+        "Completed transport concession form from WES",
+        "A photo to take with the form"
+      ],
+      "watchOuts": [
+        "Applications have closed for 2026 and reopen in mid-January 2027.",
+        "Not for postgraduate/PhD, part-time, off-campus/distance, NZ Special Category Visa, or international students without EXCHANGE in the course title.",
+        "International students should look at the International Student Travel Pass instead."
+      ],
+      "sourceUrl": "https://www.monash.edu/students/support/connect/concessions",
+      "sourceName": "Monash: Public transport concessions",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "youth-allowance-for-students",
+      "title": "Youth Allowance: fortnightly Centrelink payment for students 24 or under",
+      "category": "money",
+      "universities": "all",
+      "description": "Financial help if you're 18–24 and studying full time (or 16–17 in some situations) in an approved course. Amount depends on income and assets tests, including your parents' if you're dependent.",
+      "howToGet": [
+        "Check you meet the residence rules, full-time study load and approved-course rules.",
+        "Use the Payment Finder to estimate how much you could get.",
+        "Create a myGov account, link it to Centrelink and prove your identity online.",
+        "Claim online and then report and keep your payment up to date."
+      ],
+      "whatToPrepare": [
+        "Tax file number",
+        "Identification documents",
+        "Parents'/guardians' or partner's income and assets details",
+        "Study transcripts",
+        "Evidence of independence (if under 22) or of needing to live away from home, if relevant"
+      ],
+      "watchOuts": [
+        "If you, your partner or your parents earn too much, you won't get it.",
+        "Missing documents can delay your claim.",
+        "You must meet Australian residence rules and study an approved course with an approved provider."
+      ],
+      "sourceUrl": "https://www.servicesaustralia.gov.au/youth-allowance-for-students-and-australian-apprentices",
+      "sourceName": "Services Australia: Youth Allowance for students",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "student-start-up-loan",
+      "title": "Student Start-up Loan: $1,349 loan if you get a student payment",
+      "category": "money",
+      "universities": "all",
+      "description": "A voluntary $1,349 loan, available up to twice a year, for eligible higher education students getting Youth Allowance, Austudy or ABSTUDY Living Allowance.",
+      "howToGet": [
+        "If you're claiming Youth Allowance, Austudy or ABSTUDY Living Allowance, apply for it during your claim.",
+        "If you already get a student payment for a loan-approved course: sign in to myGov, go to Payments and claims > Update Circumstances.",
+        "Select Apply for/Manage Student Start-up Loan and follow the prompts."
+      ],
+      "whatToPrepare": [
+        "myGov account linked to Centrelink",
+        "A current student payment claim or grant"
+      ],
+      "watchOuts": [
+        "It's a loan, not a grant: you repay it through the ATO once your income is above the minimum repayment threshold.",
+        "If you're not eligible, the option won't appear in your online account.",
+        "Tell Centrelink if your circumstances change."
+      ],
+      "sourceUrl": "https://www.servicesaustralia.gov.au/student-start-up-loan",
+      "sourceName": "Services Australia: Student Start-up Loan",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "ato-tax-help",
+      "title": "ATO Tax Help: free help lodging your tax return",
+      "category": "money",
+      "universities": "all",
+      "description": "Free help from accredited ATO volunteers (July to October) to lodge your tax return online if you earn around $70,000 or less and have simple tax affairs.",
+      "howToGet": [
+        "Create a myGov account and link it to the ATO (volunteers can help if you can't).",
+        "Phone 13 28 61 (option 2, then option 3) to book an appointment near you.",
+        "Attend online, by phone or in person at a Tax Help centre."
+      ],
+      "whatToPrepare": [
+        "myGov sign-in details and your mobile for the SMS code",
+        "Bank BSB and account number",
+        "Tax file number",
+        "A notice of assessment from any of the last 5 years",
+        "Income statements/payment summaries from all sources",
+        "Receipts for donations and work-related expenses"
+      ],
+      "watchOuts": [
+        "Only runs July to October each year.",
+        "Not for you if you worked as a contractor (e.g. Uber driver), ran a business, had foreign income (other than a foreign pension/annuity), capital gains, rental property or trust/partnership matters.",
+        "Appointment required."
+      ],
+      "sourceUrl": "https://www.ato.gov.au/individuals-and-families/your-tax-return/help-and-support-to-lodge-your-tax-return/tax-help-program",
+      "sourceName": "ATO: Tax Help program",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "github-student-developer-pack",
+      "title": "GitHub Student Developer Pack: free Pro, Copilot and dev tools",
+      "category": "tech",
+      "universities": "all",
+      "description": "Students get free GitHub Pro, Codespaces and Copilot Student (for verified students), plus partner offers like Azure credits, JetBrains IDEs and learning platforms.",
+      "howToGet": [
+        "Go to the Student Developer Pack page and select 'Sign up for Student Developer Pack'.",
+        "Apply through your GitHub education benefits settings (some offers, like Copilot Student, are for verified students only).",
+        "Once approved, claim each partner offer you want from the pack page."
+      ],
+      "whatToPrepare": ["A GitHub account"],
+      "watchOuts": [
+        "Each offer has its own conditions and time limits (from a week to several years); many end when you stop being a student.",
+        "Azure student offer is for students aged 18+.",
+        "Copilot Student has limited chat/agent usage.",
+        "Partners handle their own support."
+      ],
+      "sourceUrl": "https://education.github.com/pack",
+      "sourceName": "GitHub Education: Student Developer Pack",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "slv-free-access-membership",
+      "title": "State Library Victoria: free digital library card",
+      "category": "study",
+      "universities": "all",
+      "description": "Victorian residents can join State Library Victoria free (Access membership) for ebooks, ejournals, newspapers, databases, reference collections and bookable meeting rooms and studios.",
+      "howToGet": [
+        "Go to State Library Victoria's Membership page.",
+        "Choose 'Free Access' and select Join.",
+        "Complete the online sign-up form."
+      ],
+      "whatToPrepare": [],
+      "watchOuts": [
+        "The free card is for Victorian residents.",
+        "The 6 million titles are for reference within the Library.",
+        "The paid Student membership ($78/year) is optional; you don't need it to get the free card."
+      ],
+      "sourceUrl": "https://www.slv.vic.gov.au/membership",
+      "sourceName": "State Library Victoria: Membership",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "isealp-free-legal-advice",
+      "title": "Free legal advice on work and renting for international students",
+      "category": "work",
+      "universities": "all",
+      "description": "International students can get free, confidential legal advice on unpaid wages, work rights, sham contracts, unfair dismissal, bonds, rent increases and evictions through Study Melbourne's ISEALP.",
+      "howToGet": [
+        "Contact the Study Melbourne Hub on 1800 056 449 or by email from the Study Melbourne page.",
+        "The Hub team points you to online resources or refers you for an ISEALP appointment.",
+        "Attend in person at the Study Melbourne Hub (17 Hardware Lane, Melbourne), by phone or online."
+      ],
+      "whatToPrepare": [],
+      "watchOuts": [
+        "It's for international students; appointments are by referral.",
+        "Advice is on employment and accommodation issues only."
+      ],
+      "sourceUrl": "https://studymelbourne.vic.gov.au/living-here/help-in-tough-times/get-legal-advice/free-employment-and-accommodation-legal-advice",
+      "sourceName": "Study Melbourne: Free employment and accommodation legal advice",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "fair-work-help-student-visa",
+      "title": "Fair Work Ombudsman: free help if you're underpaid on a student visa",
+      "category": "work",
+      "universities": "all",
+      "description": "Student visa holders have the same minimum workplace rights as everyone else. The Fair Work Ombudsman gives free advice and help, and your visa won't be cancelled for contacting them.",
+      "howToGet": [
+        "Check your pay with the free Pay and Conditions tool on the Fair Work website.",
+        "Read the International Students fact sheet about your rights at work.",
+        "Contact the Fair Work Ombudsman on 13 13 94, or call TIS on 131 450 and ask them to call Fair Work for help in your language."
+      ],
+      "whatToPrepare": ["Your payslips and a record of the hours you worked"],
+      "watchOuts": [
+        "Working beyond your visa's hour limits may still breach your visa, even though you're entitled to be paid for all hours worked.",
+        "Check your visa conditions on VEVO or with Home Affairs."
+      ],
+      "sourceUrl": "https://www.fairwork.gov.au/find-help-for/visa-holders-migrants",
+      "sourceName": "Fair Work Ombudsman: Visa holders and migrants",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "monash-free-counselling",
+      "title": "Monash: free counselling on campus or by video",
+      "category": "health",
+      "universities": ["monash"],
+      "description": "Monash students get free counselling (in person on campus or Telehealth video) for stress, anxiety, depression, loneliness, relationships and more, plus a specialist sexual harm and family violence counsellor.",
+      "howToGet": [
+        "Book an appointment online via the Monash counselling page, or call University Health Services on (03) 9905 3175.",
+        "Choose an in-person campus appointment or a Telehealth (video) consultation.",
+        "For after-hours support, use the 24/7 services listed on the page."
+      ],
+      "whatToPrepare": [],
+      "watchOuts": [
+        "Free only for Monash students.",
+        "The specialist sexual harm and family violence counsellor is at Clayton or via Telehealth."
+      ],
+      "sourceUrl": "https://www.monash.edu/students/support/health/counselling",
+      "sourceName": "Monash: Counselling for students",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "rmit-free-counselling",
+      "title": "RMIT: free counselling and psychological services",
+      "category": "health",
+      "universities": ["rmit"],
+      "description": "Free, confidential short-term counselling for currently enrolled RMIT students located in Australia, starting with a 30-minute intake then 50-minute sessions if needed.",
+      "howToGet": [
+        "Book an intake appointment online: log in with your RMIT ID and select 'Counselling' as the service.",
+        "Or call Student Connect on +61 3 9925 5000 and choose 'Counselling' (9am–5pm Mon–Thu, 10am–5pm Fri).",
+        "Attend the intake (in person or online); if counselling fits, they book you a 50-minute session."
+      ],
+      "whatToPrepare": [
+        "RMIT ID number and password",
+        "Time to fill in intake forms at your first session"
+      ],
+      "watchOuts": [
+        "Closed 25 December 2026 to 4 January 2027; for urgent support call 1300 305 737 or text 0488 884 162 (24/7).",
+        "Not available to students located outside Australia.",
+        "New intake slots are released every two weeks and wait times can be long."
+      ],
+      "sourceUrl": "https://www.rmit.edu.au/students/support-services/health-safety-wellbeing/mental-health-counselling/counselling",
+      "sourceName": "RMIT: Counselling and Psychological Services",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "rusu-free-food",
+      "title": "RMIT: free breakfast, lunch and groceries from RUSU",
+      "category": "food",
+      "universities": ["rmit"],
+      "description": "RUSU runs free breakfast, Chill N Grill lunch, Free Fruit Fridays and Compass Cupboard free groceries for RMIT students during semester, plus $5 meals at Realfoods Canteen.",
+      "howToGet": [
+        "Check the RUSU Free Food page for times and campuses.",
+        "Free breakfast: weeks 2–12, 9.30–11am. Chill N Grill: 12–2pm.",
+        "For groceries, go to Compass Cupboard (City: Wednesdays 1pm–3:30pm) with your own bag."
+      ],
+      "whatToPrepare": [
+        "RMIT student card (needed for $5 Realfoods meals)",
+        "Your own grocery bag for Compass Cupboard"
+      ],
+      "watchOuts": [
+        "Weekly free food events have finished for 2026 and return in 2027.",
+        "Food runs out; Compass Cupboard spots are limited.",
+        "Semester weeks only, excluding mid-semester break for Compass Cupboard."
+      ],
+      "sourceUrl": "https://rusu.rmit.edu.au/freefood/",
+      "sourceName": "RUSU: Free Food",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    },
+    {
+      "id": "umsu-union-mart",
+      "title": "UniMelb: free food and household items at Union Mart",
+      "category": "food",
+      "universities": ["unimelb"],
+      "description": "Union Mart gives all UniMelb students free food, drinks, household products and FareShare frozen meals using 50 points per week, no questions asked.",
+      "howToGet": [
+        "Go to Union Mart, Room G30, Building 1888, Parkville (open every day during semester).",
+        "Pick items worth up to 50 points (resets Sunday), within product caps.",
+        "Other campuses: Southbank (Tuesdays 12–1:30pm), Werribee, Burnley and Northern Hospital.",
+        "Need more? Apply for the Union Mart reserve fund."
+      ],
+      "whatToPrepare": [],
+      "watchOuts": [
+        "50 points per week; points don't roll over.",
+        "Some items have caps depending on stock.",
+        "Hours are for semester; check the page during breaks."
+      ],
+      "sourceUrl": "https://umsu.unimelb.edu.au/support/welfare/union-mart/",
+      "sourceName": "UMSU: Union Mart",
+      "verifiedOn": "2026-12-12",
+      "isTemporary": false,
+      "status": "active",
+      "contentHash": null,
+      "reviewReason": null
+    }
+  ]
+}
