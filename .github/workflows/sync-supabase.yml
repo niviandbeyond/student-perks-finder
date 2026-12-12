@@ -1,0 +1,67 @@
+name: Sync Supabase
+
+# Runs only after a change reaches main (your approval = merging the daily PR).
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/**"
+      - "supabase/**"
+      - "scripts/make-seed-sql.ts"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency: sync-supabase
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      HAS_DB: ${{ secrets.SUPABASE_DB_URL != '' }}
+      HAS_DISCORD: ${{ secrets.DISCORD_WEBHOOK_URL != '' }}
+      HAS_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK_URL != '' }}
+    steps:
+      - uses: actions/checkout@v4
+        if: env.HAS_DB == 'true'
+
+      - uses: actions/setup-node@v4
+        if: env.HAS_DB == 'true'
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - run: npm ci --ignore-scripts
+        if: env.HAS_DB == 'true'
+
+      - name: Validate, then build the seed from git
+        if: env.HAS_DB == 'true'
+        run: npm run validate:data && npm run db:seed-sql
+
+      - name: Apply migrations and seed
+        if: env.HAS_DB == 'true'
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+        run: |
+          for f in supabase/migrations/*.sql; do
+            psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -q -f "$f"
+          done
+          psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -q -f supabase/seed.sql
+
+      # Rebuild the site after the database is updated, so pages show the new data.
+      - name: Redeploy Vercel
+        if: env.HAS_DB == 'true' && env.HAS_HOOK == 'true'
+        env:
+          VERCEL_DEPLOY_HOOK_URL: ${{ secrets.VERCEL_DEPLOY_HOOK_URL }}
+        run: curl -fsS -X POST "$VERCEL_DEPLOY_HOOK_URL" > /dev/null
+
+      - name: Tell Discord
+        if: env.HAS_DB == 'true' && env.HAS_DISCORD == 'true'
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: |
+          jq -n --arg c "Supabase updated from main ($(git rev-parse --short HEAD)). The site is redeploying." \
+            '{content: $c, allowed_mentions: {parse: []}}' \
+            | curl -fsS -H "Content-Type: application/json" -d @- "$DISCORD_WEBHOOK_URL"

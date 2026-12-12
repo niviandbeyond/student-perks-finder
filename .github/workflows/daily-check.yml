@@ -1,0 +1,94 @@
+name: Daily data check
+
+# 9 PM Melbourne every day. Cron is UTC and Melbourne shifts with daylight saving,
+# so both 10:00 and 11:00 UTC are scheduled and the gate keeps only the 9 PM one.
+on:
+  schedule:
+    - cron: "0 10 * * *"
+    - cron: "0 11 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency: daily-check
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      HAS_DISCORD: ${{ secrets.DISCORD_WEBHOOK_URL != '' }}
+    steps:
+      - name: Only run at 9 PM Melbourne
+        id: gate
+        run: |
+          hour=$(TZ=Australia/Melbourne date +%H)
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ] && [ "$hour" != "21" ]; then
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.gate.outputs.run == 'true'
+
+      - uses: actions/setup-node@v4
+        if: steps.gate.outputs.run == 'true'
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      # --ignore-scripts: no install scripts in CI (and no local git hooks).
+      - run: npm ci --ignore-scripts
+        if: steps.gate.outputs.run == 'true'
+
+      - name: Check every perk's official source
+        if: steps.gate.outputs.run == 'true'
+        run: npm run check:perks -- --write
+
+      - name: Validate data
+        if: steps.gate.outputs.run == 'true'
+        run: npm run validate:data
+
+      - name: Summarise
+        if: steps.gate.outputs.run == 'true'
+        run: npx tsx scripts/daily-summary.ts > summary.md
+
+      - name: Propose changes as a pull request
+        id: pr
+        if: steps.gate.outputs.run == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- data; then echo "url=" >> "$GITHUB_OUTPUT"; exit 0; fi
+          branch="data-check/$(TZ=Australia/Melbourne date +%Y-%m-%d)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add data
+          git commit -m "Daily data check: proposed changes"
+          git push -f origin "$branch"
+          url=$(gh pr create --base main --head "$branch" \
+                  --title "Daily data check $(TZ=Australia/Melbourne date +%Y-%m-%d)" \
+                  --body-file summary.md 2>/dev/null) \
+            || url=$(gh pr view "$branch" --json url -q .url 2>/dev/null) \
+            || url="https://github.com/${GITHUB_REPOSITORY}/compare/main...${branch}?expand=1"
+          echo "url=$url" >> "$GITHUB_OUTPUT"
+
+      - name: Message Discord
+        if: steps.gate.outputs.run == 'true' && env.HAS_DISCORD == 'true'
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          PR_URL: ${{ steps.pr.outputs.url }}
+        run: |
+          {
+            cat summary.md
+            if [ -n "$PR_URL" ]; then
+              printf '\n\n**To approve:** review and merge %s\nMerging updates the site and Supabase. Close it to reject.\n' "$PR_URL"
+            fi
+          } > message.md
+          # allowed_mentions: none, so text from web pages can never ping anyone.
+          jq -n --rawfile c message.md '{content: $c, allowed_mentions: {parse: []}}' \
+            | curl -fsS -H "Content-Type: application/json" -d @- "$DISCORD_WEBHOOK_URL"
