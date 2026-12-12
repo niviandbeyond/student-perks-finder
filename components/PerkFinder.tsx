@@ -253,6 +253,15 @@ export function PerkFinder({ perks, universities, region, uni }: Props) {
         </div>
       </div>
 
+      {!plan.length && !planOnly && (
+        <p className="border-ink bg-paper mt-6 rounded-xl border-2 px-4 py-3 font-semibold">
+          <strong>Tip:</strong> press <strong>+ Save</strong> on perks you want
+          to claim. They collect in <strong>My list</strong> so you can work
+          through them and tick each one Done. Kept on this device only, no
+          account needed.
+        </p>
+      )}
+
       <p aria-live="polite" className="sr-only">
         {shown.length} perks shown
       </p>
