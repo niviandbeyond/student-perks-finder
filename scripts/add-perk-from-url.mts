@@ -1,5 +1,5 @@
 // Reads one official page and drafts a perk from it with Claude, for the owner to approve.
-// Usage: tsx scripts/add-perk-from-url.ts <https url> [university-id] [region]
+// Usage: tsx scripts/add-perk-from-url.mts <https url> [university-id] [region]
 // Writes the perk into data/, and pr-body.md describing it. Exit 2 = nothing to add.
 import { readFileSync, writeFileSync } from "node:fs";
 import Anthropic from "@anthropic-ai/sdk";

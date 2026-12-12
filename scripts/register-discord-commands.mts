@@ -1,6 +1,5 @@
-export {}; // module, for top-level await
 // One-off: registers the /addperk slash command. Run after creating the Discord app:
-//   DISCORD_APP_ID=... DISCORD_BOT_TOKEN=... npx tsx scripts/register-discord-commands.ts
+//   DISCORD_APP_ID=... DISCORD_BOT_TOKEN=... npx tsx scripts/register-discord-commands.mts
 const { DISCORD_APP_ID: app, DISCORD_BOT_TOKEN: token } = process.env;
 if (!app || !token) throw new Error("set DISCORD_APP_ID and DISCORD_BOT_TOKEN");
 

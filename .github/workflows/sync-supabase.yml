@@ -63,4 +63,4 @@ jobs:
           DISCORD_CHANNEL_ID: ${{ secrets.DISCORD_CHANNEL_ID }}
         run: |
           echo "Supabase updated from main ($(git rev-parse --short HEAD)). The site is redeploying." > note.md
-          npx tsx scripts/discord-post.ts note.md
+          npx tsx scripts/discord-post.mts note.md

@@ -1,5 +1,5 @@
 // Posts a message to the bot's Discord channel, with Approve / Reject buttons when a PR is given.
-// Usage: tsx scripts/discord-post.ts <message.md> [pr-number] [pr-url]
+// Usage: tsx scripts/discord-post.mts <message.md> [pr-number] [pr-url]
 // Env: DISCORD_BOT_TOKEN, DISCORD_CHANNEL_ID. Missing env = skip quietly (Discord is optional).
 import { readFileSync } from "node:fs";
 

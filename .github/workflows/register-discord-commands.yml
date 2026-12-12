@@ -18,7 +18,7 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci --ignore-scripts
-      - run: npx tsx scripts/register-discord-commands.ts
+      - run: npx tsx scripts/register-discord-commands.mts
         env:
           DISCORD_APP_ID: "1581152101009072263"
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}

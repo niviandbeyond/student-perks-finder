@@ -79,4 +79,4 @@ jobs:
         env:
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
           DISCORD_CHANNEL_ID: ${{ secrets.DISCORD_CHANNEL_ID }}
-        run: npx tsx scripts/discord-post.ts summary.md "${{ steps.pr.outputs.number }}" "${{ steps.pr.outputs.url }}"
+        run: npx tsx scripts/discord-post.mts summary.md "${{ steps.pr.outputs.number }}" "${{ steps.pr.outputs.url }}"

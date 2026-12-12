@@ -36,7 +36,7 @@ jobs:
         id: draft
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: npx tsx scripts/add-perk-from-url.ts "$PERK_URL" "$PERK_UNI"
+        run: npx tsx scripts/add-perk-from-url.mts "$PERK_URL" "$PERK_UNI"
 
       - name: Validate data
         run: npm run validate:data
@@ -59,10 +59,10 @@ jobs:
           echo "number=$(gh pr view "$branch" --json number -q .number)" >> "$GITHUB_OUTPUT"
 
       - name: Send it to Discord for approval
-        run: npx tsx scripts/discord-post.ts pr-body.md "${{ steps.pr.outputs.number }}" "${{ steps.pr.outputs.url }}"
+        run: npx tsx scripts/discord-post.mts pr-body.md "${{ steps.pr.outputs.number }}" "${{ steps.pr.outputs.url }}"
 
       - name: Tell Discord it didn't work
         if: failure()
         run: |
           { echo "Couldn't add a perk from <$PERK_URL>:"; cat pr-body.md 2>/dev/null || echo "the job failed; see GitHub Actions."; } > failed.md
-          npx tsx scripts/discord-post.ts failed.md
+          npx tsx scripts/discord-post.mts failed.md
