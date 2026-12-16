@@ -250,9 +250,9 @@
       "sourceName": "GitHub Education: Student Developer Pack",
       "verifiedOn": "2026-12-12",
       "isTemporary": false,
-      "status": "active",
-      "contentHash": "sha256:4697be0ffe554f35acf96bd74ba83f553b0d4e49916f9b10210cbc0e88bda5c1",
-      "reviewReason": null
+      "status": "needs-review",
+      "contentHash": "sha256:229cea621366e387cdd5fe9625cb9e6e6665c9992207ea3ab71d4850bf26d5ec",
+      "reviewReason": "content-changed"
     },
     {
       "id": "slv-free-access-membership",
@@ -1549,9 +1549,9 @@
       "sourceName": "JobWatch - Telephone Information Service",
       "verifiedOn": "2026-12-12",
       "isTemporary": false,
-      "status": "active",
-      "contentHash": "sha256:d3361ca5b84b1d75f8d6865e52b35e9ce51231e4985684b9abb55260064d764f",
-      "reviewReason": null
+      "status": "needs-review",
+      "contentHash": "sha256:79e2b019d4b5da1b11465b6d65bf14ef2d313986ec7ab3f223868a282f163170",
+      "reviewReason": "content-changed"
     },
     {
       "id": "cav-renting-rights-international-students",
@@ -2137,9 +2137,9 @@
       "sourceName": "Victoria University: Airport reception for international students",
       "verifiedOn": "2026-12-12",
       "isTemporary": false,
-      "status": "active",
-      "contentHash": "sha256:4320683d91b2571e83caf5c8849ee256b2463462aced699081a2a38e7defbe0e",
-      "reviewReason": null
+      "status": "needs-review",
+      "contentHash": "sha256:4797d72ba10eaa79102ed25cb8f863afdeffadd3bf2025f5f1e4c510421169ed",
+      "reviewReason": "content-changed"
     },
     {
       "id": "federation-airport-pickup",
