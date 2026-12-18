@@ -37,16 +37,24 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           ANTHROPIC_WORKSPACE_ID: ${{ secrets.ANTHROPIC_WORKSPACE_ID }}
-        run: npx tsx scripts/add-perk-from-url.mts "$PERK_URL" "$PERK_UNI"
+        # Exit 2 means "nothing to add" (for example a listing page): not an error, so the
+        # run stays green and Discord is told why in the last step.
+        run: |
+          code=0
+          npx tsx scripts/add-perk-from-url.mts "$PERK_URL" "$PERK_UNI" || code=$?
+          if [ "$code" -eq 2 ]; then echo "skipped=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          exit "$code"
 
       # Match the repo's formatting so the PR shows only the new perk.
       - name: Validate data
+        if: steps.draft.outputs.skipped != 'true'
         run: |
           npx prettier --write data > /dev/null
           npm run validate:data
 
       - name: Open a pull request
         id: pr
+        if: steps.draft.outputs.skipped != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -57,13 +65,24 @@ jobs:
           git switch -c "$branch"
           git add data
           git commit -m "Add perk: $id"
-          git push -f origin "$branch"
+          # A branch left from an earlier run of this perk (merged or rejected) may carry older
+          # workflow files, and GitHub refuses a push that changes them without the workflows
+          # permission. So start the branch fresh. This closes any open PR for the same perk.
+          git push origin --delete "$branch" 2>/dev/null || true
+          git push origin "$branch"
           gh pr create --base main --head "$branch" --title "Add perk: $id" --body-file pr-body.md 2>/dev/null || true
           echo "url=$(gh pr view "$branch" --json url -q .url)" >> "$GITHUB_OUTPUT"
           echo "number=$(gh pr view "$branch" --json number -q .number)" >> "$GITHUB_OUTPUT"
 
       - name: Send it to Discord for approval
+        if: steps.draft.outputs.skipped != 'true'
         run: npx tsx scripts/discord-post.mts pr-body.md "${{ steps.pr.outputs.number }}" "${{ steps.pr.outputs.url }}"
+
+      - name: Tell Discord it wasn't added
+        if: steps.draft.outputs.skipped == 'true'
+        run: |
+          { echo "Didn't add a perk from <$PERK_URL>:"; cat pr-body.md; } > skipped.md
+          npx tsx scripts/discord-post.mts skipped.md
 
       - name: Tell Discord it didn't work
         if: failure()
