@@ -541,9 +541,9 @@
       "verifiedOn": "2026-12-12",
       "isTemporary": true,
       "endsOn": "2026-12-17",
-      "status": "active",
+      "status": "needs-review",
       "contentHash": null,
-      "reviewReason": null
+      "reviewReason": "expired"
     },
     {
       "id": "deakin-hardship-loans-vouchers",
@@ -1445,9 +1445,9 @@
       "sourceName": "RMIT - Free software and apps for students",
       "verifiedOn": "2026-12-12",
       "isTemporary": false,
-      "status": "active",
-      "contentHash": "sha256:358d959fff4c45ef8084059200df130aed8901338ff01b223152571fd2a1ecb6",
-      "reviewReason": null
+      "status": "needs-review",
+      "contentHash": "sha256:6f768145c2fbbc94bd0cc9fb6a5903e87cbded7aa1947842120de36a9dfb4b3f",
+      "reviewReason": "content-changed"
     },
     {
       "id": "rmit-career-connect",
@@ -2258,9 +2258,9 @@
       "sourceName": "Lenovo",
       "verifiedOn": "2026-12-13",
       "isTemporary": false,
-      "status": "active",
-      "contentHash": "sha256:6080f80128bfd11cc0ab576dd04b477a5a1243e6b2b50a7ef3046e8f67e3f391",
-      "reviewReason": null
+      "status": "needs-review",
+      "contentHash": "sha256:6ec1e79332e6b835664abe00b5efd2caf73a5019f4d178cdf232d7ddeeb73cf5",
+      "reviewReason": "content-changed"
     }
   ]
 }
