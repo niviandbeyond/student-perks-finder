@@ -4,7 +4,7 @@ Free and discounted perks for uni students in Melbourne, with the steps to get e
 
 ## Run locally
 
-Needs Node 22 (`.nvmrc`).
+Needs Node 22.18 or newer, below 23 (see `.nvmrc` and `engines` in `package.json`).
 
 ```sh
 npm install        # also turns on the pre-commit hook
