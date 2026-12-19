@@ -1,0 +1,595 @@
+{
+  "schemaVersion": 1,
+  "visa": "Skilled Independent visa (subclass 189)",
+  "notes": [
+    "This is not migration advice. Confirm your points with the Department of Home Affairs or a registered migration agent before you act on them.",
+    "It adds up points from the official tables. It doesn't check anything else a visa needs.",
+    "The calculator counts the highest item in each group (for example your highest qualification). The new regulations' text doesn't spell this rule out, so check it with Home Affairs.",
+    "State nomination (190) and regional (491) visas add nomination points. This calculator covers the Skilled Independent visa (189) only."
+  ],
+  "keyDates": [
+    {
+      "date": "2027-04-02",
+      "text": "From this date you can create or update an EOI in SkillSelect so it is considered under the new test.",
+      "sourceUrl": "https://www.homeaffairs.gov.au/news-subsite/Pages/2026-Dec/new-skilled-visa-points-test-what-you-need-to-know.aspx",
+      "sourceName": "Home Affairs: New skilled visa points test",
+      "verifiedOn": "2026-12-19"
+    },
+    {
+      "date": "2027-06-30",
+      "text": "Last day to lodge under the current test, if you were invited under it (and within 60 days of the invitation).",
+      "sourceUrl": "https://www.homeaffairs.gov.au/news-subsite/Pages/2026-Dec/new-skilled-visa-points-test-what-you-need-to-know.aspx",
+      "sourceName": "Home Affairs: New skilled visa points test",
+      "verifiedOn": "2026-12-19"
+    },
+    {
+      "date": "2027-07-01",
+      "text": "The new points test starts. Every application lodged from this date is assessed under it.",
+      "sourceUrl": "https://www.homeaffairs.gov.au/news-subsite/Pages/2026-Dec/new-skilled-visa-points-test-what-you-need-to-know.aspx",
+      "sourceName": "Home Affairs: New skilled visa points test",
+      "verifiedOn": "2026-12-19"
+    }
+  ],
+  "tests": [
+    {
+      "id": "current",
+      "name": "Now",
+      "appliesTo": "Applications lodged up to 30 June 2027",
+      "rules": [
+        {
+          "id": "age-18-24",
+          "factor": "age",
+          "label": "Aged 18 to 24",
+          "points": 25,
+          "minAge": 18,
+          "maxAge": 24,
+          "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table",
+          "sourceName": "Home Affairs: Points table for subclass 189",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "age-25-32",
+          "factor": "age",
+          "label": "Aged 25 to 32",
+          "points": 30,
+          "minAge": 25,
+          "maxAge": 32,
+          "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table",
+          "sourceName": "Home Affairs: Points table for subclass 189",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "age-33-39",
+          "factor": "age",
+          "label": "Aged 33 to 39",
+          "points": 25,
+          "minAge": 33,
+          "maxAge": 39,
+          "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table",
+          "sourceName": "Home Affairs: Points table for subclass 189",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "age-40-44",
+          "factor": "age",
+          "label": "Aged 40 to 44",
+          "points": 15,
+          "minAge": 40,
+          "maxAge": 44,
+          "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table",
+          "sourceName": "Home Affairs: Points table for subclass 189",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "english-competent",
+          "factor": "english",
+          "label": "Competent English",
+          "points": 0,
+          "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table",
+          "sourceName": "Home Affairs: Points table for subclass 189",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "english-proficient",
+          "factor": "english",
+          "label": "Proficient English",
+          "points": 10,
+          "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table",
+          "sourceName": "Home Affairs: Points table for subclass 189",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "english-superior",
+          "factor": "english",
+          "label": "Superior English",
+          "points": 20,
+          "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table",
+          "sourceName": "Home Affairs: Points table for subclass 189",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "overseas-3",
+          "factor": "employment",
+          "label": "3 to 4 years skilled work outside Australia",
+          "points": 5,
+          "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table",
+          "sourceName": "Home Affairs: Points table for subclass 189",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "overseas-5",
+          "factor": "employment",
+          "label": "5 to 7 years skilled work outside Australia",
+          "points": 10,
+          "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table",
+          "sourceName": "Home Affairs: Points table for subclass 189",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "overseas-8",
+          "factor": "employment",
+          "label": "8 or more years skilled work outside Australia",
+          "points": 15,
+          "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table",
+          "sourceName": "Home Affairs: Points table for subclass 189",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "australia-1",
+          "factor": "employment",
+          "label": "1 to 2 years skilled work in Australia",
+          "points": 5,
+          "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table",
+          "sourceName": "Home Affairs: Points table for subclass 189",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "australia-3",
+          "factor": "employment",
+          "label": "3 to 4 years skilled work in Australia",
+          "points": 10,
+          "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table",
+          "sourceName": "Home Affairs: Points table for subclass 189",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "australia-5",
+          "factor": "employment",
+          "label": "5 to 7 years skilled work in Australia",
+          "points": 15,
+          "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table",
+          "sourceName": "Home Affairs: Points table for subclass 189",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "australia-8",
+          "factor": "employment",
+          "label": "8 or more years skilled work in Australia",
+          "points": 20,
+          "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table",
+          "sourceName": "Home Affairs: Points table for subclass 189",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "employment-cap",
+          "factor": "employment",
+          "label": "Most points for work experience, inside and outside Australia combined",
+          "points": 20,
+          "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table",
+          "sourceName": "Home Affairs: Points table for subclass 189",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "qual-doctorate",
+          "factor": "education",
+          "label": "Doctorate",
+          "points": 20,
+          "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table",
+          "sourceName": "Home Affairs: Points table for subclass 189",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "qual-bachelor",
+          "factor": "education",
+          "label": "Bachelor degree or higher",
+          "points": 15,
+          "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table",
+          "sourceName": "Home Affairs: Points table for subclass 189",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "qual-diploma-or-trade",
+          "factor": "education",
+          "label": "Diploma or trade qualification from an Australian institution",
+          "points": 10,
+          "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table",
+          "sourceName": "Home Affairs: Points table for subclass 189",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "qual-recognised",
+          "factor": "education",
+          "label": "Qualification your skills assessor recognises for your occupation",
+          "points": 10,
+          "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table",
+          "sourceName": "Home Affairs: Points table for subclass 189",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "specialist-education",
+          "factor": "specialist-education",
+          "label": "Australian masters by research or doctorate in a STEM or ICT field",
+          "points": 10,
+          "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table",
+          "sourceName": "Home Affairs: Points table for subclass 189",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "australian-study",
+          "factor": "australian-study",
+          "label": "Meets the Australian study requirement",
+          "points": 5,
+          "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table",
+          "sourceName": "Home Affairs: Points table for subclass 189",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "professional-year",
+          "factor": "professional-year",
+          "label": "Professional Year in Australia",
+          "points": 5,
+          "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table",
+          "sourceName": "Home Affairs: Points table for subclass 189",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "community-language",
+          "factor": "community-language",
+          "label": "Credentialled community language (NAATI)",
+          "points": 5,
+          "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table",
+          "sourceName": "Home Affairs: Points table for subclass 189",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "regional-study",
+          "factor": "regional-study",
+          "label": "Study in regional Australia",
+          "points": 5,
+          "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table",
+          "sourceName": "Home Affairs: Points table for subclass 189",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "partner-single",
+          "factor": "partner",
+          "label": "Single, or partner is an Australian citizen or permanent resident",
+          "points": 10,
+          "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table",
+          "sourceName": "Home Affairs: Points table for subclass 189",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "partner-skilled",
+          "factor": "partner",
+          "label": "Partner applying with you, under 45, competent English and a skills assessment",
+          "points": 10,
+          "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table",
+          "sourceName": "Home Affairs: Points table for subclass 189",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "partner-english",
+          "factor": "partner",
+          "label": "Partner applying with you, competent English",
+          "points": 5,
+          "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table",
+          "sourceName": "Home Affairs: Points table for subclass 189",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "july-2027",
+      "name": "From 1 July 2027",
+      "appliesTo": "Applications lodged from 1 July 2027",
+      "rules": [
+        {
+          "id": "age-18-20",
+          "factor": "age",
+          "label": "Aged 18 to 20",
+          "points": 35,
+          "legalRef": "Schedule 6D item 6D11",
+          "minAge": 18,
+          "maxAge": 20,
+          "sourceUrl": "https://www.legislation.gov.au/F2026L01742/latest/text",
+          "sourceName": "Migration Amendment (Points Test Reform) Regulations 2026",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "age-21-29",
+          "factor": "age",
+          "label": "Aged 21 to 29",
+          "points": 40,
+          "legalRef": "Schedule 6D item 6D12",
+          "minAge": 21,
+          "maxAge": 29,
+          "sourceUrl": "https://www.legislation.gov.au/F2026L01742/latest/text",
+          "sourceName": "Migration Amendment (Points Test Reform) Regulations 2026",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "age-30-33",
+          "factor": "age",
+          "label": "Aged 30 to 33",
+          "points": 32,
+          "legalRef": "Schedule 6D item 6D13",
+          "minAge": 30,
+          "maxAge": 33,
+          "sourceUrl": "https://www.legislation.gov.au/F2026L01742/latest/text",
+          "sourceName": "Migration Amendment (Points Test Reform) Regulations 2026",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "age-34-36",
+          "factor": "age",
+          "label": "Aged 34 to 36",
+          "points": 24,
+          "legalRef": "Schedule 6D item 6D14",
+          "minAge": 34,
+          "maxAge": 36,
+          "sourceUrl": "https://www.legislation.gov.au/F2026L01742/latest/text",
+          "sourceName": "Migration Amendment (Points Test Reform) Regulations 2026",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "age-37-39",
+          "factor": "age",
+          "label": "Aged 37 to 39",
+          "points": 16,
+          "legalRef": "Schedule 6D item 6D15",
+          "minAge": 37,
+          "maxAge": 39,
+          "sourceUrl": "https://www.legislation.gov.au/F2026L01742/latest/text",
+          "sourceName": "Migration Amendment (Points Test Reform) Regulations 2026",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "age-40-41",
+          "factor": "age",
+          "label": "Aged 40 to 41",
+          "points": 8,
+          "legalRef": "Schedule 6D item 6D16",
+          "minAge": 40,
+          "maxAge": 41,
+          "sourceUrl": "https://www.legislation.gov.au/F2026L01742/latest/text",
+          "sourceName": "Migration Amendment (Points Test Reform) Regulations 2026",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "age-42-43",
+          "factor": "age",
+          "label": "Aged 42 to 43",
+          "points": 4,
+          "legalRef": "Schedule 6D item 6D17",
+          "minAge": 42,
+          "maxAge": 43,
+          "sourceUrl": "https://www.legislation.gov.au/F2026L01742/latest/text",
+          "sourceName": "Migration Amendment (Points Test Reform) Regulations 2026",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "english-superior",
+          "factor": "english",
+          "label": "Superior English",
+          "points": 40,
+          "legalRef": "Schedule 6D item 6D21",
+          "sourceUrl": "https://www.legislation.gov.au/F2026L01742/latest/text",
+          "sourceName": "Migration Amendment (Points Test Reform) Regulations 2026",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "english-proficient",
+          "factor": "english",
+          "label": "Proficient English",
+          "points": 20,
+          "legalRef": "Schedule 6D item 6D22",
+          "sourceUrl": "https://www.legislation.gov.au/F2026L01742/latest/text",
+          "sourceName": "Migration Amendment (Points Test Reform) Regulations 2026",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "work-level-1",
+          "factor": "employment",
+          "label": "2 years' work in the last 10 at ANZSCO Skill Level 1",
+          "points": 20,
+          "legalRef": "Schedule 6D item 6D31",
+          "sourceUrl": "https://www.legislation.gov.au/F2026L01742/latest/text",
+          "sourceName": "Migration Amendment (Points Test Reform) Regulations 2026",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "work-level-2",
+          "factor": "employment",
+          "label": "2 years' work in the last 10 at ANZSCO Skill Level 2",
+          "points": 10,
+          "legalRef": "Schedule 6D item 6D32",
+          "sourceUrl": "https://www.legislation.gov.au/F2026L01742/latest/text",
+          "sourceName": "Migration Amendment (Points Test Reform) Regulations 2026",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "priority-skills",
+          "factor": "education",
+          "label": "Meets the priority skills requirement",
+          "points": 50,
+          "legalRef": "Schedule 6D item 6D41",
+          "note": "The occupations that count haven't been announced yet.",
+          "sourceUrl": "https://www.legislation.gov.au/F2026L01742/latest/text",
+          "sourceName": "Migration Amendment (Points Test Reform) Regulations 2026",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "qual-doctorate",
+          "factor": "education",
+          "label": "Doctorate",
+          "points": 50,
+          "legalRef": "Schedule 6D item 6D42",
+          "sourceUrl": "https://www.legislation.gov.au/F2026L01742/latest/text",
+          "sourceName": "Migration Amendment (Points Test Reform) Regulations 2026",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "qual-bachelor",
+          "factor": "education",
+          "label": "Bachelor degree or higher",
+          "points": 20,
+          "legalRef": "Schedule 6D item 6D43",
+          "sourceUrl": "https://www.legislation.gov.au/F2026L01742/latest/text",
+          "sourceName": "Migration Amendment (Points Test Reform) Regulations 2026",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "qual-diploma",
+          "factor": "education",
+          "label": "Diploma from an Australian institution",
+          "points": 10,
+          "legalRef": "Schedule 6D item 6D44",
+          "sourceUrl": "https://www.legislation.gov.au/F2026L01742/latest/text",
+          "sourceName": "Migration Amendment (Points Test Reform) Regulations 2026",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "qual-trade",
+          "factor": "education",
+          "label": "Trade qualification from an Australian institution",
+          "points": 10,
+          "legalRef": "Schedule 6D item 6D45",
+          "sourceUrl": "https://www.legislation.gov.au/F2026L01742/latest/text",
+          "sourceName": "Migration Amendment (Points Test Reform) Regulations 2026",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "qual-recognised",
+          "factor": "education",
+          "label": "Qualification your skills assessor recognises for your occupation",
+          "points": 10,
+          "legalRef": "Schedule 6D item 6D46",
+          "sourceUrl": "https://www.legislation.gov.au/F2026L01742/latest/text",
+          "sourceName": "Migration Amendment (Points Test Reform) Regulations 2026",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "australian-study",
+          "factor": "australian-study",
+          "label": "Meets the Australian study requirement",
+          "points": 5,
+          "legalRef": "Schedule 6D item 6D51",
+          "sourceUrl": "https://www.legislation.gov.au/F2026L01742/latest/text",
+          "sourceName": "Migration Amendment (Points Test Reform) Regulations 2026",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "community-language",
+          "factor": "community-language",
+          "label": "Credentialled community language",
+          "points": 5,
+          "legalRef": "Schedule 6D item 6D61",
+          "sourceUrl": "https://www.legislation.gov.au/F2026L01742/latest/text",
+          "sourceName": "Migration Amendment (Points Test Reform) Regulations 2026",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "partner-single",
+          "factor": "partner",
+          "label": "Single, or partner is an Australian citizen or permanent resident",
+          "points": 20,
+          "legalRef": "Schedule 6D item 6D81",
+          "sourceUrl": "https://www.legislation.gov.au/F2026L01742/latest/text",
+          "sourceName": "Migration Amendment (Points Test Reform) Regulations 2026",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "partner-doctorate",
+          "factor": "partner",
+          "label": "Partner applying with you, under 45, with a doctorate",
+          "points": 10,
+          "legalRef": "Schedule 6D item 6D82",
+          "sourceUrl": "https://www.legislation.gov.au/F2026L01742/latest/text",
+          "sourceName": "Migration Amendment (Points Test Reform) Regulations 2026",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "partner-doctorate-superior",
+          "factor": "partner",
+          "label": "Partner with a doctorate and superior English",
+          "points": 20,
+          "legalRef": "Schedule 6D item 6D83",
+          "sourceUrl": "https://www.legislation.gov.au/F2026L01742/latest/text",
+          "sourceName": "Migration Amendment (Points Test Reform) Regulations 2026",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "partner-doctorate-proficient",
+          "factor": "partner",
+          "label": "Partner with a doctorate and proficient English",
+          "points": 15,
+          "legalRef": "Schedule 6D item 6D84",
+          "sourceUrl": "https://www.legislation.gov.au/F2026L01742/latest/text",
+          "sourceName": "Migration Amendment (Points Test Reform) Regulations 2026",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "partner-bachelor",
+          "factor": "partner",
+          "label": "Partner applying with you, under 45, with a bachelor degree",
+          "points": 5,
+          "legalRef": "Schedule 6D item 6D85",
+          "sourceUrl": "https://www.legislation.gov.au/F2026L01742/latest/text",
+          "sourceName": "Migration Amendment (Points Test Reform) Regulations 2026",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "partner-bachelor-superior",
+          "factor": "partner",
+          "label": "Partner with a bachelor degree and superior English",
+          "points": 15,
+          "legalRef": "Schedule 6D item 6D86",
+          "sourceUrl": "https://www.legislation.gov.au/F2026L01742/latest/text",
+          "sourceName": "Migration Amendment (Points Test Reform) Regulations 2026",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "partner-bachelor-proficient",
+          "factor": "partner",
+          "label": "Partner with a bachelor degree and proficient English",
+          "points": 10,
+          "legalRef": "Schedule 6D item 6D87",
+          "sourceUrl": "https://www.legislation.gov.au/F2026L01742/latest/text",
+          "sourceName": "Migration Amendment (Points Test Reform) Regulations 2026",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "partner-superior",
+          "factor": "partner",
+          "label": "Partner applying with you, under 45, with superior English",
+          "points": 10,
+          "legalRef": "Schedule 6D item 6D88",
+          "sourceUrl": "https://www.legislation.gov.au/F2026L01742/latest/text",
+          "sourceName": "Migration Amendment (Points Test Reform) Regulations 2026",
+          "verifiedOn": "2026-12-19"
+        },
+        {
+          "id": "partner-proficient",
+          "factor": "partner",
+          "label": "Partner applying with you, under 45, with proficient English",
+          "points": 5,
+          "legalRef": "Schedule 6D item 6D89",
+          "sourceUrl": "https://www.legislation.gov.au/F2026L01742/latest/text",
+          "sourceName": "Migration Amendment (Points Test Reform) Regulations 2026",
+          "verifiedOn": "2026-12-19"
+        }
+      ]
+    }
+  ]
+}

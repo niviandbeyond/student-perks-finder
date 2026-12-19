@@ -2,6 +2,7 @@ import {
   checkCity,
   listCityIds,
   loadCity,
+  loadPrPoints,
   loadRegionFile,
   readAllowedDomains,
 } from "./load-data";
@@ -40,4 +41,9 @@ export async function getSettleIn(id: string) {
   return listCityIds().includes(id)
     ? loadRegionFile(id, "settle-in.json")
     : null;
+}
+
+export async function getPrPoints() {
+  "use cache";
+  return loadPrPoints();
 }

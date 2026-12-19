@@ -1,6 +1,6 @@
 import { NextResponse, type NextRequest } from "next/server";
 
-// Our pages are /, /{region}, /{region}/{uni|holidays|settle-in} and /api/log: no path segment
+// Our pages are /, /{region}, /{region}/{uni|holidays|settle-in|pr-points} and /api/log: no path segment
 // ever has a dot. So probes for files (/.env, /.git/config, /package.json, /wp-login.php…)
 // get a plain 404 straight away instead of a rendered not-found page.
 export function proxy(request: NextRequest) {
