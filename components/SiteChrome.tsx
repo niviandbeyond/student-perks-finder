@@ -53,6 +53,12 @@ export function SiteHeader({
             >
               Settle in
             </Link>
+            <Link
+              href={`/${regionId}/pr-points`}
+              className="hover:bg-cream focus-visible:outline-pink rounded-lg px-2 py-1 font-extrabold focus-visible:outline-3"
+            >
+              PR points
+            </Link>
             <span className="border-ink bg-lemon hidden rounded-lg border-2 px-2.5 py-0.5 text-sm font-extrabold sm:inline">
               {regionName}
             </span>

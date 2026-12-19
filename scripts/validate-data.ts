@@ -1,9 +1,11 @@
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
+import { todayIn } from "../lib/format";
 import { listCityIds } from "../lib/load-data";
 import {
   REGION_FILES,
   validateCityData,
+  validatePrPointsFile,
   validateRegionFile,
   type RegionFile,
 } from "../lib/schema";
@@ -56,5 +58,24 @@ for (const folder of listCityIds()) {
     console.error(`✗ ${folder}:`);
     for (const e of result.errors) console.error(`  ${e}`);
   }
+}
+// The PR points test is national, so it sits beside the region folders.
+try {
+  const pr = validatePrPointsFile(
+    read("pr-points.json"),
+    read("allowed-source-domains.json"),
+    todayIn("Australia/Sydney"),
+  );
+  if (pr.ok)
+    console.log(
+      `✓ pr-points.json: ${pr.data.tests.map((t) => `${t.rules.length} rules (${t.id})`).join(", ")}`,
+    );
+  else {
+    failed = true;
+    for (const e of pr.errors) console.error(`✗ ${e}`);
+  }
+} catch (e) {
+  console.error(`✗ pr-points.json: ${(e as Error).message}`);
+  failed = true;
 }
 process.exit(failed ? 1 : 0);

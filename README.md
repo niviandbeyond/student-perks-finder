@@ -24,4 +24,4 @@ The pre-commit hook ([.githooks/pre-commit](.githooks/pre-commit)) runs all of t
 
 ## Data
 
-Perks live in `data/cities/<city>/perks.json`. Sources must be https and on a domain in `data/allowed-source-domains.json`. See [PLAN.md](PLAN.md) for the design.
+Perks live in `data/cities/<city>/perks.json`. The PR points calculator (`/<city>/pr-points`) reads `data/pr-points.json`: every points value has its own official source and check date, and the build fails if a rule the scoring code needs is missing. Sources must be https and on a domain in `data/allowed-source-domains.json`. See [PLAN.md](PLAN.md) for the design.

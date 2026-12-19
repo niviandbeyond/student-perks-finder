@@ -1,7 +1,9 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
+import { todayIn } from "./format";
 import {
   validateCityData,
+  validatePrPointsFile,
   validateRegionFile,
   type CityData,
   type RawCityFiles,
@@ -62,6 +64,18 @@ export function loadRegionFile<F extends RegionFile>(folder: string, name: F) {
     name,
     readJson(path),
     readJson(join(DATA_DIR, "allowed-source-domains.json")),
+  );
+  if (!result.ok)
+    throw new Error(`Invalid data:\n  ${result.errors.join("\n  ")}`);
+  return result.data;
+}
+
+/** Reads and validates the national PR points test file. Throws with every problem listed. */
+export function loadPrPoints() {
+  const result = validatePrPointsFile(
+    readJson(join(DATA_DIR, "pr-points.json")),
+    readAllowedDomains(),
+    todayIn("Australia/Sydney"),
   );
   if (!result.ok)
     throw new Error(`Invalid data:\n  ${result.errors.join("\n  ")}`);
